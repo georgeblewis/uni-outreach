@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Society Outreach</title>
-  <link rel="stylesheet" href="style.css?v=4">
-  <script src="script.js?v=4" defer></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="script.js?v=5" defer></script>
 </head>
 <body>
   <p id="page-message" role="status">Loading…</p>
@@ -43,7 +43,7 @@
       <div id="sheet-tools" class="sheet-only">
         <button id="back-to-cards" class="secondary" type="button">Back to society cards</button>
         <button id="download-sheet" class="secondary" type="button">Download spreadsheet</button>
-        <label><input id="show-all" type="checkbox"> Show all societies</label>
+        <label id="show-all-label" class="sheet-only"><input id="show-all" type="checkbox"> Show all societies</label>
       </div>
     </div>
     <p id="totals" class="cards-only"></p>
@@ -68,6 +68,7 @@
         <label for="search">Search by name</label>
         <input id="search" type="search" autocomplete="off">
       </div>
+      <button id="filters-button" class="secondary phone-only" type="button" aria-expanded="false" aria-controls="more-filters">Filters</button>
       <div id="more-filters">
         <div>
           <label for="category">Category</label>

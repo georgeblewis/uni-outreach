@@ -641,3 +641,293 @@ body.wide #heading-line {
   background: #e4e7eb;
   border-radius: 10px;
 }
+
+/* My spreadsheet on phones: a list of short rows that open.
+   script.js has the same sizes, so change both together. */
+.row-toggle,
+.phone-only {
+  display: none;
+}
+
+@media (max-width: 640px), (max-width: 1000px) and (max-height: 500px) {
+  .wide .phone-only {
+    display: block;
+  }
+
+  body.wide {
+    padding-top: 12px;
+  }
+
+  .wide #heading-line {
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+
+  .wide #rep-heading {
+    width: 100%;
+    font-size: 1.125rem;
+  }
+
+  .wide #sheet-tools {
+    flex-wrap: nowrap;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .wide #sheet-tools button {
+    flex: 1;
+    padding: 8px 4px;
+  }
+
+  /* The search box and "Filters" stay at the top while scrolling. */
+  .wide .filters {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: flex-end;
+    padding: 6px 0;
+  }
+
+  .wide #search-area {
+    position: static;
+    padding: 0;
+  }
+
+  .wide .filters input,
+  .wide .filters select,
+  .wide #filters-button {
+    height: 44px;
+    margin: 0;
+  }
+
+  .wide #filters-button.on {
+    color: white;
+    background: #0b5c6b;
+  }
+
+  .wide #more-filters {
+    flex: 0 0 100%;
+    gap: 8px;
+  }
+
+  .wide #more-filters:not(.open) {
+    display: none;
+  }
+
+  html:has(.wide) {
+    scroll-padding-top: 92px;
+  }
+
+  html:has(.wide #more-filters.open) {
+    scroll-padding-top: 168px;
+  }
+
+  .wide #results-line {
+    gap: 0 12px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+  .wide #status {
+    flex: 1;
+    margin: 4px 0;
+  }
+
+  .wide #show-all-label {
+    padding: 4px 0;
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 400;
+  }
+
+  .wide #sheet-note {
+    width: 100%;
+    margin: 0;
+    font-size: 0.8125rem;
+  }
+
+  /* The short rows. */
+  #sheet {
+    overflow-anchor: none; /* script.js keeps the tapped row in place */
+  }
+
+  #sheet thead,
+  #sheet .full-name,
+  #sheet td.locked,
+  #sheet tbody tr:not(.open) td {
+    display: none;
+  }
+
+  #sheet tbody {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  #sheet tbody tr {
+    padding: 0;
+  }
+
+  .row-toggle {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: inherit;
+    text-align: left;
+    background: none;
+    border-radius: 8px;
+  }
+
+  .row-line {
+    display: flex;
+    gap: 0 8px;
+    align-items: baseline;
+  }
+
+  .row-line + .row-line {
+    flex-wrap: wrap;
+    color: #52606d;
+  }
+
+  .row-name {
+    flex: 1;
+    min-width: 0;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .row-status {
+    white-space: nowrap;
+  }
+
+  .row-arrow {
+    color: #52606d;
+  }
+
+  .open .row-arrow {
+    transform: rotate(180deg);
+  }
+
+  .row-mark {
+    padding: 0 6px;
+    font-size: 0.75rem;
+    color: #3e4c59;
+    background: #e4e7eb;
+    border-radius: 10px;
+  }
+
+  .row-mark[hidden] {
+    display: none;
+  }
+
+  .row-mark.ready {
+    color: #0b5c6b;
+    background: #d3e8ec;
+  }
+
+  .row-mark.not-saved {
+    color: #b42318;
+    background: #fbe4e1;
+  }
+
+  .read-out-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  /* The open row: the dates sit side by side, and the rest fill the width. */
+  #sheet tbody tr.open {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 0 10px 10px;
+    border-color: #0b5c6b;
+  }
+
+  #sheet .open th {
+    grid-column: 1 / -1;
+    margin: 0 -10px;
+  }
+
+  /* Each box has its label on the left, and "Clear" or a link on the right. */
+  #sheet .open td:not(.locked) {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr auto;
+    align-content: start;
+    align-items: center;
+    min-width: 0;
+  }
+
+  #sheet .open td[data-label="First contacted"],
+  #sheet .open td[data-label="Last contacted"] {
+    grid-column: auto;
+  }
+
+  #sheet .open td::before {
+    grid-row: 1;
+    margin: 0;
+    line-height: 26px;
+  }
+
+  #sheet .open td > * {
+    grid-column: 1 / -1;
+  }
+
+  #sheet .open td > .reset-contact,
+  #sheet .open td > .account {
+    grid-row: 1;
+    grid-column: 2;
+    padding: 3px 0 3px 12px;
+    margin: 0;
+    font-size: 0.8125rem;
+  }
+
+  #sheet .open td > input,
+  #sheet .open td > select,
+  #sheet .open td > textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: 44px;
+    min-height: 44px;
+    padding: 8px;
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  #sheet .open td > textarea {
+    resize: none;
+  }
+
+  /* iPhones give date boxes their own width and centre the date. */
+  #sheet .open input[type="date"] {
+    -webkit-appearance: none;
+    appearance: none;
+    text-align: left;
+  }
+
+  #sheet .open input[type="date"]::-webkit-date-and-time-value {
+    margin: 0;
+    text-align: left;
+  }
+
+  #sheet .open p {
+    margin: 2px 0 0;
+  }
+
+  #sheet .open p:empty {
+    display: none;
+  }
+}

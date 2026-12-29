@@ -125,6 +125,19 @@ const spreadsheet = document.getElementById("spreadsheet");
 const sheetRows = document.getElementById("sheet-rows");
 const showAll = document.getElementById("show-all");
 const downloadSheetButton = document.getElementById("download-sheet");
+const sheet = document.getElementById("sheet");
+const sheetTools = document.getElementById("sheet-tools");
+const showAllLabel = document.getElementById("show-all-label");
+const sheetNote = document.getElementById("sheet-note");
+const filtersButton = document.getElementById("filters-button");
+const moreFilters = document.getElementById("more-filters");
+
+// On phones, the spreadsheet is a list of rows that open. style.css has the
+// same sizes, so change both together.
+const phoneLayout = matchMedia("(max-width: 640px), (max-width: 1000px) and (max-height: 500px)");
+const LAPTOP_ORDER = ["Category", "Status", "First contacted", "Last contacted", "Contacted by", "Email", "Instagram", "Notes"];
+const PHONE_ORDER = ["Status", "First contacted", "Last contacted", "Notes", "Instagram", "Email"];
+let openSocietyId = "";    // the row that's open on a phone
 let originalContacts = {}; // each society's contacts as they are in societies.json
 let sheetSocieties = [];   // the societies in the table right now
 
@@ -809,7 +822,12 @@ function makeDateCell(society, which, onSaved) {
   clearButton.addEventListener("click", () => {
     clearContactDate(society, which);
     onSaved();
-    input.focus();
+    if (phoneLayout.matches) {
+      // Going back to the date box would open the phone's date picker.
+      cell.closest("tr").querySelector(".row-toggle").focus({ preventScroll: true });
+    } else {
+      input.focus();
+    }
   });
 
   cell.append(input, error, clearButton);
@@ -817,16 +835,162 @@ function makeDateCell(society, which, onSaved) {
   return { cell, show };
 }
 
-function makeNotesCell(society) {
+// Make the notes box as tall as its text, without moving the page.
+function fitNotes(box) {
+  const top = scrollY;
+  box.style.height = "auto";
+  box.style.height = `${box.scrollHeight + box.offsetHeight - box.clientHeight}px`;
+  scrollTo(scrollX, top);
+}
+
+function makeNotesCell(society, onSaved) {
   const cell = makeCell("Notes");
   const notes = document.createElement("textarea");
   notes.rows = 2;
   notes.maxLength = MAX_NOTE_LENGTH;
   notes.value = readNotes()[society.id] || "";
   notes.setAttribute("aria-label", `Notes for ${society.name}`);
-  notes.addEventListener("input", () => saveNote(society, notes.value));
+  notes.addEventListener("input", () => {
+    saveNote(society, notes.value);
+    onSaved();
+    if (phoneLayout.matches) {
+      fitNotes(notes);
+    }
+  });
   cell.append(notes, makeReminder("Don't put personal details about committee members here."));
   return cell;
+}
+
+// Whether a follow-up can be sent now.
+function followUpReady(society) {
+  const dates = getContactDates(society);
+  return dates.length > 0 && dates.length <= MAX_FOLLOW_UPS && whyBlocked(society, "follow-up") === "";
+}
+
+// Make the short version of a row that phones show. Tapping it opens the row.
+// Gives the button, and a way to bring it up to date after a change.
+function makeRowToggle(society) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "row-toggle";
+
+  const makePart = (className, text = "") => {
+    const part = makeElement("span", text);
+    part.className = className;
+    return part;
+  };
+  const status = makePart("row-status");
+  const arrow = makePart("row-arrow", "▾");
+  arrow.setAttribute("aria-hidden", "true");
+  const topLine = makePart("row-line");
+  topLine.append(makePart("row-name", society.name), status, arrow);
+
+  const date = makePart("row-date");
+  const route = makePart("row-route");
+  const notes = makePart("row-mark", "Notes");
+  const followUp = makePart("row-mark ready", "Follow-up ready");
+  const notSaved = makePart("row-mark not-saved", "Not saved");
+  const bottomLine = makePart("row-line");
+  bottomLine.append(date, route, notes, followUp, notSaved);
+  button.append(topLine, bottomLine);
+
+  const update = () => {
+    const { last } = firstAndLast(society);
+    status.textContent = getTracking(society).status;
+    date.textContent = last ? ukDate(last) : "No contact date";
+    if (last) {
+      const label = makePart("read-out-only", "Last contacted ");
+      date.prepend(label);
+    }
+    route.textContent = contactedBy(society);
+    notes.hidden = !readNotes()[society.id];
+    followUp.hidden = !followUpReady(society);
+  };
+  update();
+  notSaved.hidden = true;
+  button.addEventListener("click", () => toggleRow(society));
+  return { button, update };
+}
+
+// Show which row is open. A change that wasn't saved is pointed out on the
+// closed row, as its message is hidden, until the row has been opened again.
+function showOpenRow() {
+  sheetSocieties.forEach((society, index) => {
+    const row = sheetRows.children[index];
+    const open = society.id === openSocietyId;
+    const wasOpen = row.classList.contains("open");
+    const mark = row.querySelector(".not-saved");
+    if (open) {
+      row.dataset.seen = mark.hidden ? "" : "yes";
+      mark.hidden = true;
+    } else if (wasOpen) {
+      const hasError = [...row.querySelectorAll(".error")].some((error) => error.textContent !== "");
+      mark.hidden = !hasError || row.dataset.seen === "yes";
+    }
+    row.classList.toggle("open", open);
+    row.querySelector(".row-toggle").setAttribute("aria-expanded", String(open));
+    if (open && phoneLayout.matches) {
+      fitNotes(row.querySelector("textarea"));
+    }
+  });
+}
+
+// Open a row, or close it if it's open. The tapped row stays where it is on
+// the screen, even if a row above it closes.
+function toggleRow(society) {
+  const row = sheetRows.children[sheetSocieties.indexOf(society)];
+  const button = row.querySelector(".row-toggle");
+
+  // Leave the box being edited first, so it saves before it's hidden.
+  const focused = document.activeElement;
+  if (sheetRows.contains(focused) && !focused.classList.contains("row-toggle")) {
+    focused.blur();
+  }
+
+  const before = button.getBoundingClientRect().top;
+  openSocietyId = openSocietyId === society.id ? "" : society.id;
+  showOpenRow();
+  const barBottom = filtersButton.parentElement.getBoundingClientRect().bottom;
+  const after = button.getBoundingClientRect().top;
+  scrollBy(0, after - Math.max(before, barBottom + 4));
+}
+
+// Put a row's boxes in the right order, so the Tab key follows what's on screen.
+function arrangeRow(row) {
+  const phone = phoneLayout.matches;
+  const cells = [...row.children];
+  row.setAttribute("role", phone ? "listitem" : "row");
+  for (const cell of cells) {
+    const tableRole = cell.tagName === "TH" ? "rowheader" : "cell";
+    cell.setAttribute("role", phone ? "none" : tableRole);
+  }
+  for (const label of phone ? PHONE_ORDER : LAPTOP_ORDER) {
+    row.append(cells.find((cell) => cell.dataset.label === label));
+  }
+}
+
+// Set the spreadsheet up as a list on phones, or a table on bigger screens.
+function arrangeSheet() {
+  const phone = phoneLayout.matches;
+  sheet.setAttribute("role", phone ? "list" : "table");
+  sheetRows.setAttribute("role", phone ? "none" : "rowgroup");
+  if (phone) {
+    sheetNote.before(showAllLabel);
+  } else {
+    sheetTools.append(showAllLabel);
+  }
+  for (const row of sheetRows.children) {
+    arrangeRow(row);
+    row.querySelector("textarea").style.height = "";
+  }
+  showOpenRow();
+}
+
+// Say how many filters are on, as they are tucked away on phones.
+function updateFiltersButton() {
+  const count = [categorySelect, statusFilter].filter((select) => select.value !== "").length;
+  filtersButton.textContent = count > 0 ? `Filters: ${count} on` : "Filters";
+  filtersButton.classList.toggle("on", count > 0);
 }
 
 // Build the table row for one society.
@@ -834,9 +998,12 @@ function makeSheetRow(society) {
   const row = document.createElement("tr");
   row.setAttribute("role", "row");
 
-  const name = makeElement("th", society.name);
+  const name = document.createElement("th");
   name.scope = "row";
-  name.setAttribute("role", "rowheader");
+  const fullName = makeElement("span", society.name);
+  fullName.className = "full-name";
+  const toggle = makeRowToggle(society);
+  name.append(fullName, toggle.button);
 
   const category = makeCell("Category");
   category.className = "locked";
@@ -857,6 +1024,7 @@ function makeSheetRow(society) {
     firstDate.show();
     lastDate.show();
     contactedByCell.textContent = contactedBy(society);
+    toggle.update();
   };
   const firstDate = makeDateCell(society, "first", showChanges);
   const lastDate = makeDateCell(society, "last", showChanges);
@@ -865,7 +1033,8 @@ function makeSheetRow(society) {
   statusSelect.addEventListener("change", () => {
     changeStatus(society, statusSelect.value);
     showChanges();
-    if (statusFilter.value !== "") {
+    // On a phone, the row stays open until the rep has finished with it.
+    if (statusFilter.value !== "" && !phoneLayout.matches) {
       showSocieties();
     }
   });
@@ -879,8 +1048,9 @@ function makeSheetRow(society) {
     contactedByCell,
     makeContactCell(society, "email"),
     makeContactCell(society, "instagramUrl"),
-    makeNotesCell(society)
+    makeNotesCell(society, toggle.update)
   );
+  arrangeRow(row);
   return row;
 }
 
@@ -898,6 +1068,7 @@ function showingSpreadsheet() {
 // Swap between the cards and the table.
 function switchView() {
   spreadsheet.hidden = !spreadsheet.hidden;
+  openSocietyId = "";
   list.hidden = showingSpreadsheet();
   document.body.classList.toggle("wide", showingSpreadsheet());
   showHeading();
@@ -1112,8 +1283,10 @@ function showSocieties() {
   // Only fill in the view that's showing.
   sheetSocieties = showingSpreadsheet() ? matches : [];
   sheetRows.replaceChildren(...sheetSocieties.map(makeSheetRow));
+  showOpenRow();
   list.replaceChildren(...(showingSpreadsheet() ? [] : matches).map(makeCard));
   downloadSheetButton.disabled = matches.length === 0;
+  updateFiltersButton();
 
   if (matches.length === 0 && showingSpreadsheet() && !showAll.checked) {
     statusMessage.textContent = "Nothing to show yet. Societies appear here once you've contacted them or added notes. Tick \"Show all societies\" to see the rest.";
@@ -1747,6 +1920,12 @@ async function loadPage() {
     showAll.addEventListener("change", filterSocieties);
     switchViewButton.addEventListener("click", switchView);
     backToCardsButton.addEventListener("click", switchView);
+    filtersButton.addEventListener("click", () => {
+      const open = moreFilters.classList.toggle("open");
+      filtersButton.setAttribute("aria-expanded", String(open));
+    });
+    phoneLayout.addEventListener("change", arrangeSheet);
+    arrangeSheet();
     downloadSheetButton.addEventListener("click", () => downloadFile(makeCsv(), "text/csv;charset=utf-8", SHEET_FILE_NAME));
     startPage();
   } catch (error) {
