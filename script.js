@@ -13,7 +13,8 @@ const MAX_NOTE_LENGTH = 2000;    // letters allowed in one society's notes
 const UNIVERSITIES = {
   reading: "University of Reading",
   surrey: "University of Surrey",
-  kcl: "King's College London"
+  kcl: "King's College London",
+  brookes: "Oxford Brookes University"
 };
 
 // Email apps: "subject" is that app's own name for the subject in its links.
