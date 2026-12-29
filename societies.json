@@ -7870,16 +7870,6 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-african-caribbean-society",
-    "name": "Brookes African Caribbean Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-alt-n-rock-society",
     "name": "Brookes Alt n Rock Society",
     "university": "Oxford Brookes University",
@@ -7920,26 +7910,6 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-balkan-society",
-    "name": "Brookes Balkan Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-bangladeshi-society",
-    "name": "Brookes Bangladeshi Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-bhangra-society",
     "name": "Brookes Bhangra Society",
     "university": "Oxford Brookes University",
@@ -7950,38 +7920,8 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-billiard-society",
-    "name": "Brookes Billiard Society",
-    "university": "Oxford Brookes University",
-    "category": "Sports",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-bellas",
-    "name": "Brookes Bellas",
-    "university": "Oxford Brookes University",
-    "category": "Arts",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-off-the-pitch",
-    "name": "Brookes Off the Pitch",
-    "university": "Oxford Brookes University",
-    "category": "Sports",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-snow",
-    "name": "Brookes Snow",
+    "name": "Brookes Snow (independent snowsports group)",
     "university": "Oxford Brookes University",
     "category": "Sports",
     "email": "",
@@ -7996,16 +7936,6 @@
     "category": "Academic & Career",
     "email": "",
     "instagramUrl": "https://www.instagram.com/oxfordbrookesbusiness/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-caledonian-society",
-    "name": "Brookes Caledonian Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "https://www.instagram.com/oxfordbrookescalsoc/",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8030,102 +7960,12 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-classic-car-society",
-    "name": "Brookes Classic Car Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-commuters-society",
-    "name": "Brookes Commuters Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-construction-society",
-    "name": "Brookes Construction Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-cooking-society",
-    "name": "Brookes Cooking Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-creative-arts-society",
-    "name": "Brookes Creative Arts Society",
-    "university": "Oxford Brookes University",
-    "category": "Arts",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-criminology-society",
-    "name": "Brookes Criminology Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-cyber-society",
-    "name": "Brookes Cyber Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-dance-society",
     "name": "Brookes Dance Society",
     "university": "Oxford Brookes University",
     "category": "Arts",
     "email": "su.dance@brookes.ac.uk",
     "instagramUrl": "https://www.instagram.com/oxfordbrookesdance/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-darts-society",
-    "name": "Brookes Darts Society",
-    "university": "Oxford Brookes University",
-    "category": "Sports",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-desi-society",
-    "name": "Brookes Desi Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8140,81 +7980,11 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-disney-society",
-    "name": "Brookes Disney Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-drama-society",
-    "name": "Brookes Drama Society",
-    "university": "Oxford Brookes University",
-    "category": "Arts",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-economics-and-finance-society-obefs",
     "name": "Brookes Economics and Finance Society (OBEFS)",
     "university": "Oxford Brookes University",
     "category": "Academic & Career",
     "email": "oxfordbrookesefs@gmail.com",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-engineering-computing-and-maths-society",
-    "name": "Brookes Engineering, Computing and Maths Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-entrepreneurs",
-    "name": "Brookes Entrepreneurs",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-european-society",
-    "name": "Brookes European Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-feminist-society",
-    "name": "Brookes Feminist Society",
-    "university": "Oxford Brookes University",
-    "category": "Campaigns & Causes",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-fibre-arts-society",
-    "name": "Brookes Fibre Arts Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
     "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
@@ -8226,26 +7996,6 @@
     "category": "Culture & Faith",
     "email": "",
     "instagramUrl": "https://www.instagram.com/brookesfilsoc/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-film-society",
-    "name": "Brookes Film Society",
-    "university": "Oxford Brookes University",
-    "category": "Arts",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-formula",
-    "name": "Formula Brookes",
-    "university": "Oxford Brookes University",
-    "category": "Sports",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8270,41 +8020,11 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-global-language-society",
-    "name": "Brookes Global Language Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-harajuku-society",
-    "name": "Brookes Harajuku Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-hellenic-society",
     "name": "Brookes Hellenic Society",
     "university": "Oxford Brookes University",
     "category": "Culture & Faith",
     "email": "hellenicsocietyobu@gmail.com",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-hindu-society",
-    "name": "Brookes Hindu Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
     "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
@@ -8316,16 +8036,6 @@
     "category": "Academic & Career",
     "email": "",
     "instagramUrl": "https://www.instagram.com/obuhistorysociety/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-hong-kong-society",
-    "name": "Brookes Hong Kong Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8350,26 +8060,6 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-islamic-society",
-    "name": "Brookes Islamic Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-italian-society",
-    "name": "Brookes Italian Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-japanese-society",
     "name": "Brookes Japanese Society",
     "university": "Oxford Brookes University",
@@ -8390,26 +8080,6 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-jewish-society",
-    "name": "Brookes Jewish Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-kerala-society",
-    "name": "Brookes Kerala Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-konnect-dance",
     "name": "Brookes Konnect Dance",
     "university": "Oxford Brookes University",
@@ -8420,62 +8090,12 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-korean-culture-society",
-    "name": "Brookes Korean Culture Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "https://www.instagram.com/ob.khs/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-latino-society",
-    "name": "Brookes Latino Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-law-society",
-    "name": "Brookes Law Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-life-sciences-society",
-    "name": "Brookes Life Sciences Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-literature-and-creative-writing-society",
     "name": "Brookes Literature and Creative Writing Society",
     "university": "Oxford Brookes University",
     "category": "Arts",
     "email": "",
     "instagramUrl": "https://www.instagram.com/brookes.lcws/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-lithuanian-society",
-    "name": "Brookes Lithuanian Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8500,26 +8120,6 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-media-journalism-and-publishing-society",
-    "name": "Brookes Media, Journalism and Publishing Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-middle-eastern-and-north-african-society-mena",
-    "name": "Brookes Middle Eastern and North African Society (MENA)",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-midwifery-society",
     "name": "Brookes Midwifery Society",
     "university": "Oxford Brookes University",
@@ -8540,28 +8140,8 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-nepalese-society",
-    "name": "Brookes Nepalese Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-nursing-society",
-    "name": "Brookes Nursing Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-obress-real-estate-student-society",
-    "name": "OBRESS (Real Estate Student Society)",
+    "name": "OBRESS (independent real estate group)",
     "university": "Oxford Brookes University",
     "category": "Academic & Career",
     "email": "info@obress.com",
@@ -8590,42 +8170,12 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-pentecost-students-and-associates-pensa",
-    "name": "Brookes Pentecost Students and Associates (PENSA)",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-philosophy-society",
-    "name": "Brookes Philosophy Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-physiotherapy-society",
     "name": "Brookes Physiotherapy Society",
     "university": "Oxford Brookes University",
     "category": "Academic & Career",
     "email": "",
     "instagramUrl": "https://www.instagram.com/obuphysio/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-podcast-society",
-    "name": "Brookes Podcast Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8646,16 +8196,6 @@
     "category": "Sports",
     "email": "",
     "instagramUrl": "https://www.instagram.com/obupolefitness/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-polish-society",
-    "name": "Brookes Polish Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8690,112 +8230,12 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-real-estate-society",
-    "name": "Brookes Real Estate Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-robotics-society",
-    "name": "Brookes Robotics Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-russian-speaking-society",
     "name": "Brookes Russian-Speaking Society",
     "university": "Oxford Brookes University",
     "category": "Culture & Faith",
     "email": "",
     "instagramUrl": "https://www.instagram.com/rss_obu/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-scandinavian-society",
-    "name": "Brookes Scandinavian Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-sikh-society",
-    "name": "Brookes Sikh Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-social-run-club",
-    "name": "Brookes Social Run Club",
-    "university": "Oxford Brookes University",
-    "category": "Sports",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-social-work-society",
-    "name": "Brookes Social Work Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-sociology-society",
-    "name": "Brookes Sociology Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-spanish-society",
-    "name": "Brookes Spanish Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-student-magazine-society",
-    "name": "Brookes Student Magazine Society",
-    "university": "Oxford Brookes University",
-    "category": "Arts",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-swiftie-society",
-    "name": "Brookes Swiftie Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8810,26 +8250,6 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-thai-society",
-    "name": "Brookes Thai Society",
-    "university": "Oxford Brookes University",
-    "category": "Culture & Faith",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-93-club",
-    "name": "Brookes 93% Club",
-    "university": "Oxford Brookes University",
-    "category": "Campaigns & Causes",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-guild-society",
     "name": "Brookes Guild Society",
     "university": "Oxford Brookes University",
@@ -8840,32 +8260,12 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-tourism-hospitality-and-events-society",
-    "name": "Brookes Tourism, Hospitality & Events Society",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-turkish-society",
     "name": "Brookes Turkish Society",
     "university": "Oxford Brookes University",
     "category": "Culture & Faith",
     "email": "",
     "instagramUrl": "https://www.instagram.com/obuturkishsociety/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-tv-society",
-    "name": "Brookes TV Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8906,16 +8306,6 @@
     "category": "Hobbies & Interests",
     "email": "",
     "instagramUrl": "https://www.instagram.com/brookeswhoviansociety/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-women-in-tech",
-    "name": "Brookes Women in Tech",
-    "university": "Oxford Brookes University",
-    "category": "Academic & Career",
-    "email": "",
-    "instagramUrl": "",
     "pageUrl": "",
     "lastChecked": ""
   }
