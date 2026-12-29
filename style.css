@@ -8,8 +8,8 @@ body {
   padding: 24px 16px;
   font-family: system-ui, sans-serif;
   line-height: 1.5;
-  color: #1f2933;
-  background: #f5f7f8;
+  color: #222222;
+  background: #ffffff;
 }
 
 h1 {
@@ -36,13 +36,15 @@ select {
   font: inherit;
   color: inherit;
   background: white;
-  border: 1px solid #7b8794;
+  border: 1px solid #8c8c8c;
   border-radius: 6px;
 }
 
 /* Leave room for the filters, so they don't cover what the page scrolls to. */
 html {
   scroll-padding-top: 88px;
+  border-top: 6px solid #ff385c;
+  accent-color: #222222;
 }
 
 /* The filters stay at the top of the screen while scrolling. */
@@ -53,7 +55,7 @@ html {
   display: flex;
   gap: 12px;
   padding: 8px 0;
-  background: #f5f7f8;
+  background: #ffffff;
 }
 
 #more-filters {
@@ -90,7 +92,7 @@ html {
     top: 0;
     z-index: 1;
     padding: 6px 0;
-    background: #f5f7f8;
+    background: #ffffff;
   }
 }
 
@@ -110,7 +112,7 @@ html {
   padding: 12px;
   overflow-wrap: anywhere;
   background: white;
-  border: 1px solid #d5dbe0;
+  border: 1px solid #dddddd;
   border-radius: 8px;
 }
 
@@ -128,8 +130,8 @@ html {
   width: fit-content;
   padding: 0 8px;
   font-size: 0.75rem;
-  color: #0b5c6b;
-  background: #e3eef0;
+  color: #c1123f;
+  background: #fff0f3;
   border-radius: 10px;
 }
 
@@ -157,12 +159,12 @@ html {
 }
 
 a {
-  color: #0b5c6b;
+  color: #222222;
 }
 
 footer {
   margin-top: 40px;
-  color: #52606d;
+  color: #6a6a6a;
 }
 
 button {
@@ -170,7 +172,7 @@ button {
   padding: 10px 16px;
   font: inherit;
   color: white;
-  background: #0b5c6b;
+  background: #e00b41;
   border: 0;
   border-radius: 6px;
   cursor: pointer;
@@ -191,7 +193,7 @@ dialog {
   width: min(560px, calc(100% - 32px));
   padding: 20px;
   color: inherit;
-  border: 1px solid #d5dbe0;
+  border: 1px solid #dddddd;
   border-radius: 8px;
 }
 
@@ -221,7 +223,7 @@ dialog h2 {
 #template-note {
   margin: 4px 0 0;
   font-size: 0.875rem;
-  color: #52606d;
+  color: #6a6a6a;
 }
 
 .card .small:empty {
@@ -231,14 +233,14 @@ dialog h2 {
 .secondary {
   padding: 6px 12px;
   font-size: 0.875rem;
-  color: #0b5c6b;
+  color: #222222;
   background: white;
-  border: 1px solid #0b5c6b;
+  border: 1px solid #222222;
 }
 
 button:disabled {
-  color: #52606d;
-  background: #d5dbe0;
+  color: #595959;
+  background: #ebebeb;
   cursor: not-allowed;
 }
 
@@ -253,7 +255,7 @@ button:disabled {
 #change-details,
 #restore-welcome {
   padding: 4px 0;
-  color: #0b5c6b;
+  color: #222222;
   text-decoration: underline;
   background: none;
 }
@@ -338,7 +340,7 @@ button:disabled {
   padding: 4px 0;
   margin-top: 0;
   font-size: 0.875rem;
-  color: #52606d;
+  color: #6a6a6a;
 }
 
 #welcome-form label {
@@ -371,7 +373,7 @@ details {
 #save-note {
   margin: 0;
   padding: 4px 0;
-  color: #52606d;
+  color: #6a6a6a;
 }
 
 #restore-welcome {
@@ -388,7 +390,7 @@ details p {
 
 summary {
   width: fit-content;
-  color: #0b5c6b;
+  color: #222222;
   cursor: pointer;
 }
 
@@ -443,7 +445,7 @@ body.wide #heading-line {
 #sheet-note {
   margin: 8px 0;
   font-size: 0.875rem;
-  color: #52606d;
+  color: #6a6a6a;
 }
 
 #sheet {
@@ -452,7 +454,7 @@ body.wide #heading-line {
   border-spacing: 0;
   font-size: 0.875rem;
   background: white;
-  border: 1px solid #d5dbe0;
+  border: 1px solid #dddddd;
 }
 
 #sheet th,
@@ -461,7 +463,7 @@ body.wide #heading-line {
   text-align: left;
   vertical-align: top;
   overflow-wrap: anywhere;
-  border-bottom: 1px solid #d5dbe0;
+  border-bottom: 1px solid #dddddd;
 }
 
 /* The headings stay just below the filters while scrolling. */
@@ -469,7 +471,7 @@ body.wide #heading-line {
   position: sticky;
   top: 78px;
   overflow-wrap: normal;
-  background: #e3eef0;
+  background: #f7f7f7;
 }
 
 #sheet thead th:nth-child(1) { width: 11.5%; }
@@ -497,7 +499,7 @@ body.wide #heading-line {
 .edited-line {
   font-size: 0.75rem;
   font-weight: 400;
-  color: #52606d;
+  color: #6a6a6a;
 }
 
 #sheet thead .reminder {
@@ -531,7 +533,7 @@ body.wide #heading-line {
   padding: 2px 4px;
   margin: 0;
   font-size: 0.8125rem;
-  color: #0b5c6b;
+  color: #222222;
   text-decoration: underline;
   background: none;
 }
@@ -576,7 +578,7 @@ body.wide #heading-line {
   #sheet tbody tr {
     padding: 12px;
     background: white;
-    border: 1px solid #d5dbe0;
+    border: 1px solid #dddddd;
     border-radius: 8px;
   }
 
@@ -637,8 +639,8 @@ body.wide #heading-line {
   padding: 0 6px;
   margin-right: 12px;
   font-size: 0.75rem;
-  color: #52606d;
-  background: #e4e7eb;
+  color: #595959;
+  background: #ebebeb;
   border-radius: 10px;
 }
 
@@ -705,7 +707,7 @@ body.wide #heading-line {
 
   .wide #filters-button.on {
     color: white;
-    background: #0b5c6b;
+    background: #e00b41;
   }
 
   .wide #more-filters {
@@ -793,7 +795,7 @@ body.wide #heading-line {
 
   .row-line + .row-line {
     flex-wrap: wrap;
-    color: #52606d;
+    color: #6a6a6a;
   }
 
   .row-name {
@@ -808,7 +810,7 @@ body.wide #heading-line {
   }
 
   .row-arrow {
-    color: #52606d;
+    color: #6a6a6a;
   }
 
   .open .row-arrow {
@@ -818,8 +820,8 @@ body.wide #heading-line {
   .row-mark {
     padding: 0 6px;
     font-size: 0.75rem;
-    color: #3e4c59;
-    background: #e4e7eb;
+    color: #484848;
+    background: #ebebeb;
     border-radius: 10px;
   }
 
@@ -828,8 +830,8 @@ body.wide #heading-line {
   }
 
   .row-mark.ready {
-    color: #0b5c6b;
-    background: #d3e8ec;
+    color: #c1123f;
+    background: #ffe3e9;
   }
 
   .row-mark.not-saved {
@@ -851,7 +853,7 @@ body.wide #heading-line {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
     padding: 0 10px 10px;
-    border-color: #0b5c6b;
+    border-color: #e00b41;
   }
 
   #sheet .open th {
