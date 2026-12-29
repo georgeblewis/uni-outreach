@@ -4548,5 +4548,55 @@
     "instagramUrl": "https://www.instagram.com/kingsjsoc/",
     "pageUrl": "",
     "lastChecked": ""
+  },
+  {
+    "id": "reading-padel-society",
+    "name": "Padel Society",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorpadel/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-pole-fitness-society",
+    "name": "Surrey Pole Fitness Society",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surrey_polefitness/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-blockchain",
+    "name": "KCL Blockchain",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclblockchain/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-quantum-mechanics-society",
+    "name": "KCL Quantum Mechanics Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclquantummechanics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-pro-bono-society",
+    "name": "KCL Pro Bono Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclprobono/",
+    "pageUrl": "",
+    "lastChecked": ""
   }
 ]
