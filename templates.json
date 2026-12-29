@@ -1,0 +1,32 @@
+[
+  {
+    "id": "email-message",
+    "type": "first",
+    "route": "email",
+    "title": "Email message",
+    "subject": "Airbnb partnership for {society}",
+    "body": "Hi {society},\n\nI'm {name}, a student rep for Airbnb at the {university}. Airbnb is partnering with student societies this year, and I think you'd be a great fit.\n\nWhat you'd get:\n- A cash reward for your society once you hit a sign-up target, with more on top if you go past it\n- 10% off all Airbnb stays for a year for members who sign up and verify with UNiDAYS (up to £50 off the first booking, £30 after that)\n\nFriends outside the society count towards the target too, as long as they have UNiDAYS.\n\nIt's free, and all you'd do is share your link in your group chat and on your story.\n\nWould you like me to send over the partner handbook, or is there someone on your committee I should speak to? If it's not for you, just reply to say so and I won't email again.\n\nThanks,\n{name}"
+  },
+  {
+    "id": "instagram-message",
+    "type": "first",
+    "route": "instagram",
+    "title": "Instagram message",
+    "body": "Hey {society}! I'm {name}, a student rep for Airbnb at the {university}.\n\nAirbnb is partnering with societies here this year and I think you'd be a great fit.\n\nYour society gets a cash reward once you hit a sign-up target, with more on top if you go past it. Your members who sign up and verify with UNiDAYS get 10% off all Airbnb stays for a year (up to £50 off the first booking, £30 after that), for society trips or holidays with friends ✈️\n\nIt's free, and you'd just share a link in your group chat and on your story.\n\nWant me to send over the partner handbook? If it's not for you, just say and I won't message again."
+  },
+  {
+    "id": "general-message",
+    "type": "first",
+    "route": "none",
+    "title": "General message",
+    "body": "Hey {society}! I'm {name}, a student rep for Airbnb at the {university}.\n\nAirbnb is partnering with societies here this year and I think you'd be a great fit.\n\nYour society gets a cash reward once you hit a sign-up target, with more on top if you go past it. Your members who sign up and verify with UNiDAYS get 10% off all Airbnb stays for a year (up to £50 off the first booking, £30 after that), for society trips or holidays with friends ✈️\n\nIt's free, and you'd just share a link in your group chat and on your story.\n\nWant me to send over the partner handbook? If it's not for you, just say and I won't message again."
+  },
+  {
+    "id": "follow-up",
+    "type": "follow-up",
+    "route": "any",
+    "title": "Follow-up",
+    "subject": "Following up: Airbnb partnership for {society}",
+    "body": "Hey {society}, it's {name} again, the Airbnb student rep at the {university}. Just checking you saw my message about partnering with Airbnb and earning a cash reward for your society.\n\nHappy to send the handbook or answer any questions. If it's not for you, no worries, I won't message again 😊"
+  }
+]

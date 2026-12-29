@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Society Outreach</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <p id="page-message" role="status">Loading…</p>
+
+  <main id="welcome" hidden>
+    <h1 id="welcome-title">Welcome to Society Outreach</h1>
+    <p>Contact student societies and keep track of your progress.</p>
+    <form id="welcome-form" novalidate>
+      <label for="your-name">Your name</label>
+      <input id="your-name" type="text" autocomplete="name" aria-describedby="name-error">
+      <p id="name-error" role="alert"></p>
+      <label for="university">University</label>
+      <select id="university" aria-describedby="university-error">
+        <option value="" disabled hidden selected>Choose your university</option>
+      </select>
+      <p id="university-error" role="alert"></p>
+      <div id="share-area" hidden>
+        <label><input id="keep-share" type="checkbox" checked> <span id="keep-share-text"></span></label>
+        <p id="share-warning" class="error" role="status"></p>
+      </div>
+      <p>More than one rep at your uni? Agree who's messaging which societies before you start.</p>
+      <p>Your details, progress and templates are saved in this browser only. They won't appear on another device, and clearing your browsing data deletes them.</p>
+      <button id="save-details">Start</button>
+      <button id="cancel-details" class="secondary" type="button">Cancel</button>
+    </form>
+    <p id="restore-area">Used this site before? <button id="restore-welcome" type="button">Restore my progress</button></p>
+  </main>
+
+  <div id="rep-page" hidden>
+  <header>
+    <div id="heading-line">
+      <h1 id="rep-heading" tabindex="-1"></h1>
+      <button id="change-details" type="button" aria-label="Change your name or university">Change</button>
+    </div>
+    <div id="counts">
+      <p id="totals"></p>
+      <p id="daily-count" role="status"></p>
+    </div>
+    <p id="share-text"></p>
+    <div id="tools">
+      <button id="edit-templates" type="button">Edit my templates</button>
+      <details>
+        <summary>Moving to another device?</summary>
+        <p>Back up here, then restore the file on your other device.</p>
+        <button id="back-up" class="secondary" type="button">Back up my progress</button>
+        <button id="restore" class="secondary" type="button">Restore my progress</button>
+      </details>
+      <p id="save-note">Your progress saves automatically in this browser.</p>
+    </div>
+  </header>
+
+  <main>
+    <p id="reps-note">More than one rep? Agree who's messaging who first.</p>
+    <div class="filters">
+      <div id="search-area">
+        <label for="search">Search by name</label>
+        <input id="search" type="search" autocomplete="off">
+      </div>
+      <div id="more-filters">
+        <div>
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+        <div>
+          <label for="status-filter">Status</label>
+          <select id="status-filter">
+            <option value="">All statuses</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <p id="status" role="status"></p>
+    <div id="society-list"></div>
+  </main>
+  </div>
+
+  <dialog id="message-dialog" aria-labelledby="message-title">
+    <h2 id="message-title"></h2>
+    <label for="template">Template</label>
+    <select id="template"></select>
+    <div id="message-area">
+      <label for="message">Your message</label>
+      <textarea id="message" rows="8"></textarea>
+      <div id="email-area">
+        <button id="open-email" type="button">Open in email</button>
+        <button id="change-email" type="button" aria-label="Change your email app">Change</button>
+      </div>
+      <button id="open-instagram" type="button">Copy and open Instagram</button>
+      <button id="copy-message" class="secondary" type="button">Copy message</button>
+      <div id="email-picker" role="group" aria-labelledby="email-question" hidden>
+        <p id="email-question">Which email do you use?</p>
+      </div>
+      <p id="message-note" role="status"></p>
+      <button id="undo-contact" type="button" hidden>I didn't send this</button>
+    </div>
+    <form method="dialog">
+      <button>Close</button>
+    </form>
+  </dialog>
+
+  <dialog id="templates-dialog" aria-labelledby="templates-title">
+    <h2 id="templates-title">Edit my templates</h2>
+    <p>Saved in this browser only, unless you download them. {society}, {name} and {university} are filled in for you. Leave a box blank to use the default.</p>
+    <label for="edit-template">Template</label>
+    <select id="edit-template"></select>
+    <div id="edit-subject-area">
+      <label for="edit-subject">Email subject</label>
+      <input id="edit-subject" type="text">
+    </div>
+    <label for="edit-body">Message</label>
+    <textarea id="edit-body" rows="8"></textarea>
+    <button id="reset-template" class="secondary" type="button">Reset to default</button>
+    <button id="download-templates" class="secondary" type="button">Download my templates</button>
+    <button id="load-templates" class="secondary" type="button">Load templates</button>
+    <input id="template-file" type="file" accept=".json" hidden>
+    <p id="template-note" role="status"></p>
+    <form method="dialog">
+      <button>Close</button>
+    </form>
+  </dialog>
+
+  <footer>
+    <p>Built by George Lewis, Airbnb Uni Rep. Not an official Airbnb site.</p>
+  </footer>
+  <input id="progress-file" type="file" accept=".json" hidden>
+</body>
+</html>

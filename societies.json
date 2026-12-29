@@ -1,0 +1,4552 @@
+[
+  {
+    "id": "reading-book-society",
+    "name": "Book Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorbooksociety/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/book",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-film-society",
+    "name": "Film Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingunifilmsociety/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/film",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-photography-society",
+    "name": "Photography Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorphotographysoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/PhotographySociety",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-drama-society",
+    "name": "Reading University Drama Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ruds_drama/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/drama",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-music-society",
+    "name": "Reading University Music Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rumstagrams/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/music",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-salsa-society",
+    "name": "Salsa Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingunisalsasoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/Salsa",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-german-society",
+    "name": "German Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/germansoc_uor/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/german",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-italian-society",
+    "name": "Italian Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/italiansocietyuor/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/ItalianSociety",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-japanese-society",
+    "name": "Japanese Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorjpn/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/japanese",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-spanish-and-latin-american-society",
+    "name": "Spanish and Latin American Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor_slas/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/lass",
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "reading-act4africa",
+    "name": "Act4Africa",
+    "university": "University of Reading",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoract4africa/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/act4africa",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-albanian-society",
+    "name": "Albanian Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoralbaniansoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/AlbanianSociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-amnesty-international",
+    "name": "Amnesty International",
+    "university": "University of Reading",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoramnestyinternational/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/amnestyinternational",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-arab-society",
+    "name": "Arab Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/arsocreading/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/arab",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-association-of-british-and-chinese-university-students",
+    "name": "Association of British and Chinese University Students",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorabacus/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/AssociationofBritishChineseUniversityStudents",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-ballroom-and-latin",
+    "name": "Ballroom and Latin Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/reading.rubls/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/ballroom",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-bengali-society",
+    "name": "Bengali Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingbsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/bengalisociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-black-girls-space",
+    "name": "Black Girls Space",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/bgsrdg/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/Blackgirlsspace",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-brazilian-jiu-jitsu-society",
+    "name": "Brazilian Jiu Jitsu Society",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorbjj/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/BJJ",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-buddy-up",
+    "name": "Buddy Up!",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/buddyup_uor/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/buddyup",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-central-asian-society",
+    "name": "Central Asian Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor.cas/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/centralasian",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-desi-society",
+    "name": "Desi Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingdesisoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/desi",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-effective-altruism-society",
+    "name": "Effective Altruism Society",
+    "university": "University of Reading",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/eas_uor/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/effectivealtruism",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-filipino-society",
+    "name": "Filipino Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorfilsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/filipino",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-fine-art-society",
+    "name": "Fine Art Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ru.fineart/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/FineArtSociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-kashmiri-society",
+    "name": "Kashmiri Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingkashsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/KashmiriSociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-knitting-and-crochet-society",
+    "name": "Knitting and Crochet Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor_knitxcrochet/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/knittingcrochet",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-lgbt-society",
+    "name": "LGBT+ Society",
+    "university": "University of Reading",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/lgbtreading/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/lgbt",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-mahjong-society",
+    "name": "Mahjong Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uormahjong/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/MahjongSociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-nepalese-society",
+    "name": "Nepalese Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uornepsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/NepaleseSociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-north-african-society",
+    "name": "North African Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingnasoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/NorthAfricanSociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-pakistani-society",
+    "name": "Pakistani Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorpaksociety/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/pakistan",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-polish-society",
+    "name": "Polish Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorpolishsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/polish",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-pop-culture-society",
+    "name": "Pop Culture Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/popculturesociety.uor/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/popculture",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-glee-and-a-capella-society",
+    "name": "Reading Glee and A Capella Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/weareraca/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/gleeandacapella",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-malaysian-society",
+    "name": "Reading University Malaysian Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ru_msoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/rumsoc",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-society-for-arts-and-crafts",
+    "name": "Reading University Society for Arts and Crafts",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/RUSACSociety/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/rusac",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-romanian-and-moldovan-student-association",
+    "name": "Romanian and Moldovan Student Association",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor.romania.moldova/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/ROMSAR",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-russian-speakers-society",
+    "name": "Russian Speakers Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ru_rss/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/russian",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-swing-dance-society",
+    "name": "Swing Dance Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rulindyhoppers/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/swingdance",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-tamil-and-mallu-society",
+    "name": "Tamil and Mallu Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "readingtamilsoc@gmail.com",
+    "instagramUrl": "https://www.instagram.com/reading_tamilxmallusoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/tamil",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-the-languages-society",
+    "name": "The Languages Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor.languages_society/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/TheLanguagesSociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-third-culture-kids-society",
+    "name": "Third Culture Kids Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uortcks/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/UORTCKS",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-turkish-society",
+    "name": "Turkish Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/turkishsociety_rusu/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/turkish",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-ukrainian-society",
+    "name": "Ukrainian Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor.ukraine/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/ukrainian",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-wateraid",
+    "name": "WaterAid",
+    "university": "University of Reading",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/wateraiduor/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/wateraid",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-welsh-society",
+    "name": "Welsh Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorwelshsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/welsh",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-netball",
+    "name": "Netball Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/runetball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-tennis",
+    "name": "Tennis Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rutennisclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-basketball-womens",
+    "name": "Women's Basketball Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor_basketball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-rugby-union-mens",
+    "name": "Men's Rugby Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rurfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-rugby-union-womens",
+    "name": "Women's Rugby Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "ruwru_@outlook.com",
+    "instagramUrl": "",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/rugbyunionwomen",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-cheerleading",
+    "name": "Knights Cheerleading",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorknightscheer/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/cheerleading",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-boat-club-rowing",
+    "name": "Boat Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "rowing@reading.ac.uk",
+    "instagramUrl": "",
+    "pageUrl": "https://www.readinguniversityboatclub.co.uk/",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-american-football",
+    "name": "American Football Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingknightsaf/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/americanfootball",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-archery",
+    "name": "Archery Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingknightsarchers/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-badminton",
+    "name": "Badminton Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorbadminton/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/badminton",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-caving",
+    "name": "Caving Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingunicavers/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/caving",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-fencing",
+    "name": "Fencing Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor_fencing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-lacrosse",
+    "name": "Lacrosse Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rulacrosse/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-polo",
+    "name": "Polo Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingpoloclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-sub-aqua",
+    "name": "Sub Aqua Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/r.u.b.s.a.c/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-swimming-and-water-polo",
+    "name": "Swimming and Water Polo Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorwaterpolo/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-table-tennis",
+    "name": "Table Tennis Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uortabletennis/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-trampolining",
+    "name": "Trampolining Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/reading_tramps/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/trampolining",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-snowsports-rusno",
+    "name": "RUSNO Snowsports",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "readingsnowsports1@gmail.com",
+    "instagramUrl": "",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/snowsports",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-canoe",
+    "name": "Canoe Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor.kayaking/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/canoe",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-riding",
+    "name": "Riding Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor_equestrian/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/riding",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-korfball",
+    "name": "Korfball Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorkorfball/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/korfball",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-kendo",
+    "name": "Kendo Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorkendo/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/Kendo",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-kickboxing",
+    "name": "Kickboxing Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ru_kickboxing/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/kickboxing",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-knights-dance",
+    "name": "Knights Dance",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorknightsdance/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-clay-pigeon",
+    "name": "Clay Pigeon Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rucpsc2/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-mixed-hockey",
+    "name": "Mixed Hockey Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rumxh/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-athletics",
+    "name": "Athletics Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rukathletics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-law-society",
+    "name": "Law Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorlawsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/law",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-economics-society",
+    "name": "Economics Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rueconsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-accounting-society",
+    "name": "Accounting Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ruaccsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/accounting",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-history-society",
+    "name": "History Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ruhistory/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-geography-and-environmental-science-society",
+    "name": "Geography and Environmental Science Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor_ges.soc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/geography",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-psychology-society",
+    "name": "Psychology Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor.psychsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/PsychologySociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-zoology-society",
+    "name": "Zoology Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ruzoosoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/zoology",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-architecture-society",
+    "name": "Architecture Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/reading.arch.society/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/architecture",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-maths-society",
+    "name": "Maths Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uormathsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/maths",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-meteorology-society",
+    "name": "Meteorology Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rumetsoc/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/meteorology",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-philosophy-society",
+    "name": "Philosophy Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ruphilosophysociety/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/PhilosophySociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-model-united-nations",
+    "name": "Model United Nations Society",
+    "university": "University of Reading",
+    "category": "Politics",
+    "email": "rumunsociety@gmail.com",
+    "instagramUrl": "https://www.instagram.com/rumunsociety/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/rumun",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-band-society",
+    "name": "Band Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rubandsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-rock-society",
+    "name": "Rock Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingrocksociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-gaming-and-esports",
+    "name": "Gaming and eSports Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoresports/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/esports",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-k-pop-society",
+    "name": "K-pop Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rukpops/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/kpop",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-mature-and-postgraduate-society",
+    "name": "Mature and Postgraduate Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/maturestudents_uor/",
+    "pageUrl": "https://readingsu.co.uk/student-opportunities/view/maturestudents",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-cantonese-fellowship",
+    "name": "Cantonese Fellowship",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rucucantonesefellowship/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-catholic-society",
+    "name": "Catholic Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorcathsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-christian-union",
+    "name": "Christian Union",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingunicu/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-hindu-society",
+    "name": "Hindu Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nhsfreading/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-islamic-society",
+    "name": "Islamic Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-jewish-society",
+    "name": "Jewish Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingjewishsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-lighthouse-society",
+    "name": "Lighthouse Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readinglighthouse/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-mandarin-fellowship",
+    "name": "Mandarin Fellowship",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rucucfmandarinfellowship/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-orthodox-christian-society",
+    "name": "Orthodox Christian Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorchristianorthodoxsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-snowsports",
+    "name": "Surrey Snowsports",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.snowsports@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/su.snow/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/snowsports",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-lacrosse",
+    "name": "Surrey Lacrosse",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.lacrosse@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/tslacrosse/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/lacrosse",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-sailing",
+    "name": "Surrey Sailing",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.sailing@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/teamsurreysailing/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/sailing",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-netball",
+    "name": "Surrey Netball",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/teamsurreynetball/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/netball",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-surf-and-skate-club",
+    "name": "Surrey Surf and Skate Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreysurf/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/surf",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-badminton-club",
+    "name": "Surrey Badminton Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uosbc/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/badminton-club",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-cycling-and-triathlon",
+    "name": "Surrey Cycling and Triathlon",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uosurreycycling_tri/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/cycling-and-triathlon",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-law-society",
+    "name": "Surrey Law Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ussu.law/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/law-society",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-psychology-society",
+    "name": "Surrey Psychology Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreypsychologysociety/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/psychology",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-acs",
+    "name": "Surrey ACS",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "ussu.acs@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/surreyacs/",
+    "pageUrl": "https://surreyunion.org/your-activity/clubs-and-societies-a-z/african-and-caribbean-society",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-musical-theatre-society",
+    "name": "Surrey Musical Theatre Society",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "ussu.musicaltheatre@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/ussu_mtsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-theatre-society",
+    "name": "Surrey Theatre Society",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ussutheatresoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-film-society",
+    "name": "Surrey Film Society",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyfilmsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-snowsports",
+    "name": "King's Snowsports",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kings.snowsports/",
+    "pageUrl": "https://www.kclsu.org/organisation/11097/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-netball",
+    "name": "KCL Netball",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingsnetball_kcl/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/kclnetballclub/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-netball",
+    "name": "GKT Netball",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingsnetball_gkt/",
+    "pageUrl": "https://www.kclsu.org/organisation/6974/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mens-rugby",
+    "name": "KCL Men's Rugby",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclrfc/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6897/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-cheerleading",
+    "name": "KCL Cheerleading",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcllions/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-badminton",
+    "name": "KCL Badminton",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.badminton/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/kclbadminton/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womens-volleyball",
+    "name": "KCL Women's Volleyball",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "kclvolleyballclub@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclwvc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mens-volleyball",
+    "name": "KCL Men's Volleyball",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmvc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-boat-club",
+    "name": "KCL Boat Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "kclbcrowing@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kings_rowing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-hiking-club",
+    "name": "KCL Hiking Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclhiking/",
+    "pageUrl": "https://www.kclsu.org/organisation/kclhikingsociety/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-surf-club",
+    "name": "KCL Surf Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclsurfclub/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/18112/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-sailing-team",
+    "name": "King's Sailing Team",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclsailing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-economics-and-finance-society",
+    "name": "KCL Economics and Finance Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "kingsefs@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kcl.efs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-psychology-society",
+    "name": "KCL Psychology Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclpsychsoc/",
+    "pageUrl": "https://www.kclsu.org/organisation/11421/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-postgraduate-law-society",
+    "name": "KCL Postgraduate Law Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclpgls/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-politics-philosophy-and-law-society",
+    "name": "KCL Politics, Philosophy and Law Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclpplsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-elsa",
+    "name": "ELSA KCL",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/elsa_kcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-french-society",
+    "name": "KCL French Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclfrenchsociety/",
+    "pageUrl": "https://www.kclsu.org/organisation/6610/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-spanish-society",
+    "name": "KCL Spanish Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclspanishsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-india-society",
+    "name": "KCL India Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclindiasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-acs",
+    "name": "KCL ACS",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_acs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-scottish-society",
+    "name": "KCL Scottish Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "kclscottishsoc@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclscottishsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-dance-society",
+    "name": "KCL Dance Society",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcldancesoc/",
+    "pageUrl": "https://www.kclsu.org/organisation/6449/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-music-society",
+    "name": "KCL Music Society",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmusicsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-musical-theatre-society",
+    "name": "King's Musical Theatre Society",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kmtsoc/",
+    "pageUrl": "https://www.kclsu.org/organisation/7247/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-musical-theatre",
+    "name": "GKT Musical Theatre",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/gktmusicaltheatre/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-politics-society",
+    "name": "KCL Politics Society",
+    "university": "King's College London",
+    "category": "Politics",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclpolitics/",
+    "pageUrl": "https://www.kclsu.org/organisation/7380/",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-mens-football",
+    "name": "Surrey Men's Football",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uosfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-womens-football",
+    "name": "Surrey Women's Football",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoswfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-rugby-club",
+    "name": "Surrey Rugby Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/usrfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-dance-squad",
+    "name": "Surrey Dance Squad",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreydancesquad/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-boat-club",
+    "name": "Surrey Boat Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.boat@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/usbcrowing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-canoe-club",
+    "name": "Surrey Canoe Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyunicanoe/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-stingers",
+    "name": "Surrey Stingers",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.americanfootball@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/surreystingers/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-equestrian-club",
+    "name": "Surrey Equestrian Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uos_equestrian/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-biosciences-society",
+    "name": "Surrey Biosciences Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreybiosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-vetsoc",
+    "name": "Surrey VetSoc",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyvetsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-compsoc",
+    "name": "Surrey CompSoc",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreycompsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-malaysian-society",
+    "name": "Surrey Malaysian Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreymsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-indian-student-association",
+    "name": "Surrey Indian Student Association",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/isasurrey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-anime-and-manga-society",
+    "name": "Surrey Anime and Manga Society",
+    "university": "University of Surrey",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/unisamsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-hockey",
+    "name": "KCL Hockey",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclhockey/",
+    "pageUrl": "https://www.kclsu.org/organisation/6890/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womens-rugby",
+    "name": "KCL Women's Rugby",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclwrfc/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6939/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-womens-rugby",
+    "name": "GKT Women's Rugby",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/gktwrfc/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/gktwrfc/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-lacrosse",
+    "name": "KCL Lacrosse",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_lacrosse/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-athletics-and-cross-country",
+    "name": "KCL Athletics and Cross Country",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclaxc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-swimming-and-water-polo",
+    "name": "KCL Swimming and Water Polo",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "kclswimandpolo@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclswp/",
+    "pageUrl": "https://www.kclsu.org/organisation/7618/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-fencing-club",
+    "name": "KCL Fencing Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclfencing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-law-society",
+    "name": "KCL Law Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "kcllsgeneral@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kcllawsoc/",
+    "pageUrl": "https://www.kcllawsociety.com/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-commercial-law-society",
+    "name": "KCL Commercial Law Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclcommerciallawsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-business-club",
+    "name": "King's Business Club",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingsbusinessclub/",
+    "pageUrl": "https://www.kingsbusinessclub.co.uk/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-geography-society",
+    "name": "KCL Geography Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclgeogsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-turkish-society",
+    "name": "KCL Turkish Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclturkishsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-polish-society",
+    "name": "KCL Polish Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "hello.kclpolishsociety@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclpolishsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-german-society",
+    "name": "KCL German Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclgermansoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-hellenic-society",
+    "name": "KCL Hellenic Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclhellenicsoc/",
+    "pageUrl": "https://www.kclsu.org/organisation/10359/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-chinese-society",
+    "name": "KCL Chinese Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclcs_2425/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-malaysian-society",
+    "name": "KCL Malaysian Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmsoc/",
+    "pageUrl": "https://www.kclsu.org/organisation/10821/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-pakistan-society",
+    "name": "KCL Pakistan Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclpaksoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mallu-society",
+    "name": "KCL Mallu Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmallusociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-arab-society",
+    "name": "KCL Arab Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingsarabsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-irish-society",
+    "name": "KCL Irish Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclirishsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-catholic-society",
+    "name": "KCL Catholic Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclcathsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-ahlulbayt-islamic-society",
+    "name": "King's AhlulBayt Islamic Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclabsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-film-society",
+    "name": "KCL Film Society",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclfilmsociety/",
+    "pageUrl": "https://www.kclsu.org/organisation/6575/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-photography-society",
+    "name": "KCL Photography Society",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclphotographysoc/",
+    "pageUrl": "https://www.kclsu.org/groups/activities/join/7345/",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-water-polo",
+    "name": "Surrey Water Polo",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.waterpolo@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/uos_waterpolo/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-womens-rugby",
+    "name": "Surrey Women's Rugby",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/usrfcwomens/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-volleyball",
+    "name": "Surrey Volleyball",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.volleyball@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/teamsurreyvolleyball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-futsal-club",
+    "name": "Surrey Futsal Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uosfutsal/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-touch-rugby",
+    "name": "Surrey Touch Rugby",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/usrfctouch/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-ballroom-and-latin-dance",
+    "name": "Surrey Ballroom and Latin Dance",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.ballroom@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/surreybldc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-gymnastics-club",
+    "name": "Surrey Gymnastics Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.gymnastics@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/uosurrey_gymnastics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-opa",
+    "name": "Opa Surrey",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/opasurrey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-hkpass",
+    "name": "Surrey HKPASS",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyhkpass/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-arab-society",
+    "name": "Surrey Arab Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uos.arabsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-food-and-wine-society",
+    "name": "Surrey Food and Wine Society",
+    "university": "University of Surrey",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/fwsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-photosoc",
+    "name": "Surrey PhotoSoc",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/photosocsurrey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womens-football",
+    "name": "KCL Women's Football",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclwfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-womens-football",
+    "name": "GKT Women's Football",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/gktwfc/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/gktwomensfootball/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-mens-football",
+    "name": "GKT Men's Football",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/gkt_fc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womens-cricket",
+    "name": "KCL Women's Cricket",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclwcc/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6918/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womens-basketball",
+    "name": "KCL Women's Basketball",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_womensbasketball/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6274/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-karate-club",
+    "name": "KCL Karate Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "kclkarate.team@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kcl_karate/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-kendo-club",
+    "name": "KCL Kendo Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.kendo/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-table-tennis-club",
+    "name": "KCL Table Tennis Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclttc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-classics-society",
+    "name": "KCL Classics Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "kclclassicssoc@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclclassics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-cyber-security-society",
+    "name": "KCL Cyber Security Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclcybersociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mathsoc",
+    "name": "KCL MathSoc",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_mathsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-chemistry-society",
+    "name": "KCL Chemistry Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "kclchemsoc@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclchemsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-biomedical-sciences-society",
+    "name": "KCL Biomedical Sciences Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclbiomedsociety/",
+    "pageUrl": "https://www.kclsu.org/organisation/11709/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-biotechnology-and-synthetic-biology-society",
+    "name": "King's Biotechnology and Synthetic Biology Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclbiotechsynbio/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-war-studies-society",
+    "name": "KCL War Studies Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclwarstudiessoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-international-relations-society",
+    "name": "KCL International Relations Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclinternationalrelations/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-art-business-society",
+    "name": "King's Art Business Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingsartbusiness/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-luxury-industry-society",
+    "name": "KCL Luxury Industry Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.luxurysoc/",
+    "pageUrl": "https://www.kclsu.org/groups/activities/join/26727/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-tamil-society",
+    "name": "KCL Tamil Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "kcltamilsociety@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kcltamilsoc/",
+    "pageUrl": "https://www.kclsu.org/organisation/7646/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-sikh-society",
+    "name": "KCL Sikh Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingssikhs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-sri-lankan-society",
+    "name": "KCL Sri Lankan Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclsrilankansociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-bangladesh-society",
+    "name": "KCL Bangladesh Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "kclbds@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclbsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-iranian-society",
+    "name": "KCL Iranian Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcliraniansoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-lebanese-society",
+    "name": "KCL Lebanese Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcllebsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-latin-american-society",
+    "name": "KCL Latin American Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/latam.kcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-bhangra",
+    "name": "KCL Bhangra",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclbhangra/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-fashion-society",
+    "name": "KCL Fashion Society",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "kclfashionsoc@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclfashionsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-debating-society",
+    "name": "KCL Debating Society",
+    "university": "King's College London",
+    "category": "Politics",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcldebating/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-global-social-justice-society",
+    "name": "KCL Global Social Justice Society",
+    "university": "King's College London",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclgsjsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-taylor-swift-society",
+    "name": "KCL Taylor Swift Society",
+    "university": "King's College London",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/swiftsockcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-literary-society",
+    "name": "KCL Literary Society",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcllitsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-hockey-club",
+    "name": "Surrey Hockey Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.hockey@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/uoshc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-basketball-club",
+    "name": "Surrey Basketball Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.basketball@surrey.ac.uk",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-table-tennis-club",
+    "name": "Surrey Table Tennis Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uostabletennisclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-tennis-club",
+    "name": "Surrey Tennis Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyunitennis/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-running-and-athletics-club",
+    "name": "Surrey Running and Athletics Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uos.running/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-taekwondo",
+    "name": "Surrey Taekwondo",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/teamsurreytaekwondo/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-mma",
+    "name": "Surrey MMA",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyunimma/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-ultimate",
+    "name": "Team Surrey Ultimate",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.ultimate@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/teamsurreyultimate/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-economics-and-finance-society",
+    "name": "Surrey Economics and Finance Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "surreyefs@outlook.com",
+    "instagramUrl": "https://www.instagram.com/surreyefs_/",
+    "pageUrl": "https://www.surreyefs.org/",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-midsoc",
+    "name": "Surrey MidSoc",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "ussu.midwifery@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/uosmidsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-paramedic-society",
+    "name": "Surrey Paramedic Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyparasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-nutrition-and-dietetics-society",
+    "name": "Surrey Nutrition and Dietetics Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/dieteticsatsurrey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-chemistry-society",
+    "name": "Surrey Chemistry Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "ussu.chemsoc@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/chemsoc.uos/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-mechsoc",
+    "name": "Surrey MechSoc",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/mechsoc.surrey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-women-in-engineering-society",
+    "name": "Surrey Women in Engineering Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreywes/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-islamic-society",
+    "name": "Surrey Islamic Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "ussu.islamic@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/surreyislamicsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-sikh-society",
+    "name": "Surrey Sikh Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreysikhsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-hong-kong-society",
+    "name": "Surrey Hong Kong Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyhksoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-pakistan-society",
+    "name": "Surrey Pakistan Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreypaksoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-tamil-society",
+    "name": "Surrey Tamil Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "ussu.tamil@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/surreytsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-lgbt-society",
+    "name": "Surrey LGBT+ Society",
+    "university": "University of Surrey",
+    "category": "Campaigns & Causes",
+    "email": "ussu.lgbtplus@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/ussu.lgbt/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-video-game-society",
+    "name": "Surrey Video Game Society",
+    "university": "University of Surrey",
+    "category": "Hobbies & Interests",
+    "email": "ussu.svgs@surrey.ac.uk",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-stagtv",
+    "name": "StagTV",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/stagtvsurrey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-big-band",
+    "name": "Surrey Big Band",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uosbigband/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-womens-football-club",
+    "name": "Women's Football Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/_ruwfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-cricket-club",
+    "name": "Cricket Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rucricketclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-squash-club",
+    "name": "Squash Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor_squash/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-zumba-society",
+    "name": "Zumba Society",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/zumba_uor/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-entrepreneurship-society",
+    "name": "Entrepreneurship Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingentrepreneurs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-classics-society",
+    "name": "Classics Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ruclassicssociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-junction11-radio",
+    "name": "Junction11 Radio",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/junction11radio/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-cricket-club",
+    "name": "Surrey Cricket Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uos_cricket/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-archery",
+    "name": "Team Surrey Archery",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.archery@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/teamsurreyarchery/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-angels-cheerleading",
+    "name": "Surrey Angels Cheerleading",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyangels_/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-jiu-jitsu-club",
+    "name": "Surrey Jiu Jitsu Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.surreyjitsu.org/",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-business-society",
+    "name": "Surrey Business Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreybusinesssociety/",
+    "pageUrl": "https://linktr.ee/surreybusinesssociety",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-filipino-society",
+    "name": "Surrey Filipino Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyfilipinosociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-bhangra-society",
+    "name": "Surrey Bhangra Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreybhangrasociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-sustainability-society",
+    "name": "Surrey Sustainability Society",
+    "university": "University of Surrey",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreysustainabilitysoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mens-football",
+    "name": "KCL Men's Football",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclfootballclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mens-cricket",
+    "name": "KCL Men's Cricket",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclcricketclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-golf-society",
+    "name": "KCL Golf Society",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclgolf/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-motorsport-club",
+    "name": "KCL Motorsport Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_motorsport/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-brazilian-jiu-jitsu",
+    "name": "KCL Brazilian Jiu Jitsu",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclbjj/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gymnastics",
+    "name": "KCL Gymnastics",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclgymnastics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-women-in-business",
+    "name": "KCL Women in Business",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclwomeninbusiness/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-investment-society",
+    "name": "King's Investment Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.investment/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-venture-capital-society",
+    "name": "King's Venture Capital Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclventurecapital/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-green-finance-society",
+    "name": "KCL Green Finance Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/greenfinancekcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-sports-business-club",
+    "name": "King's Sports Business Club",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingssportsbusiness/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-bar-and-mooting-society",
+    "name": "KCL Bar and Mooting Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclbms/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-dental-society",
+    "name": "KCL Dental Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcldentalsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womxn-in-dentistry-society",
+    "name": "KCL Womxn in Dentistry Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/womxnindentistry.kcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-emergency-medicine-society",
+    "name": "KCL Emergency Medicine Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclemergencymed/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-radiology-society",
+    "name": "KCL Radiology Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclradiologysociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-pharmacology-society",
+    "name": "KCL Pharmacology Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclpharmacologysociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-clinical-pharmacology-society",
+    "name": "KCL Clinical Pharmacology Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_cps/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-neuroscience-society",
+    "name": "KCL Neuroscience Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclneuroscience/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womxn-in-physics",
+    "name": "KCL Womxn in Physics",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_wip/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-women-in-computer-science",
+    "name": "KCL Women in Computer Science",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/wicskcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-history-society",
+    "name": "KCL History Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclhistorysociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-english-society",
+    "name": "KCL English Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclenglishsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-liberal-arts-society",
+    "name": "KCL Liberal Arts Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclliberalarts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-diplomacy-society",
+    "name": "KCL Diplomacy Society",
+    "university": "King's College London",
+    "category": "Politics",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.diplomacy/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-islamic-society",
+    "name": "KCL Islamic Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-christian-union-strand",
+    "name": "KCL Christian Union (Strand)",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclcu/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-guys-christian-union",
+    "name": "KCL Guy's Christian Union",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/guys_cu/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-thai-society",
+    "name": "KCL Thai Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclthaisociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-hkpass",
+    "name": "KCL HKPASS",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.hkpass/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-north-african-society",
+    "name": "KCL North African Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclnasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-saudi-society",
+    "name": "KCL Saudi Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/SaudiSocietyKCL/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-czech-and-slovak-society",
+    "name": "KCL Czech and Slovak Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_czech_slovak_society/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-comedy-club",
+    "name": "KCL Comedy Club",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclcomedyclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-tech-crew",
+    "name": "King's Tech Crew",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingstechcrew/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-chess-society",
+    "name": "KCL Chess Society",
+    "university": "King's College London",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclchessclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-wholesome-society",
+    "name": "KCL Wholesome Society",
+    "university": "King's College London",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclwholesomesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-squash-club",
+    "name": "KCL Squash Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclsquashclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mountaineering-and-climbing-club",
+    "name": "KCL Mountaineering and Climbing Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mens-basketball",
+    "name": "KCL Men's Basketball",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_mensbasketball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-fitnestic",
+    "name": "Fitnestic KCL",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclfitnestic/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-pharmacy-society",
+    "name": "KCL Pharmacy Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclpharmsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-physio-society",
+    "name": "KCL Physio Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclphysio/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-nutrition-and-dietetics-society",
+    "name": "KCL Nutrition and Dietetics Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclnutritionanddieteticssoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-nursing-and-midwifery-society",
+    "name": "KCL Nursing and Midwifery Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclnms/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-graduate-entry-medicine-society",
+    "name": "KCL Graduate Entry Medicine Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclgems/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-lifestyle-medicine-society",
+    "name": "KCL Lifestyle Medicine Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcllifemed/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-medtech",
+    "name": "King's MedTech",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingsmedtech/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-robotics-society",
+    "name": "KCL Robotics Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.robotics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-quantum-information-society",
+    "name": "KCL Quantum Information Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclqis/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-legal-tech-society",
+    "name": "KCL Legal Tech Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcllegaltech/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-life-science-consulting-and-careers-society",
+    "name": "KCL Life Science Consulting and Careers Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.lifesciconsultingsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-bame-in-the-city",
+    "name": "KCL BAME in the City",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclbameinthecity/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-ppe-society",
+    "name": "King's PPE Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclppe/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-minorities-and-philosophy",
+    "name": "KCL Minorities and Philosophy",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_map/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-theology-and-religious-studies-society",
+    "name": "KCL Theology and Religious Studies Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcltrssoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-digital-culture-society",
+    "name": "KCL Digital Culture Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcldcs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-hindu-society",
+    "name": "KCL Hindu Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclhindusoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-krishna-consciousness-society",
+    "name": "KCL Krishna Consciousness Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingskcsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-korean-hallyu-society",
+    "name": "KCL Korean Hallyu Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclhallyu/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-filipino-society",
+    "name": "KCL Filipino Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclfilsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-nepalese-society",
+    "name": "KCL Nepalese Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_nepsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-east-african-society",
+    "name": "KCL East African Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcleastafricansoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-nordic-society",
+    "name": "KCL Nordic Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclnordic/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-bulgarian-society",
+    "name": "KCL Bulgarian Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/bulgarian.society.kcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-russian-speaking-society",
+    "name": "KCL Russian-Speaking Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclrss/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-ukrainian-society",
+    "name": "KCL Ukrainian Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.ukr/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-kurdish-society",
+    "name": "KCL Kurdish Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "kclkurdishsociety@outlook.com",
+    "instagramUrl": "https://www.instagram.com/kclkurdishsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-players",
+    "name": "The King's Players",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclkingsplayers/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-radio",
+    "name": "KCL Radio",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "kclradiosociety@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclradio/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-roar-news",
+    "name": "Roar News",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/roar.news/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-kingstv",
+    "name": "KingsTV",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingstvlondon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gaming-and-esports",
+    "name": "KCL Gaming and Esports",
+    "university": "King's College London",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclge/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-anime-and-manga-society",
+    "name": "KCL Anime and Manga Society",
+    "university": "King's College London",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclanimangasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-formula-1-society",
+    "name": "KCL Formula 1 Society",
+    "university": "King's College London",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/f1kcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mature-students-society",
+    "name": "KCL Mature Students Society",
+    "university": "King's College London",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmaturestudents/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-unicef",
+    "name": "KCL UNICEF",
+    "university": "King's College London",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclunicef/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-liberal-democrats",
+    "name": "KCL Liberal Democrats",
+    "university": "King's College London",
+    "category": "Politics",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcllibdems/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-conservative-association",
+    "name": "KCL Conservative Association",
+    "university": "King's College London",
+    "category": "Politics",
+    "email": "contact@kclca.org",
+    "instagramUrl": "https://www.instagram.com/kcltories/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-mens-football-club",
+    "name": "Men's Football Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "rufcfbpage@gmail.com",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-sailing-and-windsurfing-club",
+    "name": "Sailing and Windsurfing Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uor_sailing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-boxing-club",
+    "name": "Boxing Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorboxing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-bellydance-society",
+    "name": "Bellydance Society",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/rubellydance_/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-dodgeball-club",
+    "name": "Surrey Dodgeball Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uosdodgeball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-nursing-society",
+    "name": "Surrey Nursing Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uosnursingsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-bengali-society",
+    "name": "Surrey Bengali Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreybsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-nepalese-society",
+    "name": "Surrey Nepalese Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sunsfamilyy/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-thai-society",
+    "name": "Surrey Thai Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uosthaisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-book-club",
+    "name": "Surrey Book Club",
+    "university": "University of Surrey",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ussubookclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-baking-society",
+    "name": "Surrey Baking Society",
+    "university": "University of Surrey",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uos_baking_society/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-gamesoc",
+    "name": "Surrey GameSoc",
+    "university": "University of Surrey",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreygamesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-the-stag",
+    "name": "The Stag",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "ussu.thestag@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/thestagsurrey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-stag-radio",
+    "name": "Stag Radio",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/stagradio/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-desi-society",
+    "name": "Surrey Desi Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreydesisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-singapore-society",
+    "name": "Surrey Singapore Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreysingsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-japanese-society",
+    "name": "Surrey Japanese Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/japasoc_surrey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-kuwaiti-society",
+    "name": "Surrey Kuwaiti Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyxkuwait/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-christian-union",
+    "name": "Surrey Christian Union",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreycu/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-ahlulbayt-islamic-society",
+    "name": "Surrey Ahlulbayt Islamic Society",
+    "university": "University of Surrey",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyabsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-ice-skating-society",
+    "name": "Surrey Ice Skating Society",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyicesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-salsa-and-bachata-society",
+    "name": "Surrey Salsa and Bachata Society",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uos.salsabachatasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-zoological-society",
+    "name": "Surrey Zoological Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreyzoosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-poker-society",
+    "name": "Surrey Poker Society",
+    "university": "University of Surrey",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ussupoker/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-volleyball-club",
+    "name": "Volleyball Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "volleyball.reading@mail.com",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-electronic-music-society-rems",
+    "name": "Electronic Music Society (REMS)",
+    "university": "University of Reading",
+    "category": "Arts",
+    "email": "info@readingems.uk",
+    "instagramUrl": "https://www.instagram.com/readingems/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-poker-society",
+    "name": "Poker Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingunipoker/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-bird-society",
+    "name": "Bird Society",
+    "university": "University of Reading",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingbirdsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-muay-thai",
+    "name": "KCL Muay Thai",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmuaythai/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/7240/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-barbell-club",
+    "name": "KCL Barbell Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclbarbell/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/11079/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-equestrian-club",
+    "name": "KCL Equestrian Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclequestrianclub/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/9073/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-padel-club",
+    "name": "KCL Padel Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_padel/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/28389/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-triathlon",
+    "name": "KCL Triathlon",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcltriathlon/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/7702/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-cycling-club",
+    "name": "King's Cycling Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingscyclingclub/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6281/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-amateur-boxing",
+    "name": "KCL Amateur Boxing",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6302/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-american-football",
+    "name": "KCL American Football",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "kclregents@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclregents/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6169/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-fite",
+    "name": "KCL FITE",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6589/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-formula-student-racing",
+    "name": "KCL Formula Student Racing",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/formulastudent/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-futsal",
+    "name": "KCL Futsal",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/kclfutsal/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womens-handball",
+    "name": "KCL Women's Handball",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/22865/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-mens-hockey",
+    "name": "GKT Men's Hockey",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6960/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-womens-hockey",
+    "name": "GKT Women's Hockey",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6988/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-ice-skating-club",
+    "name": "KCL Ice Skating Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/kclwolves/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-jiu-jitsu",
+    "name": "KCL Jiu Jitsu",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6855/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-kabaddi",
+    "name": "KCL Kabaddi",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/9820/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-northern-praying-mantis-kung-fu",
+    "name": "KCL Northern Praying Mantis Kung Fu",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/24748/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-pole-fitness",
+    "name": "KCL Pole Fitness",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "kclpolefitness@gmail.com",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/polefitness/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-polo-club",
+    "name": "KCL Polo Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/kclpoloclub/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-rifle-club",
+    "name": "KCL Rifle Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/rifle/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-mens-rugby",
+    "name": "GKT Men's Rugby",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/guys_hospital_rfc/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/6967/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-running-society",
+    "name": "GKT Running Society",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/29967/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-skate",
+    "name": "KCL Skate",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/rollerskating/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-skateboarding-society",
+    "name": "KCL Skateboarding Society",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/28408/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-snooker-and-pool",
+    "name": "KCL Snooker and Pool",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/11939/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-taekwondo",
+    "name": "KCL Taekwondo",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "kingscollegetkd@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kcltkd/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/7632/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-tennis-club",
+    "name": "KCL Tennis Club",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "admin@kcltennis.org",
+    "instagramUrl": "https://www.instagram.com/kcltennis/",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/8540/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-ultimate-frisbee",
+    "name": "KCL Ultimate Frisbee",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/7730/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-yoga-society",
+    "name": "KCL Yoga Society",
+    "university": "King's College London",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "",
+    "pageUrl": "https://www.kclsu.org/groups/sports/join/28445/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-medical-students-association",
+    "name": "GKT Medical Students' Association",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/gktmsa/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-accounting-and-finance-society",
+    "name": "KCL Accounting and Finance Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_anfsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-mergers-and-acquisitions-society",
+    "name": "KCL Mergers and Acquisitions Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmandasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-real-estate-and-property-society",
+    "name": "King's Real Estate and Property Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingsreps/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-180-degrees-consulting",
+    "name": "180 Degrees Consulting KCL",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/180dckcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-negotiation-society",
+    "name": "KCL Negotiation Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclnegosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-data-science-society",
+    "name": "KCL Data Science Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcldatasciencesociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-african-caribbean-medical-society",
+    "name": "KCL African Caribbean Medical Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/acms_kcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-women-in-medicine-society",
+    "name": "KCL Women in Medicine Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclwim/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-womxn-in-engineering",
+    "name": "KCL Womxn in Engineering",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclwie/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gp-society",
+    "name": "KCL GP Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_gpsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-ophthalmology-society",
+    "name": "KCL Ophthalmology Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.osoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-acute-internal-medicine-society",
+    "name": "GKT Acute Internal Medicine Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/gktaims/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-clinical-and-academic-research-society",
+    "name": "KCL Clinical and Academic Research Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.cars/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-health-humanities-society",
+    "name": "KCL Health Humanities Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclhealthhumanities/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-abacus",
+    "name": "KCL ABACUS",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclabacus/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-desi-society",
+    "name": "KCL Desi Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kingsdesisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-southeast-asian-society",
+    "name": "KCL Southeast Asian Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclseasociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-insa",
+    "name": "INSA King's College London",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/insaatkings/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-chinese-students-and-scholars-association",
+    "name": "KCL Chinese Students and Scholars Association",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl_cssa/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-uae-society",
+    "name": "KCL UAE Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uaeskcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-somali-society",
+    "name": "KCL Somali Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclsomalisociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-albanian-society",
+    "name": "KCL Albanian Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclalbsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-australia-and-new-zealand-society",
+    "name": "KCL Australia and New Zealand Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclanzsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-indian-political-society",
+    "name": "KCL Indian Political Society",
+    "university": "King's College London",
+    "category": "Politics",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/indianpolsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-93-club",
+    "name": "93% Club KCL",
+    "university": "King's College London",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/93clubkcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-star",
+    "name": "KCL STAR",
+    "university": "King's College London",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcl.star/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-ecosoc",
+    "name": "KCL EcoSoc",
+    "university": "King's College London",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclecosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-rolling-tones",
+    "name": "The Rolling Tones",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/therollingtoneskcl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-gkt-music-society",
+    "name": "GKT Music Society",
+    "university": "King's College London",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/gktmusicsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-makers-society",
+    "name": "KCL Makers' Society",
+    "university": "King's College London",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclmakers/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-squash-club",
+    "name": "Surrey Squash Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.squash@surrey.ac.uk",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-trampoline-club",
+    "name": "Surrey Trampoline Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/teamsurreytramp/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-politics-society",
+    "name": "Surrey Politics Society",
+    "university": "University of Surrey",
+    "category": "Politics",
+    "email": "ussu.politics@surrey.ac.uk",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-stage-crew",
+    "name": "Surrey Stage Crew",
+    "university": "University of Surrey",
+    "category": "Arts",
+    "email": "ussu.crew@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/surreystagecrew/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-italian-society",
+    "name": "KCL Italian Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "italiansociety.kcl@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclitalians/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-singapore-society",
+    "name": "KCL Singapore Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "kclsingsoc@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclsingsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-hockey-club",
+    "name": "Hockey Club",
+    "university": "University of Reading",
+    "category": "Sports",
+    "email": "readinguniversityhockeyclub@gmail.com",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-finance-society",
+    "name": "Finance Society",
+    "university": "University of Reading",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uorfinancesoc/",
+    "pageUrl": "https://uorfinance.com/",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-afro-caribbean-society",
+    "name": "Afro-Caribbean Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/readingacs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "reading-international-society",
+    "name": "International Society",
+    "university": "University of Reading",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/internationalsreading/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-chemical-engineering-society",
+    "name": "Surrey Chemical Engineering Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surrey_chemengsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-tech-society",
+    "name": "KCL Tech Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kcltech/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-indonesian-society",
+    "name": "KCL Indonesian Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "kcl.indosoc@gmail.com",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-neurosurgery-society",
+    "name": "KCL Neurosurgery Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "kclneurosurgicalsociety@gmail.com",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-smile-society",
+    "name": "KCL Smile Society",
+    "university": "King's College London",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/kclsmilesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-japan-society",
+    "name": "KCL Japan Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "kcljapansociety@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kcljapansociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-lgbtq-society",
+    "name": "KCL LGBTQ+ Society",
+    "university": "King's College London",
+    "category": "Campaigns & Causes",
+    "email": "lgbtqkcl@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kclgbt/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-civil-engineering-society",
+    "name": "Surrey Civil Engineering Society",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surreycivsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-disney-society",
+    "name": "Surrey Disney Society",
+    "university": "University of Surrey",
+    "category": "Hobbies & Interests",
+    "email": "ussu.disney@surrey.ac.uk",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-karting-club",
+    "name": "Surrey Karting Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.karting@surrey.ac.uk",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-karate-club",
+    "name": "Surrey Karate Club",
+    "university": "University of Surrey",
+    "category": "Sports",
+    "email": "ussu.karate@surrey.ac.uk",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-peryton-space",
+    "name": "Peryton Space",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/perytonspace/",
+    "pageUrl": "https://peryton.space/",
+    "lastChecked": ""
+  },
+  {
+    "id": "surrey-team-surtes-formula-student",
+    "name": "Team SURTES (Formula Student)",
+    "university": "University of Surrey",
+    "category": "Academic & Career",
+    "email": "teamsurtes@surrey.ac.uk",
+    "instagramUrl": "https://www.instagram.com/teamsurtes/",
+    "pageUrl": "https://www.teamsurtes.com/",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-st-john-ambulance",
+    "name": "KCL St John Ambulance",
+    "university": "King's College London",
+    "category": "Campaigns & Causes",
+    "email": "kcl@sja.org.uk",
+    "instagramUrl": "https://www.instagram.com/kclxsja/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "kcl-jewish-society",
+    "name": "KCL Jewish Society",
+    "university": "King's College London",
+    "category": "Culture & Faith",
+    "email": "kcljewishsociety@gmail.com",
+    "instagramUrl": "https://www.instagram.com/kingsjsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  }
+]

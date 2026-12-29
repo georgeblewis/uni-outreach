@@ -1,0 +1,5 @@
+# Reps' own template wording: never commit
+my-society-templates*.json
+
+# Reps' own progress backups: never commit
+my-society-progress*.json

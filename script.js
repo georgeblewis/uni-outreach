@@ -1,0 +1,1343 @@
+// Settings: change the outreach limits here.
+const DAILY_LIMIT = 10;          // societies contacted per day
+const FOLLOW_UP_WAIT_DAYS = 7;   // days to wait before a follow-up
+const MAX_FOLLOW_UPS = 1;        // follow-ups allowed per society
+const CLOSED_STATUSES = ["Replied", "Signed"];
+const TEMPLATE_FILE_NAME = "my-society-templates.json";
+const TEMPLATE_FILE_TYPE = "society-outreach-templates";
+const PROGRESS_FILE_NAME = "my-society-progress.json";
+const PROGRESS_FILE_TYPE = "society-outreach-progress";
+
+// Universities: the short code is used in links, such as ?uni=reading.
+const UNIVERSITIES = {
+  reading: "University of Reading",
+  surrey: "University of Surrey",
+  kcl: "King's College London"
+};
+
+// Email apps: "subject" is that app's own name for the subject in its links.
+// "limit" is the longest link, in characters, that we know is safe to use.
+const EMAIL_APPS = {
+  gmail: {
+    choice: "Gmail",
+    button: "Open in Gmail",
+    link: "https://mail.google.com/mail/?view=cm&fs=1&to=",
+    subject: "su",
+    limit: 5000
+  },
+  "outlook-work": {
+    choice: "Outlook (uni or work)",
+    button: "Open in Outlook",
+    link: "https://outlook.office.com/mail/deeplink/compose?to=",
+    subject: "subject",
+    limit: 2000
+  },
+  "outlook-personal": {
+    choice: "Outlook (personal)",
+    button: "Open in Outlook",
+    link: "https://outlook.live.com/mail/0/deeplink/compose?to=",
+    subject: "subject",
+    limit: 2000
+  },
+  other: {
+    choice: "Other email app",
+    button: "Open in email",
+    limit: 2000
+  }
+};
+
+const list = document.getElementById("society-list");
+const statusMessage = document.getElementById("status");
+const searchBox = document.getElementById("search");
+const categorySelect = document.getElementById("category");
+let societies = [];
+const yourName = document.getElementById("your-name");
+const nameError = document.getElementById("name-error");
+const messageDialog = document.getElementById("message-dialog");
+const messageTitle = document.getElementById("message-title");
+const templateSelect = document.getElementById("template");
+const messageText = document.getElementById("message");
+let templates = [];
+let currentSociety = null;
+let copyHelp = ""; // what to do if copying failed, kept for when the rep comes back
+const statusFilter = document.getElementById("status-filter");
+const statuses = ["Not contacted", "Contacted", "Replied", "Signed"];
+const dailyCount = document.getElementById("daily-count");
+const copyMessageButton = document.getElementById("copy-message");
+const openEmailButton = document.getElementById("open-email");
+const emailArea = document.getElementById("email-area");
+const changeEmailButton = document.getElementById("change-email");
+const emailPicker = document.getElementById("email-picker");
+const openInstagramButton = document.getElementById("open-instagram");
+const messageNote = document.getElementById("message-note");
+const undoButton = document.getElementById("undo-contact");
+const templatesDialog = document.getElementById("templates-dialog");
+const editTemplatesButton = document.getElementById("edit-templates");
+const editTemplateSelect = document.getElementById("edit-template");
+const editSubjectArea = document.getElementById("edit-subject-area");
+const editSubject = document.getElementById("edit-subject");
+const editBody = document.getElementById("edit-body");
+const resetTemplateButton = document.getElementById("reset-template");
+const templateNote = document.getElementById("template-note");
+const downloadTemplatesButton = document.getElementById("download-templates");
+const loadTemplatesButton = document.getElementById("load-templates");
+const templateFileInput = document.getElementById("template-file");
+const universitySelect = document.getElementById("university");
+const universityError = document.getElementById("university-error");
+const pageMessage = document.getElementById("page-message");
+const welcome = document.getElementById("welcome");
+const welcomeTitle = document.getElementById("welcome-title");
+const welcomeForm = document.getElementById("welcome-form");
+const saveDetailsButton = document.getElementById("save-details");
+const cancelDetailsButton = document.getElementById("cancel-details");
+const repPage = document.getElementById("rep-page");
+const repHeading = document.getElementById("rep-heading");
+const changeDetailsButton = document.getElementById("change-details");
+const totals = document.getElementById("totals");
+const shareText = document.getElementById("share-text");
+const shareArea = document.getElementById("share-area");
+const keepShare = document.getElementById("keep-share");
+const keepShareText = document.getElementById("keep-share-text");
+const shareWarning = document.getElementById("share-warning");
+const backUpButton = document.getElementById("back-up");
+const restoreButton = document.getElementById("restore");
+const restoreArea = document.getElementById("restore-area");
+const restoreWelcomeButton = document.getElementById("restore-welcome");
+const progressFileInput = document.getElementById("progress-file");
+
+// Make one piece of the page, such as a heading or paragraph, with text in it.
+function makeElement(tag, text) {
+  const element = document.createElement(tag);
+  element.textContent = text;
+  return element;
+}
+
+// Add a list of choices to a dropdown.
+function addOptions(select, values) {
+  for (const value of values) {
+    const option = makeElement("option", value);
+    option.value = value;
+    select.append(option);
+  }
+}
+
+// Read all the saved statuses from this browser.
+function readTracking() {
+  return JSON.parse(localStorage.getItem("tracking") || "{}");
+}
+
+// Get one society's status, or the starting status if none is saved.
+function getTracking(society) {
+  return readTracking()[society.id] || { status: "Not contacted", date: "" };
+}
+
+// Write a date as year-month-day.
+function formatDate(date) {
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return `${date.getFullYear()}-${month}-${day}`;
+}
+
+// Today's date on this computer.
+function today() {
+  return formatDate(new Date());
+}
+
+// Add a number of days to a year-month-day date.
+function addDays(dateString, days) {
+  const [year, month, day] = dateString.split("-").map(Number);
+  return formatDate(new Date(year, month - 1, day + days));
+}
+
+// Save a society's new status under its id, with today's date.
+// The route, such as "email", is left out when the status is changed by hand.
+function saveStatus(society, status, route) {
+  const tracking = readTracking();
+  tracking[society.id] = { status, date: today(), route };
+  localStorage.setItem("tracking", JSON.stringify(tracking));
+}
+
+function dateText(society) {
+  const { date } = getTracking(society);
+  return date ? `Last changed: ${date}` : "";
+}
+
+// Read the dates each society was contacted, saved in this browser.
+function readContacts() {
+  return JSON.parse(localStorage.getItem("contacts") || "{}");
+}
+
+// Get one society's contact dates, oldest first.
+// If it was marked "Contacted" by hand, use that date as the first message.
+function getContactDates(society) {
+  const saved = readContacts()[society.id];
+  if (saved) {
+    return saved;
+  }
+  const { status, date } = getTracking(society);
+  return status === "Contacted" ? [date] : [];
+}
+
+function isCountedToday(society) {
+  return (readContacts()[society.id] || []).includes(today());
+}
+
+// Count how many societies were contacted today.
+function countToday() {
+  return Object.values(readContacts()).filter((dates) => dates.includes(today())).length;
+}
+
+function updateDailyCount() {
+  const count = countToday();
+  dailyCount.textContent = `${count} of ${DAILY_LIMIT} messages today (all unis)`;
+  if (count >= DAILY_LIMIT) {
+    dailyCount.textContent += ". That's today's limit, so you can contact more societies tomorrow.";
+  }
+}
+
+// Say when a follow-up is available, or when it was used.
+function followUpText(society) {
+  const dates = getContactDates(society);
+  if (dates.length === 0 || CLOSED_STATUSES.includes(getTracking(society).status)) {
+    return "";
+  }
+  const lastDate = dates[dates.length - 1];
+  if (dates.length > MAX_FOLLOW_UPS) {
+    return `Follow-up used on ${lastDate}.`;
+  }
+  return `Follow-up available from ${addDays(lastDate, FOLLOW_UP_WAIT_DAYS)}.`;
+}
+
+// Explain why a message isn't allowed. Blank means it is allowed.
+function whyBlocked(society, type) {
+  const { status } = getTracking(society);
+  if (CLOSED_STATUSES.includes(status)) {
+    return `This society is marked "${status}", so it doesn't need another message.`;
+  }
+
+  const dates = getContactDates(society);
+  const lastDate = dates[dates.length - 1];
+
+  if (type === "first" && dates.length > 0 && dates[0] !== today()) {
+    return `The first message was used on ${dates[0]}.`;
+  }
+
+  if (type === "follow-up") {
+    const usedToday = dates.length > 1 && lastDate === today();
+    if (dates.length === 0) {
+      return "Send the first message before a follow-up.";
+    }
+    if (!usedToday && dates.length > MAX_FOLLOW_UPS) {
+      return "This society has had all its follow-ups.";
+    }
+    if (!usedToday && today() < addDays(lastDate, FOLLOW_UP_WAIT_DAYS)) {
+      return "It's too soon for a follow-up.";
+    }
+  }
+
+  if (!isCountedToday(society) && countToday() >= DAILY_LIMIT) {
+    return `You've reached today's limit of ${DAILY_LIMIT} societies. Nice work! You can contact more tomorrow.`;
+  }
+
+  return "";
+}
+
+// Read how each society looked before it was counted, so a click can be undone.
+function readUndo() {
+  return JSON.parse(localStorage.getItem("undo") || "{}");
+}
+
+// Record that a society was contacted today. Using several buttons counts once.
+function recordContact(society, route) {
+  copyHelp = "";
+  if (!isCountedToday(society)) {
+    const contacts = readContacts();
+    const undo = readUndo();
+    undo[society.id] = {
+      dates: contacts[society.id] || null,
+      tracking: readTracking()[society.id] || null
+    };
+    localStorage.setItem("undo", JSON.stringify(undo));
+
+    const dates = getContactDates(society);
+    if (!dates.includes(today())) {
+      dates.push(today());
+    }
+    contacts[society.id] = dates;
+    localStorage.setItem("contacts", JSON.stringify(contacts));
+  }
+
+  // If a second button is used the same day, keep the latest route.
+  const saved = getTracking(society);
+  const routeSavedToday = saved.route && saved.date === today();
+  if (saved.status === "Not contacted" || routeSavedToday) {
+    saveStatus(society, "Contacted", route);
+  }
+  updateDailyCount();
+  showSocieties();
+}
+
+// Remove today's count for a society and put its status back.
+function undoContact(society) {
+  const undo = readUndo();
+  const before = undo[society.id];
+  if (!before || !isCountedToday(society)) {
+    return;
+  }
+
+  const contacts = readContacts();
+  if (before.dates) {
+    contacts[society.id] = before.dates;
+  } else {
+    delete contacts[society.id];
+  }
+  localStorage.setItem("contacts", JSON.stringify(contacts));
+
+  // If the status was changed by hand since, such as to "Replied", keep it.
+  if (getTracking(society).status === "Contacted") {
+    const tracking = readTracking();
+    if (before.tracking) {
+      tracking[society.id] = before.tracking;
+    } else {
+      delete tracking[society.id];
+    }
+    localStorage.setItem("tracking", JSON.stringify(tracking));
+  }
+
+  delete undo[society.id];
+  localStorage.setItem("undo", JSON.stringify(undo));
+  updateDailyCount();
+  showSocieties();
+}
+
+// Build one spreadsheet row: 13 columns with a tab between each.
+function makeRow(society) {
+  const { status, date, route } = getTracking(society);
+  const statusText = `${status} ${date}`.trim() + (route ? ` via ${route}` : "");
+  return [
+    "",                                            // 1
+    society.name,                                   // 2
+    "",                                             // 3
+    society.email,                                  // 4
+    "", "", "",                                     // 5 to 7
+    status === "Not contacted" ? "FALSE" : "TRUE",  // 8
+    "FALSE", "FALSE", "FALSE",                      // 9 to 11
+    statusText,                                     // 12
+    ""                                              // 13
+  ].join("\t");
+}
+
+// Copy without navigator.clipboard, which only works on https pages.
+// It selects the text in a hidden box and copies that. Says whether it worked.
+function copyFromBox(text) {
+  const focused = document.activeElement;
+  const box = document.createElement("textarea");
+  box.value = text;
+  box.readOnly = true; // stops a phone's keyboard popping up
+  box.style.cssText = "position: fixed; top: 0; left: 0; width: 1px; height: 1px; padding: 0; opacity: 0; font-size: 16px;";
+  // While a window is open, only things inside it can be selected.
+  (document.querySelector("dialog[open]") || document.body).append(box);
+  box.focus({ preventScroll: true });
+  box.setSelectionRange(0, text.length);
+
+  let copied = false;
+  try {
+    copied = document.execCommand("copy");
+  } catch (error) {
+    console.error(error);
+  }
+  box.remove();
+  focused?.focus({ preventScroll: true });
+  return copied;
+}
+
+// Copy some text, using the hidden box if the usual way is missing or fails.
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    return copyFromBox(text);
+  }
+}
+
+// Put the Instagram and society page links on one line.
+function makeLinks(society) {
+  const line = makeElement("p", "");
+  line.className = "links";
+  line.hidden = !society.instagramUrl && !society.pageUrl;
+
+  if (society.instagramUrl) {
+    const link = makeElement("a", "Instagram page");
+    link.href = society.instagramUrl;
+    link.setAttribute("aria-label", `Instagram page: ${society.name}`);
+    line.append(link);
+  }
+
+  if (society.pageUrl) {
+    const link = makeElement("a", "Visit society page");
+    link.href = society.pageUrl;
+    link.setAttribute("aria-label", `Visit society page: ${society.name}`);
+    line.append(link);
+  }
+  return line;
+}
+
+// Build the card for one society.
+function makeCard(society) {
+  const card = document.createElement("article");
+  card.className = "card";
+
+  const category = makeElement("p", society.category);
+  category.className = "category";
+
+  const noContact = society.email || society.instagramUrl ? "" : "No public contact details listed";
+  const contact = makeElement("p", society.email || noContact);
+  contact.className = "small";
+
+  const statusLine = document.createElement("div");
+  statusLine.className = "status-line";
+  const statusLabel = makeElement("label", "Status");
+  const statusSelect = document.createElement("select");
+  statusSelect.id = `status-${society.id}`;
+  statusLabel.htmlFor = statusSelect.id;
+  statusSelect.setAttribute("aria-label", `Status for ${society.name}`);
+  addOptions(statusSelect, statuses);
+  statusSelect.value = getTracking(society).status;
+  statusLine.append(statusLabel, statusSelect);
+
+  const changed = makeElement("p", dateText(society));
+  changed.className = "small";
+
+  const followUp = makeElement("p", followUpText(society));
+  followUp.className = "small";
+
+  statusSelect.addEventListener("change", () => {
+    saveStatus(society, statusSelect.value);
+    updateTotals();
+    changed.textContent = dateText(society);
+    followUp.textContent = followUpText(society);
+    copyArea.hidden = statusSelect.value === "Not contacted";
+    if (statusFilter.value !== "") {
+      showSocieties();
+    }
+  });
+
+  const button = makeElement("button", "Write message");
+  button.id = `write-${society.id}`;
+  button.type = "button";
+  button.setAttribute("aria-label", `Write message to ${society.name}`);
+  button.addEventListener("click", () => openMessage(society));
+
+  const copyButton = makeElement("button", "Copy for spreadsheet");
+  copyButton.type = "button";
+  copyButton.className = "secondary";
+  copyButton.setAttribute("aria-label", `Copy for spreadsheet: ${society.name}`);
+
+  const copyNote = makeElement("p", "Paste into column A of an empty row");
+  copyNote.className = "small";
+
+  const copyResult = makeElement("p", "");
+  copyResult.className = "small";
+  copyResult.setAttribute("role", "status");
+
+  // The spreadsheet row is only needed once the society has been contacted.
+  const copyArea = document.createElement("div");
+  copyArea.append(copyButton, copyNote, copyResult);
+  copyArea.hidden = statusSelect.value === "Not contacted";
+
+  copyButton.addEventListener("click", async () => {
+    const copied = await copyText(makeRow(society));
+    copyResult.textContent = copied ? "Copied." : "Sorry, the row could not be copied.";
+  });
+
+  card.append(
+    makeElement("h2", society.name),
+    category,
+    contact,
+    makeLinks(society),
+    statusLine,
+    changed,
+    followUp,
+    button,
+    copyArea
+  );
+
+  return card;
+}
+
+// List every society at the rep's university.
+function universitySocieties() {
+  return societies.filter((society) => society.university === universitySelect.value);
+}
+
+// List the rep's own share, or every society if they don't have one.
+function mySocieties() {
+  const share = savedShare();
+  return universitySocieties()
+    .filter((society) => !share || repFor(society, share.of) === share.rep);
+}
+
+// Turn a society's id into a rep number. The same id always gives the same rep,
+// so never change an id once reps are using the site.
+function repFor(society, of) {
+  let number = 0;
+  for (const letter of society.id) {
+    number = (number * 31 + letter.charCodeAt(0)) % 1000003;
+  }
+  return number % of + 1;
+}
+
+// Check a share makes sense, such as rep 1 of 2.
+function isShare(share) {
+  return Number.isInteger(share?.rep) && Number.isInteger(share?.of)
+    && share.rep >= 1 && share.rep <= share.of && share.of <= 100;
+}
+
+function savedShare() {
+  const share = JSON.parse(localStorage.getItem("share") || "null");
+  return isShare(share) ? share : null;
+}
+
+// Read the share from a link like ?uni=reading&rep=1&of=2.
+function shareFromLink() {
+  const link = new URLSearchParams(location.search);
+  const share = { rep: Number(link.get("rep")), of: Number(link.get("of")) };
+  return isShare(share) ? share : null;
+}
+
+// A share belongs to one university, so drop it if the university changes.
+function shareToKeep(university) {
+  return university === savedUniversity() ? savedShare() : null;
+}
+
+// List each category once, in A to Z order, below "All categories".
+function addCategoryOptions() {
+  const categories = [...new Set(mySocieties().map((society) => society.category))].sort();
+  categorySelect.length = 1;
+  addOptions(categorySelect, categories);
+}
+
+// Count the societies at each status, using the same statuses as the filter.
+function updateTotals() {
+  totals.textContent = ["Contacted", "Replied", "Signed"]
+    .map((status) => {
+      const count = mySocieties().filter((society) => getTracking(society).status === status).length;
+      return `${status}: ${count}`;
+    })
+    .join(" · ");
+}
+
+function savedName() {
+  return (localStorage.getItem("yourName") || "").trim();
+}
+
+function savedUniversity() {
+  const saved = localStorage.getItem("university");
+  return Object.values(UNIVERSITIES).includes(saved) ? saved : "";
+}
+
+// Read the university from a link like ?uni=reading, if it's one we know.
+function universityFromLink() {
+  const code = (new URLSearchParams(location.search).get("uni") || "").toLowerCase();
+  return Object.hasOwn(UNIVERSITIES, code) ? UNIVERSITIES[code] : "";
+}
+
+// Remember the rep's details in this browser only.
+function saveDetails(name, university, share) {
+  localStorage.setItem("yourName", name);
+  localStorage.setItem("university", university);
+  if (share) {
+    localStorage.setItem("share", JSON.stringify(share));
+  } else {
+    localStorage.removeItem("share");
+  }
+  // Tidy the address, so an old link can't undo a later change.
+  history.replaceState(null, "", location.pathname);
+}
+
+// Show the welcome screen, or the same form for changing details.
+function showWelcome() {
+  const changing = savedName() !== "" && savedUniversity() !== "";
+  welcomeTitle.textContent = changing ? "Change your details" : "Welcome to Society Outreach";
+  saveDetailsButton.textContent = changing ? "Save" : "Start";
+  cancelDetailsButton.hidden = !changing;
+  restoreArea.hidden = changing;
+  nameError.textContent = "";
+  universityError.textContent = "";
+  yourName.value = savedName();
+  // Blank shows "Choose your university".
+  universitySelect.value = universityFromLink() || savedUniversity();
+
+  const share = savedShare();
+  shareArea.hidden = !changing || !share;
+  keepShare.checked = true;
+  keepShareText.textContent = share ? `Only show my share (rep ${share.rep} of ${share.of})` : "";
+  shareWarning.textContent = "";
+
+  repPage.hidden = true;
+  welcome.hidden = false;
+}
+
+// Show the rep's own page.
+function showRepPage() {
+  yourName.value = savedName();
+  universitySelect.value = savedUniversity();
+  const firstName = savedName().split(/\s+/)[0];
+  repHeading.textContent = `${firstName}'s outreach: ${savedUniversity()}`;
+  shareText.textContent = savedShare()
+    ? `Your share: ${mySocieties().length} of ${universitySocieties().length} societies`
+    : "";
+  showPageMessage("");
+  addCategoryOptions();
+  updateDailyCount();
+  showSocieties();
+  welcome.hidden = true;
+  repPage.hidden = false;
+}
+
+// Go straight to the rep's page if we know their name and university.
+function startPage() {
+  const link = new URLSearchParams(location.search);
+  const wrongShare = (link.has("rep") || link.has("of")) && !shareFromLink();
+  const university = universityFromLink() || savedUniversity();
+
+  if (savedName() && university) {
+    saveDetails(savedName(), university, shareFromLink() || shareToKeep(university));
+    showRepPage();
+  } else {
+    showPageMessage("");
+    showWelcome();
+  }
+  if (wrongShare) {
+    showPageMessage("The rep number in this link isn't right, so it was ignored. Please ask for a new link.", true);
+  }
+}
+
+// Show a message at the top of either screen.
+function showPageMessage(text, isError = false) {
+  pageMessage.textContent = text;
+  pageMessage.classList.toggle("error", isError);
+  if (isError) {
+    pageMessage.scrollIntoView({ block: "nearest" });
+  }
+}
+
+// Show only the societies that match the search, category and status.
+function showSocieties() {
+  const searchText = searchBox.value.trim().toLowerCase();
+  const category = categorySelect.value;
+  const status = statusFilter.value;
+
+  const matches = mySocieties().filter((society) => {
+    const nameMatches = society.name.toLowerCase().includes(searchText);
+    const categoryMatches = category === "" || society.category === category;
+    const statusMatches = status === "" || getTracking(society).status === status;
+    return nameMatches && categoryMatches && statusMatches;
+  });
+
+  list.replaceChildren(...matches.map(makeCard));
+
+  if (matches.length === 0) {
+    statusMessage.textContent = "No societies match. Try a different name, category or status.";
+  } else if (matches.length === 1) {
+    statusMessage.textContent = "1 society";
+  } else {
+    statusMessage.textContent = `${matches.length} societies`;
+  }
+  updateTotals();
+}
+
+// Show the matches from the top. The filters stay on screen while scrolling,
+// so without this a rep could land halfway down the new list.
+function filterSocieties() {
+  showSocieties();
+  if (statusMessage.getBoundingClientRect().top < 0) {
+    statusMessage.scrollIntoView({ block: "start" });
+  }
+}
+
+// Read the rep's own wording. It is saved in this browser only.
+function readMyTemplates() {
+  return JSON.parse(localStorage.getItem("myTemplates") || "{}");
+}
+
+// Read the wording loaded from a file. It is also saved in this browser only.
+function readLoadedTemplates() {
+  return JSON.parse(localStorage.getItem("loadedTemplates") || "{}");
+}
+
+// Find the rep's wording: their own edits first, then the loaded version.
+function myWording(template, part) {
+  return readMyTemplates()[template.id]?.[part]
+    || readLoadedTemplates()[template.id]?.[part]
+    || "";
+}
+
+// Use the rep's wording if there is any, otherwise the default.
+function templateText(template, part) {
+  return myWording(template, part) || template[part];
+}
+
+// Save one subject or body. Blank text goes back to the default.
+function saveMyText(template, part, text) {
+  const mine = readMyTemplates();
+  mine[template.id] = { ...mine[template.id], [part]: text.trim() === "" ? "" : text };
+  localStorage.setItem("myTemplates", JSON.stringify(mine));
+}
+
+// Remove the rep's edits and any loaded version, so the default is used.
+function resetMyTemplate(template) {
+  for (const key of ["myTemplates", "loadedTemplates"]) {
+    const saved = JSON.parse(localStorage.getItem(key) || "{}");
+    delete saved[template.id];
+    localStorage.setItem(key, JSON.stringify(saved));
+  }
+}
+
+// Show the chosen template in the editing window.
+function showTemplateToEdit() {
+  const template = templates[editTemplateSelect.value];
+
+  editSubjectArea.hidden = !template.subject;
+  editSubject.value = templateText(template, "subject") || "";
+  editBody.value = templateText(template, "body");
+  showTemplateNote("");
+  updateResetButton();
+  fitTextBox(editBody);
+}
+
+function showTemplateNote(text, isError = false) {
+  templateNote.textContent = text;
+  templateNote.classList.toggle("error", isError);
+  if (isError) {
+    templateNote.scrollIntoView({ block: "nearest" });
+  }
+}
+
+// There's only something to reset if the rep has their own wording.
+function updateResetButton() {
+  const template = templates[editTemplateSelect.value];
+  resetTemplateButton.disabled = !myWording(template, "subject") && !myWording(template, "body");
+}
+
+function saveTemplateEdit(part, text) {
+  saveMyText(templates[editTemplateSelect.value], part, text);
+  showTemplateNote("Saved");
+  updateResetButton();
+}
+
+// Go back to the default wording.
+function resetTemplate() {
+  const template = templates[editTemplateSelect.value];
+  if (!confirm(`Replace your wording for "${template.title}" with the default? This can't be undone.`)) {
+    return;
+  }
+  resetMyTemplate(template);
+  showTemplateToEdit();
+  showTemplateNote("Back to the default");
+  editBody.focus();
+}
+
+// Collect the rep's wording only: no name, statuses or counts.
+function collectWording() {
+  const wording = {};
+  for (const template of templates) {
+    for (const part of ["subject", "body"]) {
+      const text = myWording(template, part);
+      if (text) {
+        wording[template.id] = { ...wording[template.id], [part]: text };
+      }
+    }
+  }
+  return wording;
+}
+
+// Download some data as a file on the rep's device.
+function downloadFile(data, fileName) {
+  const file = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(file);
+  link.download = fileName;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+
+// Save the rep's wording as one file on their computer.
+function downloadTemplates() {
+  const wording = collectWording();
+  if (Object.keys(wording).length === 0) {
+    showTemplateNote("There's nothing to download, because you're using the default wording.", true);
+    return;
+  }
+
+  // Warn if the rep typed their name instead of using {name}.
+  const name = yourName.value.trim().toLowerCase();
+  const usesName = Object.values(wording).some((parts) =>
+    Object.values(parts).some((text) => text.toLowerCase().includes(name)));
+  if (name && usesName && !confirm("Your wording includes your name. Use {name} instead to keep it out of the file. Download anyway?")) {
+    return;
+  }
+
+  downloadFile({ type: TEMPLATE_FILE_TYPE, version: 1, templates: wording }, TEMPLATE_FILE_NAME);
+  showTemplateNote("Downloaded. Share the file privately.");
+}
+
+// Check a template file and pick out its wording. Gives null if it's wrong.
+function readTemplateFile(fileText) {
+  let data;
+  try {
+    data = JSON.parse(fileText);
+  } catch {
+    return null;
+  }
+  if (data?.type !== TEMPLATE_FILE_TYPE || !data.templates) {
+    return null;
+  }
+  const wording = pickWording(data.templates);
+  return wording && Object.keys(wording).length > 0 ? wording : null;
+}
+
+// Pick out the wording for templates we know. Gives null if any of it isn't text.
+function pickWording(saved) {
+  const wording = {};
+  for (const template of templates) {
+    for (const part of ["subject", "body"]) {
+      const text = saved[template.id]?.[part];
+      if (text === undefined || !template[part]) {
+        continue;
+      }
+      if (typeof text !== "string") {
+        return null;
+      }
+      if (text.trim() !== "") {
+        wording[template.id] = { ...wording[template.id], [part]: text };
+      }
+    }
+  }
+  return wording;
+}
+
+// Save the rep's progress as one file on their device.
+function backUpProgress() {
+  downloadFile({
+    type: PROGRESS_FILE_TYPE,
+    version: 1,
+    savedOn: today(),
+    name: savedName(),
+    university: savedUniversity(),
+    share: savedShare(),
+    emailApp: savedEmailApp(),
+    statuses: readTracking(),
+    contactDates: readContacts(),
+    templates: collectWording()
+  }, PROGRESS_FILE_NAME);
+  showPageMessage("Backup downloaded. It includes your name, so keep it private.");
+}
+
+function isPlainObject(value) {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function isDate(text) {
+  return typeof text === "string" && /^\d{4}-\d{2}-\d{2}$/.test(text);
+}
+
+// Check every part of a backup file. Gives null if anything is wrong.
+function readProgressFile(fileText) {
+  let data;
+  try {
+    data = JSON.parse(fileText);
+  } catch {
+    return null;
+  }
+
+  const looksRight = data?.type === PROGRESS_FILE_TYPE
+    && isDate(data.savedOn)
+    && typeof data.name === "string" && data.name.trim() !== ""
+    && Object.values(UNIVERSITIES).includes(data.university)
+    && (data.share === null || isShare(data.share))
+    && (data.emailApp === undefined || data.emailApp === null || isEmailApp(data.emailApp))
+    && isPlainObject(data.statuses)
+    && Object.values(data.statuses).every((saved) =>
+      statuses.includes(saved?.status) && isDate(saved.date)
+      && (saved.route === undefined || typeof saved.route === "string"))
+    && isPlainObject(data.contactDates)
+    && Object.values(data.contactDates).every((dates) =>
+      Array.isArray(dates) && dates.length > 0 && dates.every(isDate))
+    && isPlainObject(data.templates);
+  const templatesInFile = looksRight ? pickWording(data.templates) : null;
+  return templatesInFile ? { ...data, templates: templatesInFile } : null;
+}
+
+// Restore a backup, asking before it replaces anything.
+async function restoreProgress() {
+  const file = progressFileInput.files[0];
+  progressFileInput.value = "";
+  if (!file) {
+    return;
+  }
+
+  const data = file.size < 1000000 ? readProgressFile(await file.text()) : null;
+  if (!data) {
+    showPageMessage(`That isn't a progress backup from this site, so nothing has changed. Look for a file called ${PROGRESS_FILE_NAME}.`, true);
+    return;
+  }
+  if (localStorage.length > 0
+    && !confirm(`Replace everything saved in this browser with the backup from ${data.savedOn}? This can't be undone.`)) {
+    return;
+  }
+
+  localStorage.setItem("tracking", JSON.stringify(data.statuses));
+  localStorage.setItem("contacts", JSON.stringify(data.contactDates));
+  localStorage.setItem("myTemplates", JSON.stringify(data.templates));
+  localStorage.removeItem("loadedTemplates");
+  localStorage.removeItem("undo");
+  // Older backups have no email app, so the rep is asked again.
+  if (data.emailApp) {
+    localStorage.setItem("emailApp", data.emailApp);
+  } else {
+    localStorage.removeItem("emailApp");
+  }
+  saveDetails(data.name.trim(), data.university, data.share);
+  showRepPage();
+  showPageMessage(`Progress restored from ${data.savedOn}.`);
+}
+
+// Load a template file, asking before it replaces any wording.
+async function loadTemplateFile() {
+  const file = templateFileInput.files[0];
+  templateFileInput.value = "";
+  if (!file) {
+    return;
+  }
+
+  const wording = file.size < 100000 ? readTemplateFile(await file.text()) : null;
+  if (!wording) {
+    showTemplateNote(`That isn't a template file from this page, so nothing has changed. Look for a file called ${TEMPLATE_FILE_NAME}.`, true);
+    return;
+  }
+
+  const current = collectWording();
+  const replaced = templates
+    .filter((template) => wording[template.id] && current[template.id])
+    .map((template) => `"${template.title}"`);
+  if (replaced.length > 0 && !confirm(`Replace your wording for ${replaced.join(", ")}? This can't be undone.`)) {
+    return;
+  }
+
+  const mine = readMyTemplates();
+  for (const id of Object.keys(wording)) {
+    delete mine[id];
+  }
+  localStorage.setItem("loadedTemplates", JSON.stringify({ ...readLoadedTemplates(), ...wording }));
+  localStorage.setItem("myTemplates", JSON.stringify(mine));
+  showTemplateToEdit();
+  showTemplateNote("Templates loaded. You can now edit your own copy.");
+}
+
+// Square brackets mark a part that still needs writing.
+function hasBrackets(text) {
+  return text.includes("[") || text.includes("]");
+}
+
+// Check whether a template suits the society's contact routes.
+function templateFits(template, society) {
+  if (template.route === "email") {
+    return Boolean(society.email);
+  }
+  if (template.route === "instagram") {
+    return Boolean(society.instagramUrl);
+  }
+  if (template.route === "none") {
+    return !society.email && !society.instagramUrl;
+  }
+  return true;
+}
+
+// List these templates in a dropdown. The first one is picked automatically.
+function showTemplateOptions(select, offered) {
+  select.replaceChildren();
+  for (const template of offered) {
+    const option = makeElement("option", template.title);
+    option.value = templates.indexOf(template);
+    select.append(option);
+  }
+}
+
+// Open the message window for one society.
+function openMessage(society) {
+  currentSociety = society;
+  messageTitle.textContent = `Message to ${society.name}`;
+  showTemplateOptions(templateSelect, templates.filter((template) => templateFits(template, society)));
+  emailPicker.hidden = true;
+  messageDialog.showModal();
+  fillMessage();
+  messageDialog.scrollTop = 0; // always start at the society's name
+}
+
+// Make "the {university}" read naturally: "the University of Surrey", but
+// "King's College London" with no "the". Works for edited templates too.
+function fixThe(text) {
+  if (universitySelect.value.startsWith("University of")) {
+    return text.replace(/\b(at|from|of|in|for|to|with|by)(\s+)(?=\{university\})/gi, "$1$2the ");
+  }
+  return text.replace(/\bthe\s+(?=\{university\})/gi, "");
+}
+
+// Swap {society}, {university} and {name} for the real values.
+function fillText(text) {
+  return fixThe(text)
+    .replaceAll("{society}", () => currentSociety.name)
+    .replaceAll("{university}", () => universitySelect.value)
+    .replaceAll("{name}", () => yourName.value.trim());
+}
+
+// Put the chosen template in the message box, with the blanks filled in.
+function fillMessage() {
+  copyHelp = "";
+  const template = templates[templateSelect.value];
+  messageText.value = fillText(templateText(template, "body"));
+  fitTextBox(messageText);
+  updateMessageButtons();
+}
+
+// Make a text box tall enough to show all its text.
+function fitTextBox(box) {
+  const dialog = box.closest("dialog");
+  const scrollPosition = dialog.scrollTop;
+  const borders = box.offsetHeight - box.clientHeight;
+  box.style.height = "auto";
+  box.style.height = `${box.scrollHeight + borders}px`;
+  dialog.scrollTop = scrollPosition;
+}
+
+// Turn the message buttons on or off, and explain why.
+function updateMessageButtons(result = "") {
+  const template = templates[templateSelect.value];
+  if (!template) {
+    return;
+  }
+
+  let reason = whyBlocked(currentSociety, template.type);
+  if (!reason && messageText.value.trim() === "") {
+    reason = "Write a message first.";
+  }
+  if (!reason && hasBrackets(messageText.value)) {
+    reason = "Finish the part in square brackets first.";
+  }
+  const noRoute = currentSociety.email || currentSociety.instagramUrl
+    ? ""
+    : "There's no public email or Instagram. Try the society's page instead.";
+
+  // Show only the buttons that match the template and the society.
+  emailArea.hidden = !currentSociety.email || template.route === "instagram";
+  openInstagramButton.hidden = !currentSociety.instagramUrl || template.route === "email";
+
+  showEmailApp();
+
+  // Turn every button off if a message isn't allowed.
+  for (const button of [copyMessageButton, openEmailButton, openInstagramButton]) {
+    button.disabled = reason !== "";
+  }
+
+  // The subject is only needed for email, so check it separately.
+  let subjectNote = "";
+  if (!reason && !emailArea.hidden && hasBrackets(templateText(template, "subject"))) {
+    subjectNote = "The email subject still has square brackets. Finish it in \"Edit my templates\".";
+    openEmailButton.disabled = true;
+  }
+
+  undoButton.hidden = !isCountedToday(currentSociety) || !readUndo()[currentSociety.id];
+  messageNote.textContent = [result, reason, subjectNote, noRoute, followUpText(currentSociety)]
+    .filter((text) => text !== "")
+    .join(" ");
+}
+
+// Copy the message and count the contact.
+async function copyMessage() {
+  updateMessageButtons();
+  if (copyMessageButton.disabled) {
+    return;
+  }
+
+  if (!await copyText(messageText.value)) {
+    updateMessageButtons("Sorry, the message could not be copied.");
+    return;
+  }
+  recordContact(currentSociety, "copied message");
+  updateMessageButtons("Message copied.");
+}
+
+// Copy the message, then open the society's Instagram in a new tab.
+// The rep pastes it and sends it themselves.
+async function openInstagram() {
+  updateMessageButtons();
+  if (openInstagramButton.disabled) {
+    return;
+  }
+
+  // iPhones block a new tab unless it opens straight away, during the tap.
+  // So copy from the hidden box first, because that doesn't need any waiting.
+  const society = currentSociety;
+  const text = messageText.value;
+  let copied = copyFromBox(text);
+  const otherWay = copied ? null : navigator.clipboard?.writeText(text);
+  const tab = window.open(society.instagramUrl, "_blank");
+  if (tab) {
+    tab.opener = null; // stops the new page controlling this one
+  }
+
+  if (otherWay) {
+    copied = await otherWay.then(() => true, () => false);
+  }
+  if (!copied) {
+    copyHelp = "The message couldn't be copied, so this hasn't been counted. "
+      + (tab ? "" : "The new tab was blocked too, so use the Instagram link on the card. ")
+      + "Select and copy the message here by hand, then paste it into Instagram. Once you've sent it, set the status on the card to Contacted.";
+    updateMessageButtons(copyHelp);
+    return;
+  }
+
+  recordContact(society, "Instagram");
+  if (tab) {
+    updateMessageButtons("Message copied. Paste it into Instagram and send it yourself.");
+  } else {
+    updateMessageButtons("Message copied, but the new tab was blocked. Use the Instagram link on the card.");
+  }
+}
+
+// Check an email app is one we know.
+function isEmailApp(app) {
+  return typeof app === "string" && Object.hasOwn(EMAIL_APPS, app);
+}
+
+// The rep's email app, saved in this browser only. Null if not chosen yet.
+function savedEmailApp() {
+  const saved = localStorage.getItem("emailApp");
+  return isEmailApp(saved) ? saved : null;
+}
+
+// Phones and tablets open their own email app, so there's no need to ask.
+// iPads say they're a Mac, but a real Mac has no touch screen.
+function onPhone() {
+  return /Android|iPhone|iPad|iPod/.test(navigator.userAgent)
+    || (navigator.userAgent.includes("Macintosh") && navigator.maxTouchPoints > 1);
+}
+
+// Name the email button after the chosen app.
+function showEmailApp() {
+  const app = onPhone() ? null : savedEmailApp();
+  openEmailButton.textContent = EMAIL_APPS[app || "other"].button;
+  changeEmailButton.hidden = !app;
+  if (emailArea.hidden) {
+    emailPicker.hidden = true;
+  }
+}
+
+function showEmailPicker() {
+  emailPicker.hidden = false;
+  emailPicker.querySelector("button").focus();
+  emailPicker.scrollIntoView({ block: "nearest" }); // show every choice
+}
+
+// Add one button for each email app.
+function addEmailChoices() {
+  for (const [app, { choice }] of Object.entries(EMAIL_APPS)) {
+    const button = makeElement("button", choice);
+    button.type = "button";
+    button.className = "secondary";
+    button.addEventListener("click", () => chooseEmailApp(app));
+    emailPicker.append(button);
+  }
+}
+
+// Remember the choice. This doesn't open an email or count as a contact.
+function chooseEmailApp(app) {
+  localStorage.setItem("emailApp", app);
+  emailPicker.hidden = true;
+  updateMessageButtons(`Saved. Use "${EMAIL_APPS[app].button}" when you're ready.`);
+  (openEmailButton.disabled ? changeEmailButton : openEmailButton).focus();
+}
+
+// Build the link that opens a draft with everything filled in.
+// encodeURIComponent keeps line breaks, emojis, & and £ safe inside a link.
+function makeEmailLink(app, to, subject, body) {
+  const { link = "mailto:", subject: subjectName = "subject" } = EMAIL_APPS[app];
+  const joiner = app === "other" ? "?" : "&";
+  const safeBody = encodeURIComponent(body.replaceAll("\n", "\r\n"));
+  const safeTo = app === "other" ? to : encodeURIComponent(to);
+  return `${link}${safeTo}${joiner}${subjectName}=${encodeURIComponent(subject)}&body=${safeBody}`;
+}
+
+// Open a draft in the rep's email app. They check it and send it themselves.
+function openEmail() {
+  updateMessageButtons();
+  if (openEmailButton.disabled) {
+    return;
+  }
+
+  const app = onPhone() ? "other" : savedEmailApp();
+  if (!app) {
+    showEmailPicker();
+    return;
+  }
+
+  const subject = fillText(templateText(templates[templateSelect.value], "subject"));
+  const link = makeEmailLink(app, currentSociety.email, subject, messageText.value);
+  if (link.length > EMAIL_APPS[app].limit) {
+    updateMessageButtons("This message is too long to open in email. Use \"Copy message\" instead, then paste it into a new email.");
+    return;
+  }
+
+  if (app === "other") {
+    recordContact(currentSociety, "email");
+    updateMessageButtons("Opening your email app. Nothing is sent until you send it there.");
+    window.location.href = link;
+    return;
+  }
+
+  const tab = window.open(link, "_blank");
+  if (!tab) {
+    updateMessageButtons("The new tab was blocked, so this hasn't been counted. Allow pop-ups for this site and try again.");
+    return;
+  }
+  tab.opener = null; // stops the new page controlling this one
+  recordContact(currentSociety, "email");
+  updateMessageButtons(`Opened ${EMAIL_APPS[app].choice} in a new tab. Nothing is sent until you send it there.`);
+}
+
+// Read one JSON file.
+async function loadJson(file) {
+  const response = await fetch(file);
+  if (!response.ok) {
+    throw new Error(`Could not load ${file} (${response.status})`);
+  }
+  return response.json();
+}
+
+// Read both data files, then set up the page.
+async function loadPage() {
+  try {
+    [societies, templates] = await Promise.all([
+      loadJson("societies.json"),
+      loadJson("templates.json")
+    ]);
+    addOptions(universitySelect, Object.values(UNIVERSITIES));
+    addOptions(statusFilter, statuses);
+    showTemplateOptions(editTemplateSelect, templates);
+    addEmailChoices();
+    editTemplatesButton.addEventListener("click", () => {
+      templatesDialog.showModal();
+      showTemplateToEdit();
+    });
+    searchBox.addEventListener("input", filterSocieties);
+    categorySelect.addEventListener("change", filterSocieties);
+    statusFilter.addEventListener("change", filterSocieties);
+    startPage();
+  } catch (error) {
+    console.error(error);
+    showPageMessage("Sorry, the page could not load its data. Please try refreshing.", true);
+  }
+}
+
+yourName.addEventListener("input", () => {
+  nameError.textContent = "";
+});
+
+universitySelect.addEventListener("change", () => {
+  universityError.textContent = "";
+});
+
+welcomeForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const name = yourName.value.trim();
+  const university = universitySelect.value;
+  nameError.textContent = name ? "" : "Please fill in your name first.";
+  universityError.textContent = university ? "" : "Please choose your university first.";
+  if (!name || !university) {
+    (name ? universitySelect : yourName).focus();
+    return;
+  }
+  const share = shareFromLink() || (keepShare.checked ? shareToKeep(university) : null);
+  if (university !== savedUniversity()) {
+    // Clear old filters, so they don't hide the new university's societies.
+    searchBox.value = "";
+    statusFilter.value = "";
+  }
+  saveDetails(name, university, share);
+  showRepPage();
+  repHeading.focus();
+});
+
+// Warn about overlap before a rep switches to the full list.
+keepShare.addEventListener("change", () => {
+  shareWarning.textContent = keepShare.checked
+    ? ""
+    : "You'll see every society, including ones another rep may be contacting.";
+});
+
+changeDetailsButton.addEventListener("click", () => {
+  showWelcome();
+  yourName.focus();
+});
+
+cancelDetailsButton.addEventListener("click", () => {
+  showRepPage();
+  changeDetailsButton.focus();
+});
+
+templateSelect.addEventListener("change", fillMessage);
+messageText.addEventListener("input", () => {
+  fitTextBox(messageText);
+  updateMessageButtons();
+});
+window.addEventListener("resize", () => {
+  fitTextBox(messageText);
+  fitTextBox(editBody);
+});
+
+editTemplateSelect.addEventListener("change", showTemplateToEdit);
+editSubject.addEventListener("input", () => saveTemplateEdit("subject", editSubject.value));
+editBody.addEventListener("input", () => {
+  saveTemplateEdit("body", editBody.value);
+  fitTextBox(editBody);
+});
+resetTemplateButton.addEventListener("click", resetTemplate);
+downloadTemplatesButton.addEventListener("click", downloadTemplates);
+loadTemplatesButton.addEventListener("click", () => templateFileInput.click());
+templateFileInput.addEventListener("change", loadTemplateFile);
+
+backUpButton.addEventListener("click", backUpProgress);
+restoreButton.addEventListener("click", () => progressFileInput.click());
+restoreWelcomeButton.addEventListener("click", () => progressFileInput.click());
+progressFileInput.addEventListener("change", restoreProgress);
+
+copyMessageButton.addEventListener("click", copyMessage);
+openEmailButton.addEventListener("click", openEmail);
+changeEmailButton.addEventListener("click", () => {
+  if (emailPicker.hidden) {
+    showEmailPicker();
+  } else {
+    emailPicker.hidden = true;
+  }
+});
+openInstagramButton.addEventListener("click", openInstagram);
+undoButton.addEventListener("click", () => {
+  undoContact(currentSociety);
+  updateMessageButtons("Done. This society no longer counts towards today.");
+  templateSelect.focus();
+});
+
+// Return to the right card when the message window closes.
+messageDialog.addEventListener("close", () => {
+  document.getElementById(`write-${currentSociety.id}`)?.focus();
+});
+
+// Refresh the limits when you come back to the page, such as the next day.
+window.addEventListener("focus", () => {
+  updateDailyCount();
+  updateMessageButtons(copyHelp);
+});
+
+loadPage();
