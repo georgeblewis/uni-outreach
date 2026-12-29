@@ -120,6 +120,7 @@ const restoreArea = document.getElementById("restore-area");
 const restoreWelcomeButton = document.getElementById("restore-welcome");
 const progressFileInput = document.getElementById("progress-file");
 const switchViewButton = document.getElementById("switch-view");
+const backToCardsButton = document.getElementById("back-to-cards");
 const spreadsheet = document.getElementById("spreadsheet");
 const sheetRows = document.getElementById("sheet-rows");
 const showAll = document.getElementById("show-all");
@@ -163,6 +164,11 @@ function formatDate(date) {
 // Today's date on this computer.
 function today() {
   return formatDate(new Date());
+}
+
+// Show a year-month-day date the UK way, such as 29/12/2026.
+function ukDate(dateString) {
+  return dateString.split("-").reverse().join("/");
 }
 
 // Add a number of days to a year-month-day date.
@@ -591,14 +597,70 @@ function makeCard(society) {
   return card;
 }
 
-// Work out the locked columns, which change with the status.
-function lockedDetails(society) {
+// Get a society's first and last contact dates. Blank if there aren't any.
+function firstAndLast(society) {
   const dates = getContactDates(society);
-  return {
-    "First contacted": dates[0] || "",
-    "Last contacted": dates[dates.length - 1] || "",
-    "Contacted by": contactedBy(society)
-  };
+  return { first: dates[0] || "", last: dates[dates.length - 1] || "" };
+}
+
+// Save dates a rep has typed in, in the same place as the ones we record.
+// Two different dates mean the follow-up has been sent.
+function saveContactDates(society, dates) {
+  const contacts = readContacts();
+  if (dates.length > 0) {
+    contacts[society.id] = dates;
+  } else {
+    delete contacts[society.id];
+  }
+  localStorage.setItem("contacts", JSON.stringify(contacts));
+
+  // "I didn't send this" would bring back the old dates, so it no longer fits.
+  const undo = readUndo();
+  delete undo[society.id];
+  localStorage.setItem("undo", JSON.stringify(undo));
+}
+
+// Change the "first" or "last" date. Gives the reason if it isn't allowed.
+function changeContactDate(society, which, date) {
+  if (date < "2000-01-01") {
+    return "Check the year.";
+  }
+  if (date > today()) {
+    return "Can't be in the future.";
+  }
+
+  // If there's only one date, use it for both.
+  const { first, last } = { first: date, last: date, ...dropBlanks(firstAndLast(society)), [which]: date };
+  if (last < first) {
+    return which === "first"
+      ? `Can't be after last contacted (${ukDate(last)}).`
+      : `Can't be before first contacted (${ukDate(first)}).`;
+  }
+
+  saveContactDates(society, first === last ? [first] : [first, last]);
+  if (getTracking(society).status === "Not contacted") {
+    changeStatus(society, "Contacted");
+  }
+  return "";
+}
+
+function dropBlanks(details) {
+  return Object.fromEntries(Object.entries(details).filter(([, value]) => value !== ""));
+}
+
+// Clear one date. If the other is different, it's used for both. If not,
+// there are no dates left, so "Contacted" goes back to "Not contacted".
+function clearContactDate(society, which) {
+  const { first, last } = firstAndLast(society);
+  if (first !== last) {
+    saveContactDates(society, [which === "first" ? last : first]);
+    return;
+  }
+  saveContactDates(society, []);
+  if (getTracking(society).status === "Contacted") {
+    changeStatus(society, "Not contacted");
+    saveContactRoute(society, "");
+  }
 }
 
 // Make one cell of the table. The label shows beside it on phones.
@@ -680,6 +742,81 @@ function makeContactCell(society, field) {
   return cell;
 }
 
+// Make a cell for changing the "first" or "last" contact date.
+// Gives the cell, and a way to show the date again after a change elsewhere.
+function makeDateCell(society, which, onSaved) {
+  const label = which === "first" ? "First contacted" : "Last contacted";
+  const cell = makeCell(label);
+
+  const input = document.createElement("input");
+  input.type = "date";
+  input.setAttribute("aria-label", `${label} for ${society.name}`);
+
+  const error = makeElement("p", "");
+  error.id = `${which}-error-${society.id}`;
+  error.className = "error";
+  error.setAttribute("role", "alert");
+  input.setAttribute("aria-describedby", error.id);
+
+  const clearButton = makeElement("button", "Clear");
+  clearButton.type = "button";
+  clearButton.className = "reset-contact";
+  clearButton.setAttribute("aria-label", `Clear ${label.toLowerCase()} for ${society.name}`);
+
+  const show = () => {
+    input.value = firstAndLast(society)[which];
+    input.max = today();
+    clearButton.hidden = input.value === "";
+    error.textContent = "";
+  };
+  const save = () => {
+    const unfinished = input.validity.badInput;
+    if (input.value === firstAndLast(society)[which] && !unfinished) {
+      return;
+    }
+    if (input.value === "" && !unfinished) {
+      clearContactDate(society, which);
+      onSaved();
+      return;
+    }
+    const reason = unfinished ? "Not a full date." : changeContactDate(society, which, input.value);
+    if (reason) {
+      show();
+      error.textContent = `${reason} Not saved.`;
+    } else {
+      onSaved();
+    }
+  };
+
+  // While a date is being typed, it's briefly a different date. So wait until
+  // the rep leaves the box, unless they picked it with a mouse.
+  let typing = false;
+  input.addEventListener("focus", () => {
+    typing = false;
+  });
+  input.addEventListener("keydown", (event) => {
+    typing = true;
+    if (event.key === "Enter") {
+      save();
+    }
+  });
+  input.addEventListener("change", () => {
+    if (!typing && matchMedia("(pointer: fine)").matches) {
+      save();
+    }
+  });
+  input.addEventListener("blur", save);
+  clearButton.addEventListener("click", () => {
+    clearContactDate(society, which);
+    onSaved();
+    input.focus();
+  });
+
+  cell.append(input, error, clearButton);
+  show();
+  return { cell, show };
+}
+
 function makeNotesCell(society) {
   const cell = makeCell("Notes");
   const notes = document.createElement("textarea");
@@ -709,25 +846,25 @@ function makeSheetRow(society) {
   const statusSelect = document.createElement("select");
   statusSelect.setAttribute("aria-label", `Status for ${society.name}`);
   addOptions(statusSelect, statuses);
-  statusSelect.value = getTracking(society).status;
   statusCell.append(statusSelect);
 
-  const lockedCells = Object.keys(lockedDetails(society)).map((label) => {
-    const cell = makeCell(label);
-    cell.className = "locked";
-    return cell;
-  });
-  const showLocked = () => {
-    const details = lockedDetails(society);
-    for (const cell of lockedCells) {
-      cell.textContent = details[cell.dataset.label];
-    }
+  const contactedByCell = makeCell("Contacted by");
+  contactedByCell.className = "locked";
+
+  // The status, dates and "Contacted by" can all change each other.
+  const showChanges = () => {
+    statusSelect.value = getTracking(society).status;
+    firstDate.show();
+    lastDate.show();
+    contactedByCell.textContent = contactedBy(society);
   };
-  showLocked();
+  const firstDate = makeDateCell(society, "first", showChanges);
+  const lastDate = makeDateCell(society, "last", showChanges);
+  showChanges();
 
   statusSelect.addEventListener("change", () => {
     changeStatus(society, statusSelect.value);
-    showLocked();
+    showChanges();
     if (statusFilter.value !== "") {
       showSocieties();
     }
@@ -737,7 +874,9 @@ function makeSheetRow(society) {
     name,
     category,
     statusCell,
-    ...lockedCells,
+    firstDate.cell,
+    lastDate.cell,
+    contactedByCell,
     makeContactCell(society, "email"),
     makeContactCell(society, "instagramUrl"),
     makeNotesCell(society)
@@ -761,8 +900,9 @@ function switchView() {
   spreadsheet.hidden = !spreadsheet.hidden;
   list.hidden = showingSpreadsheet();
   document.body.classList.toggle("wide", showingSpreadsheet());
-  switchViewButton.textContent = showingSpreadsheet() ? "Back to society cards" : "My spreadsheet";
+  showHeading();
   showSocieties();
+  (showingSpreadsheet() ? backToCardsButton : switchViewButton).focus();
 }
 
 // Make text safe for one cell of a CSV file. Excel runs text that starts with
@@ -779,7 +919,9 @@ function makeCsv() {
     society.name,
     society.category,
     getTracking(society).status,
-    ...Object.values(lockedDetails(society)),
+    ukDate(firstAndLast(society).first),
+    ukDate(firstAndLast(society).last),
+    contactedBy(society),
     society.email,
     society.instagramUrl,
     notes[society.id] || ""
@@ -903,12 +1045,18 @@ function showWelcome() {
   welcome.hidden = false;
 }
 
+function showHeading() {
+  const firstName = savedName().split(/\s+/)[0];
+  repHeading.textContent = showingSpreadsheet()
+    ? `My spreadsheet: ${savedUniversity()}`
+    : `${firstName}'s outreach: ${savedUniversity()}`;
+}
+
 // Show the rep's own page.
 function showRepPage() {
   yourName.value = savedName();
   universitySelect.value = savedUniversity();
-  const firstName = savedName().split(/\s+/)[0];
-  repHeading.textContent = `${firstName}'s outreach: ${savedUniversity()}`;
+  showHeading();
   shareText.textContent = savedShare()
     ? `Your share: ${mySocieties().length} of ${universitySocieties().length} societies`
     : "";
@@ -1598,6 +1746,7 @@ async function loadPage() {
     statusFilter.addEventListener("change", filterSocieties);
     showAll.addEventListener("change", filterSocieties);
     switchViewButton.addEventListener("click", switchView);
+    backToCardsButton.addEventListener("click", switchView);
     downloadSheetButton.addEventListener("click", () => downloadFile(makeCsv(), "text/csv;charset=utf-8", SHEET_FILE_NAME));
     startPage();
   } catch (error) {
@@ -1703,5 +1852,8 @@ messageDialog.addEventListener("close", () => {
 window.addEventListener("focus", () => {
   updateMessageButtons(copyHelp);
 });
+
+// Save a date that's still being edited when the page closes.
+window.addEventListener("pagehide", () => document.activeElement?.blur());
 
 loadPage();

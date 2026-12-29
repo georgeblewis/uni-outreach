@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Society Outreach</title>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="script.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=4" defer></script>
 </head>
 <body>
   <p id="page-message" role="status">Loading…</p>
@@ -39,11 +39,16 @@
   <header>
     <div id="heading-line">
       <h1 id="rep-heading" tabindex="-1"></h1>
-      <button id="change-details" type="button" aria-label="Change your name or university">Change</button>
+      <button id="change-details" class="cards-only" type="button" aria-label="Change your name or university">Change</button>
+      <div id="sheet-tools" class="sheet-only">
+        <button id="back-to-cards" class="secondary" type="button">Back to society cards</button>
+        <button id="download-sheet" class="secondary" type="button">Download spreadsheet</button>
+        <label><input id="show-all" type="checkbox"> Show all societies</label>
+      </div>
     </div>
-    <p id="totals"></p>
-    <p id="share-text"></p>
-    <div id="tools">
+    <p id="totals" class="cards-only"></p>
+    <p id="share-text" class="cards-only"></p>
+    <div id="tools" class="cards-only">
       <button id="edit-templates" type="button">Edit my templates</button>
       <details>
         <summary>Moving to another device?</summary>
@@ -56,8 +61,8 @@
   </header>
 
   <main>
-    <button id="switch-view" class="secondary" type="button">My spreadsheet</button>
-    <p id="reps-note">More than one rep? Agree who's messaging who first.</p>
+    <button id="switch-view" class="secondary cards-only" type="button">My spreadsheet</button>
+    <p id="reps-note" class="cards-only">More than one rep? Agree who's messaging who first.</p>
     <div class="filters">
       <div id="search-area">
         <label for="search">Search by name</label>
@@ -78,14 +83,12 @@
         </div>
       </div>
     </div>
-    <p id="status" role="status"></p>
+    <div id="results-line">
+      <p id="status" role="status"></p>
+      <p id="sheet-note" class="sheet-only">Changes save automatically. The download is a copy.</p>
+    </div>
     <div id="society-list"></div>
     <div id="spreadsheet" hidden>
-      <div id="sheet-tools">
-        <label><input id="show-all" type="checkbox"> Show all societies</label>
-        <button id="download-sheet" class="secondary" type="button">Download spreadsheet</button>
-      </div>
-      <p id="sheet-note">Changes save automatically in this browser. The download is a copy, so changes you make to it won't come back here.</p>
       <table id="sheet" role="table" aria-label="My spreadsheet">
         <thead role="rowgroup">
           <tr role="row">

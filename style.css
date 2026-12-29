@@ -397,14 +397,33 @@ body.wide {
   max-width: 1400px;
 }
 
+/* Each view hides the parts it doesn't need. */
+body:not(.wide) .sheet-only,
+body.wide .cards-only {
+  display: none !important;
+}
+
 #switch-view {
   margin-top: 8px;
+}
+
+body.wide #heading-line {
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+#results-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
 }
 
 #sheet-tools {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 20px;
+  gap: 8px 12px;
   align-items: center;
 }
 
@@ -453,12 +472,12 @@ body.wide {
   background: #e3eef0;
 }
 
-#sheet thead th:nth-child(1) { width: 12.5%; }
-#sheet thead th:nth-child(2) { width: 9%; }
-#sheet thead th:nth-child(3) { width: 11%; }
+#sheet thead th:nth-child(1) { width: 11.5%; }
+#sheet thead th:nth-child(2) { width: 8.5%; }
+#sheet thead th:nth-child(3) { width: 10.5%; }
 #sheet thead th:nth-child(4),
-#sheet thead th:nth-child(5),
-#sheet thead th:nth-child(6) { width: 7.5%; }
+#sheet thead th:nth-child(5) { width: 10%; }
+#sheet thead th:nth-child(6) { width: 7%; }
 
 #sheet input,
 #sheet select,
@@ -518,14 +537,14 @@ body.wide {
 }
 
 /* Leave room for the table headings too. */
-@media (min-width: 1101px) {
+@media (min-width: 1241px) {
   html:has(.wide) {
     scroll-padding-top: 160px;
   }
 }
 
 /* On phones and small screens, each society is its own block. */
-@media (max-width: 1100px) {
+@media (max-width: 1240px) {
   #sheet,
   #sheet tr,
   #sheet th,
