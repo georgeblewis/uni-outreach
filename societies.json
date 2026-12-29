@@ -7880,16 +7880,6 @@
     "lastChecked": ""
   },
   {
-    "id": "brookes-anime-society",
-    "name": "Brookes Anime Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "https://www.instagram.com/obuanimesociety/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
     "id": "brookes-architecture-society-oxarch",
     "name": "Brookes Architecture Society (OxArch)",
     "university": "Oxford Brookes University",
@@ -8006,16 +7996,6 @@
     "category": "Arts",
     "email": "",
     "instagramUrl": "https://www.instagram.com/fortunesingers/",
-    "pageUrl": "",
-    "lastChecked": ""
-  },
-  {
-    "id": "brookes-gaming-society",
-    "name": "Brookes Gaming Society",
-    "university": "Oxford Brookes University",
-    "category": "Hobbies & Interests",
-    "email": "",
-    "instagramUrl": "https://www.instagram.com/oxfordbrookesgaming/",
     "pageUrl": "",
     "lastChecked": ""
   },
@@ -8306,6 +8286,2606 @@
     "category": "Hobbies & Interests",
     "email": "",
     "instagramUrl": "https://www.instagram.com/brookeswhoviansociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-aikido-club",
+    "name": "Nottingham Aikido Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_aikido/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-american-football-club",
+    "name": "Nottingham American Football Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonaf/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-archery-club",
+    "name": "Nottingham Archery Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_archery/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-artistic-swimming-club",
+    "name": "Nottingham Artistic Swimming Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_artistic_swimming/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-athletics-club",
+    "name": "Nottingham Athletics Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_athletics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-badminton-club",
+    "name": "Nottingham Badminton Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_badminton/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-basketball-ladies",
+    "name": "Nottingham Basketball (Ladies)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonwb/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-basketball-sutton-bonington",
+    "name": "Nottingham Basketball (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sbmixedbasketball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-basketball-club-mens",
+    "name": "Nottingham Basketball Club (Men's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmbb_/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-boat-club",
+    "name": "Nottingham Boat Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-boxing-club",
+    "name": "Nottingham Boxing Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_boxing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-brazilian-jiu-jitsu-club",
+    "name": "Nottingham Brazilian Jiu-Jitsu Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbjj/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-canoe-polo-club",
+    "name": "Nottingham Canoe Polo Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon.canoepolo/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-caving-club",
+    "name": "Nottingham Caving Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoncaving/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cheerleading-club",
+    "name": "Nottingham Cheerleading Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoncheerleading/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cheerleading-society-medics",
+    "name": "Nottingham Cheerleading Society (Medics)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmedicscheer/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-climbing-club",
+    "name": "Nottingham Climbing Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_climbingclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cricket-medics",
+    "name": "Nottingham Cricket (Medics)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmedicscricket/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cricket-club-mens",
+    "name": "Nottingham Cricket Club (Men's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmenscricket/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cycling-club",
+    "name": "Nottingham Cycling Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_cycling/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cycling-society-sutton-bonington",
+    "name": "Nottingham Cycling Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sbabes_cycling/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-equestrian-club",
+    "name": "Nottingham Equestrian Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonequestrian/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-fencing-club",
+    "name": "Nottingham Fencing Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_fencing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-floorball-club",
+    "name": "Nottingham Floorball Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon.floorball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-football-and-futsal-club-womens",
+    "name": "Nottingham Football and Futsal Club (Women's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonwfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-football-club-mens",
+    "name": "Nottingham Football Club (Men's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-football-womens-sutton-bonington",
+    "name": "Nottingham Football Women's (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sbees_uon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-futsal-club",
+    "name": "Nottingham Futsal Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "uonfutsal@gmail.com",
+    "instagramUrl": "https://www.instagram.com/uonfutsal/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-gliding-club",
+    "name": "Nottingham Gliding Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_gliding/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-golf-club",
+    "name": "Nottingham Golf Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uongolf/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-gymnastics-club",
+    "name": "Nottingham Gymnastics Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_gymnastics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-handball-club",
+    "name": "Nottingham Handball Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "handball@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonhandball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-hockey-medics",
+    "name": "Nottingham Hockey (Medics)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmedicshockey/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-hockey-club-ladies",
+    "name": "Nottingham Hockey Club (Ladies)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "hockey-ladies@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonlhc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-hockey-club-mens",
+    "name": "Nottingham Hockey Club (Men's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "hockey-mens@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonmhc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-ice-skating-society",
+    "name": "Nottingham Ice Skating Society",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_ice/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-judo-club",
+    "name": "Nottingham Judo Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon.judo/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-karate-club",
+    "name": "Nottingham Karate Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonkarateclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-kayak-club",
+    "name": "Nottingham Kayak Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonkayak/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-korfball-club",
+    "name": "Nottingham Korfball Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonkorfball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-lacrosse-club-ladies",
+    "name": "Nottingham Lacrosse Club (Ladies)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonladieslax/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-lacrosse-club-mens",
+    "name": "Nottingham Lacrosse Club (Men's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmenslacrosse/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-lacrosse-mixed-sutton-bonington",
+    "name": "Nottingham Lacrosse Mixed (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "lacrosse-sb@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/sb.mixedlacrosse/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-lifesaving-club",
+    "name": "Nottingham Lifesaving Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "lifesaving@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonlifesaving/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mavericks-ice-hockey-club",
+    "name": "Nottingham Mavericks Ice Hockey Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottmmavericks/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-medics-football-club-mens",
+    "name": "Nottingham Medics Football Club (Men's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/numedicsfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-medics-football-club-womens",
+    "name": "Nottingham Medics Football Club (Women's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/numfc_ladies/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-medics-womens-rugby-union-football-club",
+    "name": "Nottingham Medics Women's Rugby Union Football Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmedicswrufc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-motorsport-club",
+    "name": "Nottingham Motorsport Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmotorsport/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mountaineering-club",
+    "name": "Nottingham Mountaineering Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_mountaineering/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-netball-sutton-bonington",
+    "name": "Nottingham Netball (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sb_netball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-netball-club",
+    "name": "Nottingham Netball Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonnetballclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-netball-club-medics",
+    "name": "Nottingham Netball Club (Medics)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmedicsnetball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-padel-club",
+    "name": "Nottingham Padel Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon.padel/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-polo-club",
+    "name": "Nottingham Polo Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_polo/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-powerlifting-club",
+    "name": "Nottingham Powerlifting Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonpl/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-rambling-and-hiking-club",
+    "name": "Nottingham Rambling and Hiking Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_rambling_hiking/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-riding-club-sutton-bonington",
+    "name": "Nottingham Riding Club (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "riding-sb@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/sbridingclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-rugby-sutton-bonington",
+    "name": "Nottingham Rugby (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/suttonboningtonrfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-rugby-club-mens",
+    "name": "Nottingham Rugby Club (Men's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/unruc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-rugby-club-womens",
+    "name": "Nottingham Rugby Club (Women's)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonwrfc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-running-society-sutton-bonington",
+    "name": "Nottingham Running Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sb_runningclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-sailing-club",
+    "name": "Nottingham Sailing Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonsailing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-shooting-club",
+    "name": "Nottingham Shooting Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonshooting/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-skydiving-club",
+    "name": "Nottingham Skydiving Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonskydiving/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-snooker-and-pool-club",
+    "name": "Nottingham Snooker and Pool Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonsnookerandpool/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-snowsports-club",
+    "name": "Nottingham Snowsports Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonsnowsports/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-snowsports-society-sutton-bonington",
+    "name": "Nottingham Snowsports Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/suttonboningtonsnowsports/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-softball-and-baseball-club",
+    "name": "Nottingham Softball and Baseball Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonsoftballbaseball/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-squash-club",
+    "name": "Nottingham Squash Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "squash@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uon_squash/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-sub-aqua-club",
+    "name": "Nottingham Sub Aqua Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonsubaqua/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-surf-club",
+    "name": "Nottingham Surf Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonsurf/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-swim-society-sutton-bonington",
+    "name": "Nottingham Swim Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sbswimsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-swimming-club",
+    "name": "Nottingham Swimming Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonswimming/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-table-tennis-club",
+    "name": "Nottingham Table Tennis Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uontt/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-taekwondo-club",
+    "name": "Nottingham Taekwondo Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uontaekwondo/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-tennis-club",
+    "name": "Nottingham Tennis Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "tennis@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uontennis/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-trampoline-club",
+    "name": "Nottingham Trampoline Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uontrampoline/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-triathlon-club",
+    "name": "Nottingham Triathlon Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uontri/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-ultimate-frisbee-club",
+    "name": "Nottingham Ultimate Frisbee Club",
+    "university": "University of Nottingham",
+    "category": "Sports",
+    "email": "ultimate-frisbee@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uon_ultimate/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-advancing-black-careers",
+    "name": "Nottingham Advancing Black Careers",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonabc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-afro-caribbean-medical-network",
+    "name": "Nottingham Afro-Caribbean Medical Network",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/acmnuon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-agrics-society-sutton-bonington",
+    "name": "Nottingham Agrics Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sb_agrics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-animal-science-society-sutton-bonington",
+    "name": "Nottingham Animal Science Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_animal_science/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-april-vet-society-sutton-bonington",
+    "name": "Nottingham April Vet Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "april-vetsoc@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/nottsaprilvetsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-architectural-environmental-engineering-society",
+    "name": "Nottingham Architectural Environmental Engineering Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "arch-env-eng@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonaeesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-bar-society",
+    "name": "Nottingham Bar Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbarsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-biochemistry-society",
+    "name": "Nottingham Biochemistry Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbiochemsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-biology-society",
+    "name": "Nottingham Biology Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbiosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-biotech-society-sutton-bonington",
+    "name": "Nottingham Biotech Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbiotechsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-botanical-society-sutton-bonington",
+    "name": "Nottingham Botanical Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sb_botanical_society/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cardiovascular-health-and-cardiothoracic-surgery-society-nuccs",
+    "name": "Nottingham Cardiovascular Health & Cardiothoracic Surgery Society (NUCCS)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "cardiohealth@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uoncardiosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-chemical-and-environmental-engineering-society",
+    "name": "Nottingham Chemical and Environmental Engineering Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/chemenvsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-chemistry-society-chemsoc",
+    "name": "Nottingham Chemistry Society (ChemSoc)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/chemsocuon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-civil-engineering-society",
+    "name": "Nottingham Civil Engineering Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoncivsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-classics-society",
+    "name": "Nottingham Classics Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonclassoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-clinical-skills-society",
+    "name": "Nottingham Clinical Skills Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsclinicalskills/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-co-responders",
+    "name": "Nottingham Co-Responders",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "first-responders@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonresponders/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-commercial-awareness-society",
+    "name": "Nottingham Commercial Awareness Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/ncasnottingham/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-consulting-network",
+    "name": "Nottingham Consulting Network",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon.consulting/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-dermatology-society",
+    "name": "Nottingham Dermatology Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon.dermsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-design-society",
+    "name": "Nottingham Design Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_design_soc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-economics-and-finance-society-nefs",
+    "name": "Nottingham Economics & Finance Society (NEFS)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "admin@uonnefs.com",
+    "instagramUrl": "https://www.instagram.com/uonnefs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-electrical-and-electronic-engineering-society",
+    "name": "Nottingham Electrical and Electronic Engineering Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoneeesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-emergency-medicine-society",
+    "name": "Nottingham Emergency Medicine Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottinghamems/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-enactus",
+    "name": "Nottingham Enactus",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/enactusnotts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-english-society",
+    "name": "Nottingham English Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonenglishsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-first-aid-society",
+    "name": "Nottingham First Aid Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "gensec.fasoc@gmail.com",
+    "instagramUrl": "https://www.instagram.com/uonfirstaid/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-geography-society",
+    "name": "Nottingham Geography Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_geogsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-gp-society",
+    "name": "Nottingham GP Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/gpsocnottingham/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-hacksoc",
+    "name": "Nottingham HackSoc",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "committee@hacksocnotts.co.uk",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-haematology-society",
+    "name": "Nottingham Haematology Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_haemsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-history-society",
+    "name": "Nottingham History Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonhistorysociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-inspire-academic-medicine-society",
+    "name": "Nottingham INSPIRE Academic Medicine Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoninspire/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-islamic-medical-association-iman",
+    "name": "Nottingham Islamic Medical Association (IMAN)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/imannotts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-juniors-paediatric-society",
+    "name": "Nottingham Juniors Paediatric Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsjuniors/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-law-society",
+    "name": "Nottingham Law Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonlawsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-liberal-arts-society",
+    "name": "Nottingham Liberal Arts Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonliberalarts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-major-trauma-society",
+    "name": "Nottingham Major Trauma Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmtsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-maths-society",
+    "name": "Nottingham Maths Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmathsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mechanical-engineering-society-mechsoc",
+    "name": "Nottingham Mechanical Engineering Society (MechSoc)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmechsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-medical-society-medsoc",
+    "name": "Nottingham Medical Society (MedSoc)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmedsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-medics-neurodiversity-network",
+    "name": "Nottingham Medics Neurodiversity Network",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "medics-adhd@uonsu.com",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-medsoc-teaching-society",
+    "name": "Nottingham MedSoc Teaching Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmedsocteaching/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-medtech-society",
+    "name": "Nottingham Medtech Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmedtech/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mind-matters-psychiatry-society",
+    "name": "Nottingham Mind Matters Psychiatry Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/mindmattersuon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mooting-society",
+    "name": "Nottingham Mooting Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmootingsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-natural-sciences-society",
+    "name": "Nottingham Natural Sciences Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonnatscisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-neurological-and-neurosurgical-society-nunns",
+    "name": "Nottingham Neurological and Neurosurgical Society (NUNNS)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nunnsnottingham/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-neuroscience-society",
+    "name": "Nottingham Neuroscience Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_neurosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-nusems-sports-exercise-medicine",
+    "name": "Nottingham NUSEMS (Sports Exercise Medicine)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsunisems/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-obstetrics-gynaecology-and-sexual-health-society",
+    "name": "Nottingham Obstetrics, Gynaecology and Sexual Health Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/notts.ogssoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-personal-development-society",
+    "name": "Nottingham Personal Development Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonselfimprovementsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-pharmacology-society",
+    "name": "Nottingham Pharmacology Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_pharmacologysoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-pharmacy-society",
+    "name": "Nottingham Pharmacy Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonpharmsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-philosophy-society",
+    "name": "Nottingham Philosophy Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon.philosophysoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-physics-society",
+    "name": "Nottingham Physics Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/physsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-plastic-and-reconstructive-surgery-society",
+    "name": "Nottingham Plastic and Reconstructive Surgery Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonplastics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-poc-in-engineering-society",
+    "name": "Nottingham POC in Engineering Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/piesocuon_/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-pro-bono-society",
+    "name": "Nottingham Pro Bono Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonprobono/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-racing-team",
+    "name": "Nottingham Racing Team",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonracing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-scrubs-surgical-society",
+    "name": "Nottingham SCRUBS Surgical Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/scrubsnottingham/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-sociology-society",
+    "name": "Nottingham Sociology Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_socsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-space-society",
+    "name": "Nottingham Space Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonspacesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-surgery-society-sutton-bonington",
+    "name": "Nottingham Surgery Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/surg.soc.nottingham/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-theology-society",
+    "name": "Nottingham Theology Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_theosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-tongue-and-groove-architecture-society",
+    "name": "Nottingham Tongue and Groove Architecture Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/tg_architecture_society/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-trading-and-investment-society",
+    "name": "Nottingham Trading and Investment Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uontradingsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-vet-society-sutton-bonington",
+    "name": "Nottingham Vet Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "vetsoc@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/notts_septvetsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-widening-access-to-medical-school-wams",
+    "name": "Nottingham Widening Access to Medical School (WAMS)",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "wams@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/wams_notts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-women-in-computer-science-society",
+    "name": "Nottingham Women in Computer Science Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonwcs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-women-in-stem-society",
+    "name": "Nottingham Women in STEM Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_womeninstem/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-womens-engineering-society",
+    "name": "Nottingham Women's Engineering Society",
+    "university": "University of Nottingham",
+    "category": "Academic & Career",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/wesnotts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-african-caribbean-society",
+    "name": "Nottingham African-Caribbean Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "nottsacs@gmail.com",
+    "instagramUrl": "https://www.instagram.com/uonacs/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-ahlulbayt-society",
+    "name": "Nottingham Ahlulbayt Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottinghamabsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-american-and-canadian-society",
+    "name": "Nottingham American and Canadian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/americansocietyuon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-arab-society",
+    "name": "Nottingham Arab Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/arabsoc.uon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-asian-society",
+    "name": "Nottingham Asian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottinghamasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-brazilian-and-portuguese-society",
+    "name": "Nottingham Brazilian and Portuguese Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbrazilianportuguese/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-bulgarian-society",
+    "name": "Nottingham Bulgarian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbulgariansoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-catholic-society",
+    "name": "Nottingham Catholic Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoncathsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-christian-union",
+    "name": "Nottingham Christian Union",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_cu/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-christian-union-sutton-bonington",
+    "name": "Nottingham Christian Union (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sb_christian_union/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cypriot-and-greek-society",
+    "name": "Nottingham Cypriot and Greek Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/cypriotgreeknotts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-east-african-society",
+    "name": "Nottingham East African Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoneasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-egyptian-society",
+    "name": "Nottingham Egyptian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/egysoc_uon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-german-culture-society",
+    "name": "Nottingham German Culture Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uongermansoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-ghanaian-students-society",
+    "name": "Nottingham Ghanaian Students Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonghanaiansoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-hindu-society",
+    "name": "Nottingham Hindu Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottshindusoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-hispanic-society",
+    "name": "Nottingham Hispanic Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonhispanicsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-indonesian-society",
+    "name": "Nottingham Indonesian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_indosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-irish-society",
+    "name": "Nottingham Irish Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonirishsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-islamic-society",
+    "name": "Nottingham Islamic Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "nottingham.isoc@gmail.com",
+    "instagramUrl": "https://www.instagram.com/nottsisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-italian-society",
+    "name": "Nottingham Italian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/italiansocietyuon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-jewish-society",
+    "name": "Nottingham Jewish Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/notts_jsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-korean-society",
+    "name": "Nottingham Korean Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonksoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-malaysian-society",
+    "name": "Nottingham Malaysian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mallu-society",
+    "name": "Nottingham Mallu Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmallusoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mauritian-society",
+    "name": "Nottingham Mauritian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_mauritiansociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mexican-society",
+    "name": "Nottingham Mexican Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/mexsocuon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-mixed-heritage-society",
+    "name": "Nottingham Mixed Heritage Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonmixedheritage/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-nepali-society",
+    "name": "Nottingham Nepali Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonnepsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-nigerian-students-society",
+    "name": "Nottingham Nigerian Students Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonngsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-oriental-society",
+    "name": "Nottingham Oriental Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonorientalsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-pakistan-society",
+    "name": "Nottingham Pakistan Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottinghampakistansociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-punjabi-society",
+    "name": "Nottingham Punjabi Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottinghampunjabisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-russian-speaking-society",
+    "name": "Nottingham Russian Speaking Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonrss/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-saudi-society",
+    "name": "Nottingham Saudi Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/saudisocietyuon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-sikh-society",
+    "name": "Nottingham Sikh Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "sikhsocietyuon@gmail.com",
+    "instagramUrl": "https://www.instagram.com/uonsikhsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-singapore-society",
+    "name": "Nottingham Singapore Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonsingaporesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-somali-society",
+    "name": "Nottingham Somali Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "somali-society@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonsomsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-sudanese-society",
+    "name": "Nottingham Sudanese Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonsudansoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-tamil-society",
+    "name": "Nottingham Tamil Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottstsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-telugu-society",
+    "name": "Nottingham Telugu Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottstelugusoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-turkish-and-turkish-cypriot-society",
+    "name": "Nottingham Turkish and Turkish Cypriot Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonturkishsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-ukraine-society",
+    "name": "Nottingham Ukraine Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "ukrainian@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uon.ua.soc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-west-indian-society",
+    "name": "Nottingham West Indian Society",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonwisoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-women-leaders-of-afrika",
+    "name": "Nottingham Women Leaders of Afrika",
+    "university": "University of Nottingham",
+    "category": "Culture & Faith",
+    "email": "women-leaders-afrika@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/wola.uon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-a-cappella-society",
+    "name": "Nottingham A Cappella Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/acappellauon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-amateur-dramatics-medics",
+    "name": "Nottingham Amateur Dramatics (Medics)",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/medics.musical/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-art-society",
+    "name": "Nottingham Art Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "art@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonartsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-art-society-sutton-bonington",
+    "name": "Nottingham Art Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sbartsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-band-society",
+    "name": "Nottingham Band Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbandsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-bellringing-society",
+    "name": "Nottingham Bellringing Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbellringing/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-belly-dance-society",
+    "name": "Nottingham Belly Dance Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbellydancesociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-blowsoc",
+    "name": "Nottingham BlowSoc",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "info@blowsoc.com",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-creative-writing-society",
+    "name": "Nottingham Creative Writing Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoncreativewriting/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-dance-society-sutton-bonington",
+    "name": "Nottingham Dance Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sbdance_soc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-fashion-society",
+    "name": "Nottingham Fashion Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonfashionsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-film-making-society",
+    "name": "Nottingham Film Making Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonfilmmaking/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-impact-magazine",
+    "name": "Nottingham IMPACT Magazine",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/impactmagazineuon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-indian-dance-society",
+    "name": "Nottingham Indian Dance Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/indiandancesociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-k-pop-society",
+    "name": "Nottingham K-Pop Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonkpop/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-latin-ballroom-and-salsa-society",
+    "name": "Nottingham Latin, Ballroom and Salsa Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/lbssnotts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-music-society",
+    "name": "Nottingham Music Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "mussoc@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonmussoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-music-society-sutton-bonington",
+    "name": "Nottingham Music Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sbmusicsociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-musical-medics",
+    "name": "Nottingham Musical Medics",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "uonmusicalmedics@gmail.com",
+    "instagramUrl": "https://www.instagram.com/musicalmedics/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-new-theatre",
+    "name": "Nottingham New Theatre",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottinghamnewtheatre/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-nstv",
+    "name": "Nottingham NSTV",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "nstv@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/nstvofficial/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-photography-society",
+    "name": "Nottingham Photography Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonphotosoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-players-society-sutton-bonington",
+    "name": "Nottingham Players Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "sb-players@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/sbplayers/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-poetry-and-spoken-word-society",
+    "name": "Nottingham Poetry and Spoken Word Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonpoetrysociety/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-pole-dance-society",
+    "name": "Nottingham Pole Dance Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_pole_society/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-punk-society",
+    "name": "Nottingham Punk Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonpunksoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-rock-society",
+    "name": "Nottingham Rock Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonrocksoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-swing-dance-society",
+    "name": "Nottingham Swing Dance Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonswingsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-tec-pa-and-lighting",
+    "name": "Nottingham TEC PA and Lighting",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "tec@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/nottinghamtec/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-the-mic",
+    "name": "Nottingham The Mic",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/themicnotts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-underground-music-society",
+    "name": "Nottingham Underground Music Society",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonums/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-university-radio-urn",
+    "name": "Nottingham University Radio (URN)",
+    "university": "University of Nottingham",
+    "category": "Arts",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/urn1350/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-allotment-society-sutton-bonington",
+    "name": "Nottingham Allotment Society (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sb_allotment_society/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-anime-society",
+    "name": "Nottingham Anime Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "anime@uonsu.com",
+    "instagramUrl": "",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-board-game-society",
+    "name": "Nottingham Board Game Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonboardgamesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-book-club",
+    "name": "Nottingham Book Club",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonbookclub/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-cake-society",
+    "name": "Nottingham Cake Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uoncakesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-chess-society",
+    "name": "Nottingham Chess Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "chess@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uon_chesssoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-conservation-and-nature-society",
+    "name": "Nottingham Conservation and Nature Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonconsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-darts-society",
+    "name": "Nottingham Darts Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uondarts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-eurovision-society",
+    "name": "Nottingham Eurovision Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "eurovision@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uon_eurovision/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-gaming-and-esports-society",
+    "name": "Nottingham Gaming and Esports Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_gamesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-kettle-society",
+    "name": "Nottingham Kettle Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_kettlesoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-knit-a-soc",
+    "name": "Nottingham Knit-a-soc",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonknitsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-lego-society",
+    "name": "Nottingham Lego Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "lego-society@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonlegosoc_/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-poker-society",
+    "name": "Nottingham Poker Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "poker@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonpoker/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-pub-quiz-society",
+    "name": "Nottingham Pub Quiz Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonpubquiz/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-real-ale-and-cider-society",
+    "name": "Nottingham Real Ale and Cider Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonrealale/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-role-playing-and-wargames-society",
+    "name": "Nottingham Role-Playing and Wargames Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonrpgsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-sign-language-society",
+    "name": "Nottingham Sign Language Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "signlanguage@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/uonsignsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-travel-society",
+    "name": "Nottingham Travel Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/travelsociety_uon/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-wild-swimming-society",
+    "name": "Nottingham Wild Swimming Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uon_wild_swimming_society/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-yoga-society",
+    "name": "Nottingham Yoga Society",
+    "university": "University of Nottingham",
+    "category": "Hobbies & Interests",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonyogasoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-93-club",
+    "name": "Nottingham 93% Club",
+    "university": "University of Nottingham",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/93clubnottingham/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-friends-of-msf",
+    "name": "Nottingham Friends of MSF",
+    "university": "University of Nottingham",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/friendsofmsfnotts/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-karnival",
+    "name": "Nottingham Karnival",
+    "university": "University of Nottingham",
+    "category": "Campaigns & Causes",
+    "email": "karni@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/nottinghamkarnival/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-lgbt-society",
+    "name": "Nottingham LGBT+ Society",
+    "university": "University of Nottingham",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonlgbtsoc/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-marrow",
+    "name": "Nottingham Marrow",
+    "university": "University of Nottingham",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottingham_marrow/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-pride-sutton-bonington",
+    "name": "Nottingham Pride (Sutton Bonington)",
+    "university": "University of Nottingham",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/sbpride_/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-queer-people-of-colour-society",
+    "name": "Nottingham Queer People of Colour Society",
+    "university": "University of Nottingham",
+    "category": "Campaigns & Causes",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/uonqpocproject/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-souprunners",
+    "name": "Nottingham Souprunners",
+    "university": "University of Nottingham",
+    "category": "Campaigns & Causes",
+    "email": "souprunners@uonsu.com",
+    "instagramUrl": "https://www.instagram.com/nottinghamsouprunners/",
+    "pageUrl": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "nottingham-united-nations-society",
+    "name": "Nottingham United Nations Society",
+    "university": "University of Nottingham",
+    "category": "Politics",
+    "email": "",
+    "instagramUrl": "https://www.instagram.com/nottsmun/",
     "pageUrl": "",
     "lastChecked": ""
   }

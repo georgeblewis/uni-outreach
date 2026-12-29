@@ -14,7 +14,8 @@ const UNIVERSITIES = {
   reading: "University of Reading",
   surrey: "University of Surrey",
   kcl: "King's College London",
-  brookes: "Oxford Brookes University"
+  brookes: "Oxford Brookes University",
+  nottingham: "University of Nottingham"
 };
 
 // Email apps: "subject" is that app's own name for the subject in its links.
@@ -1892,7 +1893,7 @@ function openEmail() {
 
 // Read one JSON file.
 async function loadJson(file) {
-  const response = await fetch(file);
+  const response = await fetch(file, { cache: "no-cache" });
   if (!response.ok) {
     throw new Error(`Could not load ${file} (${response.status})`);
   }
