@@ -7,6 +7,8 @@ const TEMPLATE_FILE_NAME = "my-society-templates.json";
 const TEMPLATE_FILE_TYPE = "society-outreach-templates";
 const PROGRESS_FILE_NAME = "my-society-progress.json";
 const PROGRESS_FILE_TYPE = "society-outreach-progress";
+const SHEET_FILE_NAME = "my-society-spreadsheet.csv";
+const MAX_NOTE_LENGTH = 2000;    // letters allowed in one society's notes
 
 // Universities: the short code is used in links, such as ?uni=reading.
 const UNIVERSITIES = {
@@ -43,6 +45,21 @@ const EMAIL_APPS = {
     choice: "Other email app",
     button: "Open in email",
     limit: 2000
+  }
+};
+
+// Contacts a rep can change in "My spreadsheet". "clean" gives the tidied
+// version, or null if it isn't valid.
+const EDITABLE_CONTACTS = {
+  email: {
+    label: "Email",
+    clean: cleanEmail,
+    error: "That isn't a valid email, so it hasn't been saved."
+  },
+  instagramUrl: {
+    label: "Instagram",
+    clean: cleanInstagram,
+    error: "Use a profile link that starts with https://www.instagram.com/. This hasn't been saved."
   }
 };
 
@@ -104,6 +121,13 @@ const restoreButton = document.getElementById("restore");
 const restoreArea = document.getElementById("restore-area");
 const restoreWelcomeButton = document.getElementById("restore-welcome");
 const progressFileInput = document.getElementById("progress-file");
+const switchViewButton = document.getElementById("switch-view");
+const spreadsheet = document.getElementById("spreadsheet");
+const sheetRows = document.getElementById("sheet-rows");
+const showAll = document.getElementById("show-all");
+const downloadSheetButton = document.getElementById("download-sheet");
+let originalContacts = {}; // each society's contacts as they are in societies.json
+let sheetSocieties = [];   // the societies in the table right now
 
 // Make one piece of the page, such as a heading or paragraph, with text in it.
 function makeElement(tag, text) {
@@ -155,6 +179,112 @@ function saveStatus(society, status, route) {
   const tracking = readTracking();
   tracking[society.id] = { status, date: today(), route };
   localStorage.setItem("tracking", JSON.stringify(tracking));
+}
+
+// Change a status by hand, from a card or the table. It isn't counted as a message.
+function changeStatus(society, status) {
+  // Saving by hand drops the route, so remember how the society was contacted.
+  const { route } = getTracking(society);
+  if (route && !readContactRoutes()[society.id]) {
+    saveContactRoute(society, route);
+  }
+  saveStatus(society, status);
+  updateTotals();
+}
+
+// Read how each society was last contacted, such as "email".
+function readContactRoutes() {
+  return JSON.parse(localStorage.getItem("contactRoutes") || "{}");
+}
+
+// Save how a society was contacted. Blank removes it.
+function saveContactRoute(society, route) {
+  const routes = readContactRoutes();
+  if (route) {
+    routes[society.id] = route;
+  } else {
+    delete routes[society.id];
+  }
+  localStorage.setItem("contactRoutes", JSON.stringify(routes));
+}
+
+// Say how a society was contacted. Blank if we don't know.
+function contactedBy(society) {
+  const route = readContactRoutes()[society.id] || getTracking(society).route || "";
+  return route.charAt(0).toUpperCase() + route.slice(1);
+}
+
+// Read the rep's notes. They are saved in this browser only.
+function readNotes() {
+  return JSON.parse(localStorage.getItem("notes") || "{}");
+}
+
+function saveNote(society, text) {
+  const notes = readNotes();
+  if (text.trim() === "") {
+    delete notes[society.id];
+  } else {
+    notes[society.id] = text;
+  }
+  localStorage.setItem("notes", JSON.stringify(notes));
+}
+
+// Read the contacts the rep has changed. They are saved in this browser only.
+function readContactEdits() {
+  return JSON.parse(localStorage.getItem("contactEdits") || "{}");
+}
+
+function cleanEmail(text) {
+  const email = text.trim();
+  return email.length <= 254 && /^[a-z0-9][a-z0-9._+-]*@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/i.test(email)
+    ? email
+    : null;
+}
+
+// Keep only the profile part of the link, without any tracking on the end.
+function cleanInstagram(text) {
+  const match = text.trim().match(/^https:\/\/www\.instagram\.com\/([a-z0-9._]{1,30})\/?(?:[?#]\S*)?$/i);
+  return match ? `https://www.instagram.com/${match[1]}/` : null;
+}
+
+// Use the rep's own contacts where they have changed them.
+function applyContactEdits() {
+  const edits = readContactEdits();
+  for (const society of societies) {
+    for (const [field, { clean }] of Object.entries(EDITABLE_CONTACTS)) {
+      const edited = edits[society.id]?.[field];
+      society[field] = (edited && clean(edited)) || originalContacts[society.id][field];
+    }
+  }
+}
+
+function isEdited(society, field) {
+  return society[field] !== originalContacts[society.id][field];
+}
+
+// Save one changed contact. Blank goes back to the original.
+// Says whether it was saved.
+function saveContactEdit(society, field, text) {
+  const value = text.trim() === "" ? "" : EDITABLE_CONTACTS[field].clean(text);
+  if (value === null) {
+    return false;
+  }
+
+  const edits = readContactEdits();
+  const mine = { ...edits[society.id] };
+  if (value === "" || value === originalContacts[society.id][field]) {
+    delete mine[field];
+  } else {
+    mine[field] = value;
+  }
+  if (Object.keys(mine).length > 0) {
+    edits[society.id] = mine;
+  } else {
+    delete edits[society.id];
+  }
+  localStorage.setItem("contactEdits", JSON.stringify(edits));
+  applyContactEdits();
+  return true;
 }
 
 function dateText(society) {
@@ -255,7 +385,8 @@ function recordContact(society, route) {
     const undo = readUndo();
     undo[society.id] = {
       dates: contacts[society.id] || null,
-      tracking: readTracking()[society.id] || null
+      tracking: readTracking()[society.id] || null,
+      contactRoute: readContactRoutes()[society.id] || null
     };
     localStorage.setItem("undo", JSON.stringify(undo));
 
@@ -266,6 +397,8 @@ function recordContact(society, route) {
     contacts[society.id] = dates;
     localStorage.setItem("contacts", JSON.stringify(contacts));
   }
+
+  saveContactRoute(society, route);
 
   // If a second button is used the same day, keep the latest route.
   const saved = getTracking(society);
@@ -304,6 +437,7 @@ function undoContact(society) {
     localStorage.setItem("tracking", JSON.stringify(tracking));
   }
 
+  saveContactRoute(society, before.contactRoute);
   delete undo[society.id];
   localStorage.setItem("undo", JSON.stringify(undo));
   updateDailyCount();
@@ -361,6 +495,13 @@ async function copyText(text) {
   }
 }
 
+// A small label for contacts the rep has changed.
+function makeEditedMark() {
+  const mark = makeElement("span", "Edited");
+  mark.className = "edited-mark";
+  return mark;
+}
+
 // Put the Instagram and society page links on one line.
 function makeLinks(society) {
   const line = makeElement("p", "");
@@ -372,6 +513,9 @@ function makeLinks(society) {
     link.href = society.instagramUrl;
     link.setAttribute("aria-label", `Instagram page: ${society.name}`);
     line.append(link);
+    if (isEdited(society, "instagramUrl")) {
+      line.append(makeEditedMark());
+    }
   }
 
   if (society.pageUrl) {
@@ -394,6 +538,9 @@ function makeCard(society) {
   const noContact = society.email || society.instagramUrl ? "" : "No public contact details listed";
   const contact = makeElement("p", society.email || noContact);
   contact.className = "small";
+  if (isEdited(society, "email")) {
+    contact.append(" ", makeEditedMark());
+  }
 
   const statusLine = document.createElement("div");
   statusLine.className = "status-line";
@@ -413,8 +560,7 @@ function makeCard(society) {
   followUp.className = "small";
 
   statusSelect.addEventListener("change", () => {
-    saveStatus(society, statusSelect.value);
-    updateTotals();
+    changeStatus(society, statusSelect.value);
     changed.textContent = dateText(society);
     followUp.textContent = followUpText(society);
     copyArea.hidden = statusSelect.value === "Not contacted";
@@ -464,6 +610,205 @@ function makeCard(society) {
   );
 
   return card;
+}
+
+// Work out the locked columns, which change with the status.
+function lockedDetails(society) {
+  const dates = getContactDates(society);
+  return {
+    "First contacted": dates[0] || "",
+    "Last contacted": dates[dates.length - 1] || "",
+    "Contacted by": contactedBy(society)
+  };
+}
+
+// Make one cell of the table. The label shows beside it on phones.
+function makeCell(label) {
+  const cell = document.createElement("td");
+  cell.setAttribute("role", "cell");
+  cell.dataset.label = label;
+  return cell;
+}
+
+function makeReminder(text) {
+  const reminder = makeElement("p", text);
+  reminder.className = "reminder";
+  return reminder;
+}
+
+// Make a cell for changing an email or Instagram link.
+function makeContactCell(society, field) {
+  const { label, error: errorText } = EDITABLE_CONTACTS[field];
+  const cell = makeCell(label);
+
+  const input = document.createElement("input");
+  input.type = field === "email" ? "email" : "url";
+  input.autocomplete = "off";
+  input.setAttribute("aria-label", `${label} for ${society.name}`);
+
+  const error = makeElement("p", "");
+  error.id = `${field}-error-${society.id}`;
+  error.className = "error";
+  error.setAttribute("role", "alert");
+  input.setAttribute("aria-describedby", error.id);
+
+  const editedLine = makeElement("p", "Edited ");
+  editedLine.className = "edited-line";
+  const resetButton = makeElement("button", "Reset");
+  resetButton.type = "button";
+  resetButton.className = "reset-contact";
+  resetButton.setAttribute("aria-label", `Reset ${label} for ${society.name}`);
+  editedLine.append(resetButton);
+
+  // Links are too long for the box, so show the account name underneath.
+  const account = makeElement("a", "");
+  account.className = "account";
+
+  const showSaved = () => {
+    input.value = society[field];
+    input.title = society[field];
+    if (field === "instagramUrl") {
+      account.hidden = !society[field];
+      account.href = society[field];
+      account.textContent = `@${society[field].split("/")[3] || ""}`;
+    }
+    input.removeAttribute("aria-invalid");
+    error.textContent = "";
+    editedLine.hidden = !isEdited(society, field);
+  };
+
+  input.addEventListener("change", () => {
+    if (saveContactEdit(society, field, input.value)) {
+      showSaved();
+    } else {
+      input.setAttribute("aria-invalid", "true");
+      error.textContent = errorText;
+    }
+  });
+  resetButton.addEventListener("click", () => {
+    saveContactEdit(society, field, "");
+    showSaved();
+    input.focus();
+  });
+
+  cell.append(input, error);
+  if (field === "email") {
+    cell.append(editedLine, makeReminder("Society addresses only, not personal ones."));
+  } else {
+    cell.append(account, editedLine);
+  }
+  showSaved();
+  return cell;
+}
+
+function makeNotesCell(society) {
+  const cell = makeCell("Notes");
+  const notes = document.createElement("textarea");
+  notes.rows = 2;
+  notes.maxLength = MAX_NOTE_LENGTH;
+  notes.value = readNotes()[society.id] || "";
+  notes.setAttribute("aria-label", `Notes for ${society.name}`);
+  notes.addEventListener("input", () => saveNote(society, notes.value));
+  cell.append(notes, makeReminder("Don't put personal details about committee members here."));
+  return cell;
+}
+
+// Build the table row for one society.
+function makeSheetRow(society) {
+  const row = document.createElement("tr");
+  row.setAttribute("role", "row");
+
+  const name = makeElement("th", society.name);
+  name.scope = "row";
+  name.setAttribute("role", "rowheader");
+
+  const category = makeCell("Category");
+  category.className = "locked";
+  category.textContent = society.category;
+
+  const statusCell = makeCell("Status");
+  const statusSelect = document.createElement("select");
+  statusSelect.setAttribute("aria-label", `Status for ${society.name}`);
+  addOptions(statusSelect, statuses);
+  statusSelect.value = getTracking(society).status;
+  statusCell.append(statusSelect);
+
+  const lockedCells = Object.keys(lockedDetails(society)).map((label) => {
+    const cell = makeCell(label);
+    cell.className = "locked";
+    return cell;
+  });
+  const showLocked = () => {
+    const details = lockedDetails(society);
+    for (const cell of lockedCells) {
+      cell.textContent = details[cell.dataset.label];
+    }
+  };
+  showLocked();
+
+  statusSelect.addEventListener("change", () => {
+    changeStatus(society, statusSelect.value);
+    showLocked();
+    if (statusFilter.value !== "") {
+      showSocieties();
+    }
+  });
+
+  row.append(
+    name,
+    category,
+    statusCell,
+    ...lockedCells,
+    makeContactCell(society, "email"),
+    makeContactCell(society, "instagramUrl"),
+    makeNotesCell(society)
+  );
+  return row;
+}
+
+// The table starts with only the societies a rep has done something with.
+function inSpreadsheet(society) {
+  return showAll.checked
+    || getTracking(society).status !== "Not contacted"
+    || Boolean(readNotes()[society.id]);
+}
+
+function showingSpreadsheet() {
+  return !spreadsheet.hidden;
+}
+
+// Swap between the cards and the table.
+function switchView() {
+  spreadsheet.hidden = !spreadsheet.hidden;
+  list.hidden = showingSpreadsheet();
+  document.body.classList.toggle("wide", showingSpreadsheet());
+  switchViewButton.textContent = showingSpreadsheet() ? "Back to society cards" : "My spreadsheet";
+  showSocieties();
+}
+
+// Make text safe for one cell of a CSV file. Excel runs text that starts with
+// =, +, - or @ as a formula, so an apostrophe goes in front to stop it.
+function csvCell(text) {
+  const safe = /^\s*[=+\-@＝＋－＠]/.test(text) || /^[\t\r\n]/.test(text) ? `'${text}` : text;
+  return `"${safe.replaceAll('"', '""')}"`;
+}
+
+// Turn the societies in the table into a CSV file.
+function makeCsv() {
+  const notes = readNotes();
+  const rows = sheetSocieties.map((society) => [
+    society.name,
+    society.category,
+    getTracking(society).status,
+    ...Object.values(lockedDetails(society)),
+    society.email,
+    society.instagramUrl,
+    notes[society.id] || ""
+  ]);
+  const headings = ["Society", "Category", "Status", "First contacted", "Last contacted",
+    "Contacted by", "Email", "Instagram", "Notes"];
+  // The first character tells Excel to read £ signs and accents properly.
+  return "\uFEFF" + [headings, ...rows].map((row) => row.map(csvCell).join(",") + "\r\n").join("");
 }
 
 // List every society at the rep's university.
@@ -625,6 +970,7 @@ function showPageMessage(text, isError = false) {
 
 // Show only the societies that match the search, category and status.
 function showSocieties() {
+  applyContactEdits();
   const searchText = searchBox.value.trim().toLowerCase();
   const category = categorySelect.value;
   const status = statusFilter.value;
@@ -633,12 +979,19 @@ function showSocieties() {
     const nameMatches = society.name.toLowerCase().includes(searchText);
     const categoryMatches = category === "" || society.category === category;
     const statusMatches = status === "" || getTracking(society).status === status;
-    return nameMatches && categoryMatches && statusMatches;
+    return nameMatches && categoryMatches && statusMatches
+      && (!showingSpreadsheet() || inSpreadsheet(society));
   });
 
-  list.replaceChildren(...matches.map(makeCard));
+  // Only fill in the view that's showing.
+  sheetSocieties = showingSpreadsheet() ? matches : [];
+  sheetRows.replaceChildren(...sheetSocieties.map(makeSheetRow));
+  list.replaceChildren(...(showingSpreadsheet() ? [] : matches).map(makeCard));
+  downloadSheetButton.disabled = matches.length === 0;
 
-  if (matches.length === 0) {
+  if (matches.length === 0 && showingSpreadsheet() && !showAll.checked) {
+    statusMessage.textContent = "Nothing to show yet. Societies appear here once you've contacted them or added notes. Tick \"Show all societies\" to see the rest.";
+  } else if (matches.length === 0) {
     statusMessage.textContent = "No societies match. Try a different name, category or status.";
   } else if (matches.length === 1) {
     statusMessage.textContent = "1 society";
@@ -753,14 +1106,18 @@ function collectWording() {
   return wording;
 }
 
-// Download some data as a file on the rep's device.
-function downloadFile(data, fileName) {
-  const file = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+// Download some text as a file on the rep's device.
+function downloadFile(text, type, fileName) {
+  const file = new Blob([text], { type });
   const link = document.createElement("a");
   link.href = URL.createObjectURL(file);
   link.download = fileName;
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+
+function downloadJson(data, fileName) {
+  downloadFile(JSON.stringify(data, null, 2), "application/json", fileName);
 }
 
 // Save the rep's wording as one file on their computer.
@@ -779,7 +1136,7 @@ function downloadTemplates() {
     return;
   }
 
-  downloadFile({ type: TEMPLATE_FILE_TYPE, version: 1, templates: wording }, TEMPLATE_FILE_NAME);
+  downloadJson({ type: TEMPLATE_FILE_TYPE, version: 1, templates: wording }, TEMPLATE_FILE_NAME);
   showTemplateNote("Downloaded. Share the file privately.");
 }
 
@@ -820,7 +1177,7 @@ function pickWording(saved) {
 
 // Save the rep's progress as one file on their device.
 function backUpProgress() {
-  downloadFile({
+  downloadJson({
     type: PROGRESS_FILE_TYPE,
     version: 1,
     savedOn: today(),
@@ -830,9 +1187,12 @@ function backUpProgress() {
     emailApp: savedEmailApp(),
     statuses: readTracking(),
     contactDates: readContacts(),
+    contactRoutes: readContactRoutes(),
+    notes: readNotes(),
+    contactEdits: readContactEdits(),
     templates: collectWording()
   }, PROGRESS_FILE_NAME);
-  showPageMessage("Backup downloaded. It includes your name, so keep it private.");
+  showPageMessage("Backup downloaded. It includes your name and notes, so keep it private.");
 }
 
 function isPlainObject(value) {
@@ -841,6 +1201,20 @@ function isPlainObject(value) {
 
 function isDate(text) {
   return typeof text === "string" && /^\d{4}-\d{2}-\d{2}$/.test(text);
+}
+
+// Check the parts that older backups don't have.
+function newerPartsLookRight({ contactRoutes = {}, notes = {}, contactEdits = {} }) {
+  return isPlainObject(contactRoutes)
+    && Object.values(contactRoutes).every((route) => typeof route === "string")
+    && isPlainObject(notes)
+    && Object.values(notes).every((note) => typeof note === "string")
+    && isPlainObject(contactEdits)
+    && Object.values(contactEdits).every((edits) => isPlainObject(edits)
+      && Object.entries(edits).every(([field, value]) =>
+        Object.hasOwn(EDITABLE_CONTACTS, field)
+        && typeof value === "string"
+        && EDITABLE_CONTACTS[field].clean(value) !== null));
 }
 
 // Check every part of a backup file. Gives null if anything is wrong.
@@ -865,7 +1239,8 @@ function readProgressFile(fileText) {
     && isPlainObject(data.contactDates)
     && Object.values(data.contactDates).every((dates) =>
       Array.isArray(dates) && dates.length > 0 && dates.every(isDate))
-    && isPlainObject(data.templates);
+    && isPlainObject(data.templates)
+    && newerPartsLookRight(data);
   const templatesInFile = looksRight ? pickWording(data.templates) : null;
   return templatesInFile ? { ...data, templates: templatesInFile } : null;
 }
@@ -878,18 +1253,26 @@ async function restoreProgress() {
     return;
   }
 
-  const data = file.size < 1000000 ? readProgressFile(await file.text()) : null;
+  const data = file.size < 5000000 ? readProgressFile(await file.text()) : null;
   if (!data) {
     showPageMessage(`That isn't a progress backup from this site, so nothing has changed. Look for a file called ${PROGRESS_FILE_NAME}.`, true);
     return;
   }
+  // Older backups have no notes or edited contacts, so any on this device stay.
+  const hasNotes = data.notes !== undefined && data.contactEdits !== undefined;
+  const staying = hasNotes ? "" : " Your notes and edited contacts will stay, because this older backup doesn't include any.";
   if (localStorage.length > 0
-    && !confirm(`Replace everything saved in this browser with the backup from ${data.savedOn}? This can't be undone.`)) {
+    && !confirm(`Replace everything saved in this browser with the backup from ${data.savedOn}? This can't be undone.${staying}`)) {
     return;
   }
 
   localStorage.setItem("tracking", JSON.stringify(data.statuses));
   localStorage.setItem("contacts", JSON.stringify(data.contactDates));
+  localStorage.setItem("contactRoutes", JSON.stringify(data.contactRoutes || {}));
+  if (hasNotes) {
+    localStorage.setItem("notes", JSON.stringify(data.notes));
+    localStorage.setItem("contactEdits", JSON.stringify(data.contactEdits));
+  }
   localStorage.setItem("myTemplates", JSON.stringify(data.templates));
   localStorage.removeItem("loadedTemplates");
   localStorage.removeItem("undo");
@@ -1223,6 +1606,7 @@ async function loadPage() {
       loadJson("societies.json"),
       loadJson("templates.json")
     ]);
+    originalContacts = Object.fromEntries(societies.map(({ id, email, instagramUrl }) => [id, { email, instagramUrl }]));
     addOptions(universitySelect, Object.values(UNIVERSITIES));
     addOptions(statusFilter, statuses);
     showTemplateOptions(editTemplateSelect, templates);
@@ -1234,6 +1618,9 @@ async function loadPage() {
     searchBox.addEventListener("input", filterSocieties);
     categorySelect.addEventListener("change", filterSocieties);
     statusFilter.addEventListener("change", filterSocieties);
+    showAll.addEventListener("change", filterSocieties);
+    switchViewButton.addEventListener("click", switchView);
+    downloadSheetButton.addEventListener("click", () => downloadFile(makeCsv(), "text/csv;charset=utf-8", SHEET_FILE_NAME));
     startPage();
   } catch (error) {
     console.error(error);

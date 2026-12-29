@@ -401,3 +401,234 @@ summary {
   color: #0b5c6b;
   cursor: pointer;
 }
+
+/* My spreadsheet: a wide table on a laptop. */
+body.wide {
+  max-width: 1400px;
+}
+
+#switch-view {
+  margin-top: 8px;
+}
+
+#sheet-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  align-items: center;
+}
+
+#sheet-tools button {
+  margin: 0;
+}
+
+#sheet-tools label {
+  margin: 0;
+  font-weight: 400;
+}
+
+#show-all {
+  width: auto;
+}
+
+#sheet-note {
+  margin: 8px 0;
+  font-size: 0.875rem;
+  color: #52606d;
+}
+
+#sheet {
+  width: 100%;
+  table-layout: fixed;
+  border-spacing: 0;
+  font-size: 0.875rem;
+  background: white;
+  border: 1px solid #d5dbe0;
+}
+
+#sheet th,
+#sheet td {
+  padding: 6px;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid #d5dbe0;
+}
+
+/* The headings stay just below the filters while scrolling. */
+#sheet thead th {
+  position: sticky;
+  top: 78px;
+  overflow-wrap: normal;
+  background: #e3eef0;
+}
+
+#sheet thead th:nth-child(1) { width: 12.5%; }
+#sheet thead th:nth-child(2) { width: 9%; }
+#sheet thead th:nth-child(3) { width: 11%; }
+#sheet thead th:nth-child(4),
+#sheet thead th:nth-child(5),
+#sheet thead th:nth-child(6) { width: 7.5%; }
+
+#sheet input,
+#sheet select,
+#sheet textarea {
+  display: block;
+  max-width: none;
+  padding: 5px 6px;
+}
+
+#sheet textarea {
+  min-height: 3.5em;
+  resize: vertical;
+  field-sizing: content; /* grows with the text, where the browser allows it */
+}
+
+.reminder,
+.edited-line {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #52606d;
+}
+
+#sheet thead .reminder {
+  display: block;
+}
+
+#sheet td .reminder {
+  display: none;
+}
+
+.account {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.8125rem;
+}
+
+.account[hidden] {
+  display: none;
+}
+
+#sheet p {
+  margin: 4px 0 0;
+}
+
+#sheet p.error {
+  font-size: 0.8125rem;
+}
+
+/* A button that looks like a link. */
+.reset-contact {
+  padding: 2px 4px;
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #0b5c6b;
+  text-decoration: underline;
+  background: none;
+}
+
+/* Leave room for the table headings too. */
+@media (min-width: 1101px) {
+  html:has(.wide) {
+    scroll-padding-top: 160px;
+  }
+}
+
+/* On phones and small screens, each society is its own block. */
+@media (max-width: 1100px) {
+  #sheet,
+  #sheet tr,
+  #sheet th,
+  #sheet td {
+    display: block;
+  }
+
+  #sheet {
+    font-size: 1rem;
+    background: none;
+    border: 0;
+  }
+
+  /* Hidden from view, but still read out by screen readers. */
+  #sheet thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  #sheet tbody {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 12px;
+  }
+
+  #sheet tbody tr {
+    padding: 12px;
+    background: white;
+    border: 1px solid #d5dbe0;
+    border-radius: 8px;
+  }
+
+  #sheet tbody th,
+  #sheet tbody td {
+    width: auto;
+    padding: 0;
+    border: 0;
+  }
+
+  #sheet tbody th {
+    font-size: 1.0625rem;
+  }
+
+  #sheet td::before {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    content: attr(data-label);
+  }
+
+  #sheet td.locked {
+    font-size: 0.875rem;
+  }
+
+  #sheet td.locked::before {
+    display: inline;
+    content: attr(data-label) ": ";
+  }
+
+  #sheet td.locked:empty {
+    display: none;
+  }
+
+  #sheet input,
+  #sheet select,
+  #sheet textarea {
+    padding: 9px 10px;
+  }
+
+  #sheet td .reminder {
+    display: block;
+    font-size: 0.8125rem;
+  }
+
+  .edited-line {
+    font-size: 0.875rem;
+  }
+
+  .reset-contact {
+    padding: 8px;
+    font-size: 0.875rem;
+  }
+}
+
+.edited-mark {
+  padding: 0 6px;
+  margin-right: 12px;
+  font-size: 0.75rem;
+  color: #52606d;
+  background: #e4e7eb;
+  border-radius: 10px;
+}

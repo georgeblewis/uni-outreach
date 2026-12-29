@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Society Outreach</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="script.js?v=2" defer></script>
 </head>
 <body>
   <p id="page-message" role="status">Loading…</p>
@@ -59,6 +59,7 @@
   </header>
 
   <main>
+    <button id="switch-view" class="secondary" type="button">My spreadsheet</button>
     <p id="reps-note">More than one rep? Agree who's messaging who first.</p>
     <div class="filters">
       <div id="search-area">
@@ -82,6 +83,29 @@
     </div>
     <p id="status" role="status"></p>
     <div id="society-list"></div>
+    <div id="spreadsheet" hidden>
+      <div id="sheet-tools">
+        <label><input id="show-all" type="checkbox"> Show all societies</label>
+        <button id="download-sheet" class="secondary" type="button">Download spreadsheet</button>
+      </div>
+      <p id="sheet-note">Changes save automatically in this browser and don't count towards the daily limit. The download is a copy, so changes you make to it won't come back here.</p>
+      <table id="sheet" role="table" aria-label="My spreadsheet">
+        <thead role="rowgroup">
+          <tr role="row">
+            <th role="columnheader" scope="col">Society</th>
+            <th role="columnheader" scope="col">Category</th>
+            <th role="columnheader" scope="col">Status</th>
+            <th role="columnheader" scope="col">First contacted</th>
+            <th role="columnheader" scope="col">Last contacted</th>
+            <th role="columnheader" scope="col">Contacted by</th>
+            <th role="columnheader" scope="col">Email <span class="reminder">Society addresses only, not personal ones.</span></th>
+            <th role="columnheader" scope="col">Instagram</th>
+            <th role="columnheader" scope="col">Notes <span class="reminder">Don't put personal details about committee members here.</span></th>
+          </tr>
+        </thead>
+        <tbody id="sheet-rows" role="rowgroup"></tbody>
+      </table>
+    </div>
   </main>
   </div>
 

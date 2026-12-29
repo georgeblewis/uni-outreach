@@ -3,3 +3,6 @@ my-society-templates*.json
 
 # Reps' own progress backups: never commit
 my-society-progress*.json
+
+# Reps' own spreadsheet downloads: never commit
+my-society-spreadsheet*.csv
