@@ -1,5 +1,4 @@
-// Settings: change the outreach limits here.
-const DAILY_LIMIT = 10;          // societies contacted per day
+// Settings: change the follow-up rules here.
 const FOLLOW_UP_WAIT_DAYS = 7;   // days to wait before a follow-up
 const MAX_FOLLOW_UPS = 1;        // follow-ups allowed per society
 const CLOSED_STATUSES = ["Replied", "Signed"];
@@ -79,7 +78,6 @@ let currentSociety = null;
 let copyHelp = ""; // what to do if copying failed, kept for when the rep comes back
 const statusFilter = document.getElementById("status-filter");
 const statuses = ["Not contacted", "Contacted", "Replied", "Signed"];
-const dailyCount = document.getElementById("daily-count");
 const copyMessageButton = document.getElementById("copy-message");
 const openEmailButton = document.getElementById("open-email");
 const emailArea = document.getElementById("email-area");
@@ -181,7 +179,7 @@ function saveStatus(society, status, route) {
   localStorage.setItem("tracking", JSON.stringify(tracking));
 }
 
-// Change a status by hand, from a card or the table. It isn't counted as a message.
+// Change a status by hand, from a card or the table. It isn't recorded as a message.
 function changeStatus(society, status) {
   // Saving by hand drops the route, so remember how the society was contacted.
   const { route } = getTracking(society);
@@ -308,21 +306,8 @@ function getContactDates(society) {
   return status === "Contacted" ? [date] : [];
 }
 
-function isCountedToday(society) {
+function wasContactedToday(society) {
   return (readContacts()[society.id] || []).includes(today());
-}
-
-// Count how many societies were contacted today.
-function countToday() {
-  return Object.values(readContacts()).filter((dates) => dates.includes(today())).length;
-}
-
-function updateDailyCount() {
-  const count = countToday();
-  dailyCount.textContent = `${count} of ${DAILY_LIMIT} messages today (all unis)`;
-  if (count >= DAILY_LIMIT) {
-    dailyCount.textContent += ". That's today's limit, so you can contact more societies tomorrow.";
-  }
 }
 
 // Say when a follow-up is available, or when it was used.
@@ -365,22 +350,18 @@ function whyBlocked(society, type) {
     }
   }
 
-  if (!isCountedToday(society) && countToday() >= DAILY_LIMIT) {
-    return `You've reached today's limit of ${DAILY_LIMIT} societies. Nice work! You can contact more tomorrow.`;
-  }
-
   return "";
 }
 
-// Read how each society looked before it was counted, so a click can be undone.
+// Read how each society looked before it was contacted, so a click can be undone.
 function readUndo() {
   return JSON.parse(localStorage.getItem("undo") || "{}");
 }
 
-// Record that a society was contacted today. Using several buttons counts once.
+// Record that a society was contacted today. Using several buttons records it once.
 function recordContact(society, route) {
   copyHelp = "";
-  if (!isCountedToday(society)) {
+  if (!wasContactedToday(society)) {
     const contacts = readContacts();
     const undo = readUndo();
     undo[society.id] = {
@@ -406,15 +387,14 @@ function recordContact(society, route) {
   if (saved.status === "Not contacted" || routeSavedToday) {
     saveStatus(society, "Contacted", route);
   }
-  updateDailyCount();
   showSocieties();
 }
 
-// Remove today's count for a society and put its status back.
+// Remove today's contact for a society and put its status back.
 function undoContact(society) {
   const undo = readUndo();
   const before = undo[society.id];
-  if (!before || !isCountedToday(society)) {
+  if (!before || !wasContactedToday(society)) {
     return;
   }
 
@@ -440,7 +420,6 @@ function undoContact(society) {
   saveContactRoute(society, before.contactRoute);
   delete undo[society.id];
   localStorage.setItem("undo", JSON.stringify(undo));
-  updateDailyCount();
   showSocieties();
 }
 
@@ -935,7 +914,6 @@ function showRepPage() {
     : "";
   showPageMessage("");
   addCategoryOptions();
-  updateDailyCount();
   showSocieties();
   welcome.hidden = true;
   repPage.hidden = false;
@@ -1431,13 +1409,13 @@ function updateMessageButtons(result = "") {
     openEmailButton.disabled = true;
   }
 
-  undoButton.hidden = !isCountedToday(currentSociety) || !readUndo()[currentSociety.id];
+  undoButton.hidden = !wasContactedToday(currentSociety) || !readUndo()[currentSociety.id];
   messageNote.textContent = [result, reason, subjectNote, noRoute, followUpText(currentSociety)]
     .filter((text) => text !== "")
     .join(" ");
 }
 
-// Copy the message and count the contact.
+// Copy the message and record the contact.
 async function copyMessage() {
   updateMessageButtons();
   if (copyMessageButton.disabled) {
@@ -1475,7 +1453,7 @@ async function openInstagram() {
     copied = await otherWay.then(() => true, () => false);
   }
   if (!copied) {
-    copyHelp = "The message couldn't be copied, so this hasn't been counted. "
+    copyHelp = "The message couldn't be copied, so this hasn't been recorded. "
       + (tab ? "" : "The new tab was blocked too, so use the Instagram link on the card. ")
       + "Select and copy the message here by hand, then paste it into Instagram. Once you've sent it, set the status on the card to Contacted.";
     updateMessageButtons(copyHelp);
@@ -1535,7 +1513,7 @@ function addEmailChoices() {
   }
 }
 
-// Remember the choice. This doesn't open an email or count as a contact.
+// Remember the choice. This doesn't open an email or record a contact.
 function chooseEmailApp(app) {
   localStorage.setItem("emailApp", app);
   emailPicker.hidden = true;
@@ -1582,7 +1560,7 @@ function openEmail() {
 
   const tab = window.open(link, "_blank");
   if (!tab) {
-    updateMessageButtons("The new tab was blocked, so this hasn't been counted. Allow pop-ups for this site and try again.");
+    updateMessageButtons("The new tab was blocked, so this hasn't been recorded. Allow pop-ups for this site and try again.");
     return;
   }
   tab.opener = null; // stops the new page controlling this one
@@ -1712,7 +1690,7 @@ changeEmailButton.addEventListener("click", () => {
 openInstagramButton.addEventListener("click", openInstagram);
 undoButton.addEventListener("click", () => {
   undoContact(currentSociety);
-  updateMessageButtons("Done. This society no longer counts towards today.");
+  updateMessageButtons("Done. Today's contact has been removed.");
   templateSelect.focus();
 });
 
@@ -1721,9 +1699,8 @@ messageDialog.addEventListener("close", () => {
   document.getElementById(`write-${currentSociety.id}`)?.focus();
 });
 
-// Refresh the limits when you come back to the page, such as the next day.
+// Check the follow-up rules again when you come back to the page, such as the next day.
 window.addEventListener("focus", () => {
-  updateDailyCount();
   updateMessageButtons(copyHelp);
 });
 

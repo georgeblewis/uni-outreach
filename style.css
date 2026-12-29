@@ -309,18 +309,8 @@ button:disabled {
   font-size: 0.875rem;
 }
 
-#counts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 20px;
-  margin-top: 4px;
-}
-
-#counts p {
-  margin: 0;
-}
-
 #totals {
+  margin: 4px 0 0;
   font-weight: 600;
 }
 
