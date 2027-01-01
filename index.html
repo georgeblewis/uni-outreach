@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Society Outreach</title>
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="script.js?v=9" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="script.js?v=10" defer></script>
 </head>
 <body>
   <p id="page-message" role="status">Loading…</p>
@@ -43,6 +43,10 @@
       <div id="sheet-tools" class="sheet-only">
         <button id="back-to-cards" class="secondary" type="button">Back to society cards</button>
         <button id="download-sheet" class="secondary" type="button">Download spreadsheet</button>
+        <div id="problems-area" hidden>
+          <button id="copy-problems" class="secondary" type="button">Copy problem list</button>
+          <p id="problems-note" role="status"></p>
+        </div>
         <label id="show-all-label" class="sheet-only"><input id="show-all" type="checkbox"> Show all societies</label>
       </div>
     </div>
@@ -87,8 +91,6 @@
     <div id="results-line">
       <p id="status" role="status"></p>
       <p id="sheet-note" class="sheet-only">Changes save automatically. The download is a copy.</p>
-      <button id="copy-problems" class="secondary" type="button">Copy problem list</button>
-      <p id="problems-note" role="status"></p>
     </div>
     <div id="society-list"></div>
     <div id="spreadsheet" hidden>

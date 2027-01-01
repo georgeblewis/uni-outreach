@@ -420,21 +420,31 @@ body.wide #heading-line {
   display: flex;
   flex-wrap: wrap;
   gap: 0 20px;
-  align-items: center;
 }
 
-#copy-problems {
-  margin: 8px 0;
+/* The message sits on top of the page, so nothing moves when it shows. */
+#problems-area {
+  position: relative;
 }
 
 #problems-note {
-  margin: 8px 0;
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 2;
+  width: max-content;
+  max-width: 300px;
+  padding: 6px 10px;
+  margin: 0;
   font-size: 0.875rem;
-  color: #6a6a6a;
+  color: white;
+  background: #222222;
+  border-radius: 6px;
+  pointer-events: none;
 }
 
 #problems-note:empty {
-  margin: 0;
+  padding: 0;
 }
 
 #sheet-tools {
@@ -686,7 +696,6 @@ body.wide #heading-line {
   }
 
   .wide #sheet-tools {
-    flex-wrap: nowrap;
     gap: 8px;
     width: 100%;
   }
@@ -694,6 +703,15 @@ body.wide #heading-line {
   .wide #sheet-tools button {
     flex: 1;
     padding: 8px 4px;
+  }
+
+  /* "Copy problem list" gets its own full row under the other two buttons. */
+  .wide #problems-area {
+    flex: 0 0 100%;
+  }
+
+  .wide #copy-problems {
+    width: 100%;
   }
 
   /* The search box and "Filters" stay at the top while scrolling. */

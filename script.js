@@ -154,8 +154,10 @@ const sheet = document.getElementById("sheet");
 const sheetTools = document.getElementById("sheet-tools");
 const showAllLabel = document.getElementById("show-all-label");
 const sheetNote = document.getElementById("sheet-note");
+const problemsArea = document.getElementById("problems-area");
 const copyProblemsButton = document.getElementById("copy-problems");
 const problemsNote = document.getElementById("problems-note");
+let problemsNoteTimer = 0;
 const filtersButton = document.getElementById("filters-button");
 const moreFilters = document.getElementById("more-filters");
 
@@ -239,7 +241,7 @@ function changeStatus(society, status) {
     saveContactDates(society, dates);
   }
   saveStatus(society, status);
-  problemsNote.textContent = "";
+  showProblemsNote("");
   updateTotals();
 }
 
@@ -340,7 +342,7 @@ function saveContactEdit(society, field, text) {
 
 function dateText(society) {
   const { date } = getTracking(society);
-  return date ? `Last changed: ${date}` : "";
+  return date ? `Last changed: ${ukDate(date)}` : "";
 }
 
 // Read the dates each society was contacted, saved in this browser.
@@ -1112,6 +1114,7 @@ function showingSpreadsheet() {
 function switchView() {
   spreadsheet.hidden = !spreadsheet.hidden;
   openSocietyId = "";
+  showProblemsNote("");
   list.hidden = showingSpreadsheet();
   document.body.classList.toggle("wide", showingSpreadsheet());
   showHeading();
@@ -1146,12 +1149,33 @@ function makeCsv() {
   return "\uFEFF" + [headings, ...rows].map((row) => row.map(csvCell).join(",") + "\r\n").join("");
 }
 
+// List the societies at the rep's university that are marked as having a problem.
+function problemSocieties() {
+  return universitySocieties()
+    .filter((society) => PROBLEM_STATUSES.includes(getTracking(society).status));
+}
+
+// Show the button only when there's something to copy, with how many.
+function updateProblemsButton() {
+  const count = problemSocieties().length;
+  problemsArea.hidden = count === 0;
+  copyProblemsButton.textContent = `Copy problem list (${count})`;
+}
+
+// Show a message under the button for a few seconds. Blank clears it.
+function showProblemsNote(text) {
+  clearTimeout(problemsNoteTimer);
+  problemsNote.textContent = text;
+  if (text) {
+    problemsNoteTimer = setTimeout(() => showProblemsNote(""), 6000);
+  }
+}
+
 // List the societies the rep has marked as having a problem, as text with a tab
 // between each column. It covers the whole university, whatever the filters say.
 // The rep's notes are left out on purpose.
 function makeProblemList() {
-  const problems = universitySocieties()
-    .filter((society) => PROBLEM_STATUSES.includes(getTracking(society).status));
+  const problems = problemSocieties();
   const rows = problems.map((society) => [
     society.name,
     society.university,
@@ -1166,14 +1190,14 @@ function makeProblemList() {
 // Copy the problem list. Nothing is sent.
 async function copyProblems() {
   const { count, text } = makeProblemList();
-  if (count === 0) {
-    problemsNote.textContent = "Nothing to copy. No societies are marked \"Contact out of date\" or \"No longer active\".";
+  if (count === 0) { // such as when they were changed in another tab
+    updateProblemsButton();
     return;
   }
   const copied = await copyText(text);
-  problemsNote.textContent = copied
+  showProblemsNote(copied
     ? `Copied ${count} ${count === 1 ? "society" : "societies"}. Nothing has been sent.`
-    : "Sorry, the list could not be copied.";
+    : "Sorry, the list could not be copied.");
 }
 
 // List every society at the rep's university.
@@ -1236,6 +1260,7 @@ function updateTotals() {
       return `${status}: ${count}`;
     })
     .join(" · ");
+  updateProblemsButton();
 }
 
 function savedName() {
@@ -1305,7 +1330,7 @@ function showRepPage() {
     ? `Your share: ${mySocieties().length} of ${universitySocieties().length} societies`
     : "";
   showPageMessage("");
-  problemsNote.textContent = "";
+  showProblemsNote("");
   addCategoryOptions();
   showSocieties();
   welcome.hidden = true;
