@@ -15,7 +15,27 @@ const UNIVERSITIES = {
   surrey: "University of Surrey",
   kcl: "King's College London",
   brookes: "Oxford Brookes University",
-  nottingham: "University of Nottingham"
+  nottingham: "University of Nottingham",
+  birmingham: "University of Birmingham",
+  liverpool: "University of Liverpool",
+  leeds: "University of Leeds",
+  exeter: "University of Exeter",
+  newcastle: "Newcastle University",
+  bournemouth: "Bournemouth University",
+  ntu: "Nottingham Trent University",
+  cardiff: "Cardiff University",
+  durham: "Durham University",
+  leedsbeckett: "Leeds Beckett University",
+  york: "University of York",
+  manchester: "University of Manchester",
+  bristol: "University of Bristol",
+  edinburgh: "University of Edinburgh",
+  sheffield: "University of Sheffield",
+  warwick: "University of Warwick",
+  loughborough: "Loughborough University",
+  northumbria: "Northumbria University",
+  mmu: "Manchester Metropolitan University",
+  cambridge: "University of Cambridge"
 };
 
 // Email apps: "subject" is that app's own name for the subject in its links.
