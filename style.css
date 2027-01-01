@@ -420,6 +420,21 @@ body.wide #heading-line {
   display: flex;
   flex-wrap: wrap;
   gap: 0 20px;
+  align-items: center;
+}
+
+#copy-problems {
+  margin: 8px 0;
+}
+
+#problems-note {
+  margin: 8px 0;
+  font-size: 0.875rem;
+  color: #6a6a6a;
+}
+
+#problems-note:empty {
+  margin: 0;
 }
 
 #sheet-tools {
@@ -476,7 +491,7 @@ body.wide #heading-line {
 
 #sheet thead th:nth-child(1) { width: 11.5%; }
 #sheet thead th:nth-child(2) { width: 8.5%; }
-#sheet thead th:nth-child(3) { width: 10.5%; }
+#sheet thead th:nth-child(3) { width: 14.5%; }
 #sheet thead th:nth-child(4),
 #sheet thead th:nth-child(5) { width: 10%; }
 #sheet thead th:nth-child(6) { width: 7%; }

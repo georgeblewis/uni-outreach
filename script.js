@@ -1,7 +1,10 @@
 // Settings: change the follow-up rules here.
 const FOLLOW_UP_WAIT_DAYS = 7;   // days to wait before a follow-up
 const MAX_FOLLOW_UPS = 1;        // follow-ups allowed per society
-const CLOSED_STATUSES = ["Replied", "Signed"];
+const PROBLEM_STATUSES = ["Contact out of date", "No longer active"]; // these go in the problem list
+// These don't mean the rep has contacted the society.
+const NOT_CONTACT_STATUSES = ["Other rep contacted", ...PROBLEM_STATUSES];
+const CLOSED_STATUSES = ["Replied", "Signed", "Other rep contacted", "No longer active"]; // no messages
 const TEMPLATE_FILE_NAME = "my-society-templates.json";
 const TEMPLATE_FILE_TYPE = "society-outreach-templates";
 const PROGRESS_FILE_NAME = "my-society-progress.json";
@@ -99,7 +102,7 @@ let templates = [];
 let currentSociety = null;
 let copyHelp = ""; // what to do if copying failed, kept for when the rep comes back
 const statusFilter = document.getElementById("status-filter");
-const statuses = ["Not contacted", "Contacted", "Replied", "Signed"];
+const statuses = ["Not contacted", "Contacted", "Replied", "Signed", ...NOT_CONTACT_STATUSES];
 const copyMessageButton = document.getElementById("copy-message");
 const openEmailButton = document.getElementById("open-email");
 const emailArea = document.getElementById("email-area");
@@ -151,6 +154,8 @@ const sheet = document.getElementById("sheet");
 const sheetTools = document.getElementById("sheet-tools");
 const showAllLabel = document.getElementById("show-all-label");
 const sheetNote = document.getElementById("sheet-note");
+const copyProblemsButton = document.getElementById("copy-problems");
+const problemsNote = document.getElementById("problems-note");
 const filtersButton = document.getElementById("filters-button");
 const moreFilters = document.getElementById("more-filters");
 
@@ -227,7 +232,14 @@ function changeStatus(society, status) {
   if (route && !readContactRoutes()[society.id]) {
     saveContactRoute(society, route);
   }
+  // A "Contacted" set by hand keeps its date in the status, so save the date
+  // before one of these replaces it.
+  const dates = getContactDates(society);
+  if (NOT_CONTACT_STATUSES.includes(status) && dates.length > 0 && !readContacts()[society.id]) {
+    saveContactDates(society, dates);
+  }
   saveStatus(society, status);
+  problemsNote.textContent = "";
   updateTotals();
 }
 
@@ -367,6 +379,9 @@ function followUpText(society) {
 // Explain why a message isn't allowed. Blank means it is allowed.
 function whyBlocked(society, type) {
   const { status } = getTracking(society);
+  if (CLOSED_STATUSES.includes(status) && NOT_CONTACT_STATUSES.includes(status)) {
+    return `This society is marked "${status}", so you shouldn't message it.`;
+  }
   if (CLOSED_STATUSES.includes(status)) {
     return `This society is marked "${status}", so it doesn't need another message.`;
   }
@@ -440,15 +455,19 @@ function undoContact(society) {
   }
 
   const contacts = readContacts();
+  const { status } = getTracking(society);
   if (before.dates) {
     contacts[society.id] = before.dates;
+  } else if (NOT_CONTACT_STATUSES.includes(status) && before.tracking?.status === "Contacted") {
+    // Keep the date of an earlier contact that was set by hand.
+    contacts[society.id] = [before.tracking.date];
   } else {
     delete contacts[society.id];
   }
   localStorage.setItem("contacts", JSON.stringify(contacts));
 
   // If the status was changed by hand since, such as to "Replied", keep it.
-  if (getTracking(society).status === "Contacted") {
+  if (status === "Contacted") {
     const tracking = readTracking();
     if (before.tracking) {
       tracking[society.id] = before.tracking;
@@ -467,14 +486,16 @@ function undoContact(society) {
 // Build one spreadsheet row: 13 columns with a tab between each.
 function makeRow(society) {
   const { status, date, route } = getTracking(society);
-  const statusText = `${status} ${date}`.trim() + (route ? ` via ${route}` : "");
+  const notContact = NOT_CONTACT_STATUSES.includes(status);
+  // Leave the date off these, so it isn't mistaken for a contact date.
+  const statusText = notContact ? status : `${status} ${date}`.trim() + (route ? ` via ${route}` : "");
   return [
     "",                                            // 1
     society.name,                                   // 2
     "",                                             // 3
     society.email,                                  // 4
     "", "", "",                                     // 5 to 7
-    status === "Not contacted" ? "FALSE" : "TRUE",  // 8
+    status === "Not contacted" || notContact ? "FALSE" : "TRUE",  // 8
     "FALSE", "FALSE", "FALSE",                      // 9 to 11
     statusText,                                     // 12
     ""                                              // 13
@@ -1125,6 +1146,36 @@ function makeCsv() {
   return "\uFEFF" + [headings, ...rows].map((row) => row.map(csvCell).join(",") + "\r\n").join("");
 }
 
+// List the societies the rep has marked as having a problem, as text with a tab
+// between each column. It covers the whole university, whatever the filters say.
+// The rep's notes are left out on purpose.
+function makeProblemList() {
+  const problems = universitySocieties()
+    .filter((society) => PROBLEM_STATUSES.includes(getTracking(society).status));
+  const rows = problems.map((society) => [
+    society.name,
+    society.university,
+    getTracking(society).status,
+    society.email || "None",
+    society.instagramUrl || "None"
+  ]);
+  const headings = ["Society", "University", "Status", "Email", "Instagram"];
+  return { count: problems.length, text: [headings, ...rows].map((row) => row.join("\t")).join("\n") };
+}
+
+// Copy the problem list. Nothing is sent.
+async function copyProblems() {
+  const { count, text } = makeProblemList();
+  if (count === 0) {
+    problemsNote.textContent = "Nothing to copy. No societies are marked \"Contact out of date\" or \"No longer active\".";
+    return;
+  }
+  const copied = await copyText(text);
+  problemsNote.textContent = copied
+    ? `Copied ${count} ${count === 1 ? "society" : "societies"}. Nothing has been sent.`
+    : "Sorry, the list could not be copied.";
+}
+
 // List every society at the rep's university.
 function universitySocieties() {
   return societies.filter((society) => society.university === universitySelect.value);
@@ -1254,6 +1305,7 @@ function showRepPage() {
     ? `Your share: ${mySocieties().length} of ${universitySocieties().length} societies`
     : "";
   showPageMessage("");
+  problemsNote.textContent = "";
   addCategoryOptions();
   showSocieties();
   welcome.hidden = true;
@@ -1948,6 +2000,7 @@ async function loadPage() {
     });
     phoneLayout.addEventListener("change", arrangeSheet);
     arrangeSheet();
+    copyProblemsButton.addEventListener("click", copyProblems);
     downloadSheetButton.addEventListener("click", () => downloadFile(makeCsv(), "text/csv;charset=utf-8", SHEET_FILE_NAME));
     startPage();
   } catch (error) {
