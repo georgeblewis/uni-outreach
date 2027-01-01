@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Society Outreach</title>
-  <link rel="stylesheet" href="style.css?v=9">
-  <script src="script.js?v=11" defer></script>
+  <link rel="preload" href="fonts/FamiljenGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/AtkinsonHyperlegibleNext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=10">
+  <script src="script.js?v=12" defer></script>
 </head>
 <body>
   <p id="page-message" role="status">Loading…</p>
@@ -18,7 +20,7 @@
       <input id="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="password-error">
       <p id="password-error" role="alert"></p>
       <label id="show-password-label"><input id="show-password" type="checkbox"> Show password</label>
-      <button>Continue</button>
+      <button class="primary">Continue</button>
     </form>
   </main>
 
@@ -40,17 +42,16 @@
       </div>
       <p>More than one rep at your uni? Agree who's messaging which societies before you start.</p>
       <p>Your details, progress and templates are saved in this browser only. They won't appear on another device, and clearing your browsing data deletes them.</p>
-      <button id="save-details">Start</button>
+      <button id="save-details" class="primary">Start</button>
       <button id="cancel-details" class="secondary" type="button">Cancel</button>
     </form>
-    <p id="restore-area">Used this site before? <button id="restore-welcome" type="button">Restore my progress</button></p>
+    <p id="restore-area">Used this site before? <button id="restore-welcome" class="link" type="button">Restore my progress</button></p>
   </main>
 
   <div id="rep-page" hidden>
   <header>
     <div id="heading-line">
       <h1 id="rep-heading" tabindex="-1"></h1>
-      <button id="change-details" class="cards-only" type="button" aria-label="Change your name or university">Change</button>
       <div id="sheet-tools" class="sheet-only">
         <button id="back-to-cards" class="secondary" type="button">Back to society cards</button>
         <button id="download-sheet" class="secondary" type="button">Download spreadsheet</button>
@@ -61,23 +62,24 @@
         <label id="show-all-label" class="sheet-only"><input id="show-all" type="checkbox"> Show all societies</label>
       </div>
     </div>
-    <p id="totals" class="cards-only"></p>
+    <div id="rep-line" class="cards-only">
+      <span><span id="rep-name"></span> · <span id="totals"></span></span>
+      <button id="change-details" class="link" type="button" aria-label="Change your name or university">Change</button>
+    </div>
     <p id="share-text" class="cards-only"></p>
     <div id="tools" class="cards-only">
-      <button id="edit-templates" type="button">Edit my templates</button>
+      <button id="switch-view" class="link" type="button">My spreadsheet</button>
+      <button id="edit-templates" class="link" type="button">Edit my templates</button>
       <details>
         <summary>Moving to another device?</summary>
         <p>Back up here, then restore the file on your other device.</p>
         <button id="back-up" class="secondary" type="button">Back up my progress</button>
         <button id="restore" class="secondary" type="button">Restore my progress</button>
       </details>
-      <p id="save-note">Your progress saves automatically in this browser.</p>
     </div>
   </header>
 
   <main>
-    <button id="switch-view" class="secondary cards-only" type="button">My spreadsheet</button>
-    <p id="reps-note" class="cards-only">More than one rep? Agree who's messaging who first.</p>
     <div class="filters">
       <div id="search-area">
         <label for="search">Search by name</label>
@@ -122,6 +124,7 @@
         <tbody id="sheet-rows" role="rowgroup"></tbody>
       </table>
     </div>
+    <p id="list-notes" class="cards-only"><span id="save-note" class="cards-only">Your progress saves automatically in this browser.</span> More than one rep? Agree who's messaging who first.</p>
   </main>
   </div>
 
@@ -133,16 +136,16 @@
       <label for="message">Your message</label>
       <textarea id="message" rows="8"></textarea>
       <div id="email-area">
-        <button id="open-email" type="button">Open in email</button>
-        <button id="change-email" type="button" aria-label="Change your email app">Change</button>
+        <button id="open-email" class="primary" type="button">Open in email</button>
+        <button id="change-email" class="link" type="button" aria-label="Change your email app">Change</button>
       </div>
-      <button id="open-instagram" type="button">Copy and open Instagram</button>
+      <button id="open-instagram" class="primary" type="button">Copy and open Instagram</button>
       <button id="copy-message" class="secondary" type="button">Copy message</button>
       <div id="email-picker" role="group" aria-labelledby="email-question" hidden>
         <p id="email-question">Which email do you use?</p>
       </div>
       <p id="message-note" role="status"></p>
-      <button id="undo-contact" type="button" hidden>I didn't send this</button>
+      <button id="undo-contact" class="link" type="button" hidden>I didn't send this</button>
     </div>
     <form method="dialog">
       <button>Close</button>

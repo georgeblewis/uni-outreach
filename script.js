@@ -170,6 +170,7 @@ const cancelDetailsButton = document.getElementById("cancel-details");
 const repPage = document.getElementById("rep-page");
 const repHeading = document.getElementById("rep-heading");
 const changeDetailsButton = document.getElementById("change-details");
+const repName = document.getElementById("rep-name");
 const totals = document.getElementById("totals");
 const shareText = document.getElementById("share-text");
 const shareArea = document.getElementById("share-area");
@@ -607,31 +608,37 @@ function makeLinks(society) {
   return line;
 }
 
-// Build the card for one society.
+// Group some elements together, so they stay in one column of the list.
+function makeGroup(className, ...parts) {
+  const group = document.createElement("div");
+  group.className = className;
+  group.append(...parts);
+  return group;
+}
+
+// Build the list row for one society.
 function makeCard(society) {
   const card = document.createElement("article");
-  card.className = "card";
+  card.className = "society";
 
   const category = makeElement("p", society.category);
   category.className = "category";
 
   const noContact = society.email || society.instagramUrl ? "" : "No public contact details listed";
   const contact = makeElement("p", society.email || noContact);
-  contact.className = "small";
+  contact.className = society.email ? "email" : "small";
   if (isEdited(society, "email")) {
     contact.append(" ", makeEditedMark());
   }
 
-  const statusLine = document.createElement("div");
-  statusLine.className = "status-line";
   const statusLabel = makeElement("label", "Status");
+  statusLabel.className = "read-out-only";
   const statusSelect = document.createElement("select");
   statusSelect.id = `status-${society.id}`;
   statusLabel.htmlFor = statusSelect.id;
   statusSelect.setAttribute("aria-label", `Status for ${society.name}`);
   addOptions(statusSelect, statuses);
   statusSelect.value = getTracking(society).status;
-  statusLine.append(statusLabel, statusSelect);
 
   const changed = makeElement("p", dateText(society));
   changed.className = "small";
@@ -651,13 +658,14 @@ function makeCard(society) {
 
   const button = makeElement("button", "Write message");
   button.id = `write-${society.id}`;
+  button.className = "write";
   button.type = "button";
   button.setAttribute("aria-label", `Write message to ${society.name}`);
   button.addEventListener("click", () => openMessage(society));
 
   const copyButton = makeElement("button", "Copy for spreadsheet");
   copyButton.type = "button";
-  copyButton.className = "secondary";
+  copyButton.className = "link";
   copyButton.setAttribute("aria-label", `Copy for spreadsheet: ${society.name}`);
 
   const copyNote = makeElement("p", "Paste into column A of an empty row");
@@ -668,8 +676,7 @@ function makeCard(society) {
   copyResult.setAttribute("role", "status");
 
   // The spreadsheet row is only needed once the society has been contacted.
-  const copyArea = document.createElement("div");
-  copyArea.append(copyButton, copyNote, copyResult);
+  const copyArea = makeGroup("copy-area", copyButton, copyNote, copyResult);
   copyArea.hidden = statusSelect.value === "Not contacted";
 
   copyButton.addEventListener("click", async () => {
@@ -678,15 +685,11 @@ function makeCard(society) {
   });
 
   card.append(
-    makeElement("h2", society.name),
-    category,
-    contact,
-    makeLinks(society),
-    statusLine,
-    changed,
-    followUp,
+    makeGroup("name", makeElement("h2", society.name), category),
+    makeGroup("contacts", contact, makeLinks(society)),
+    makeGroup("status", statusLabel, statusSelect),
     button,
-    copyArea
+    makeGroup("progress", changed, followUp, copyArea)
   );
 
   return card;
@@ -1352,10 +1355,10 @@ function showWelcome() {
 }
 
 function showHeading() {
-  const firstName = savedName().split(/\s+/)[0];
+  repName.textContent = savedName().split(/\s+/)[0];
   repHeading.textContent = showingSpreadsheet()
     ? `My spreadsheet: ${savedUniversity()}`
-    : `${firstName}'s outreach: ${savedUniversity()}`;
+    : savedUniversity();
 }
 
 // Show the rep's own page.
@@ -2074,6 +2077,7 @@ async function checkPassword() {
 function openSite() {
   if (localStorage.temporary) {
     savingNote.textContent = "This browser is blocking saving, so anything you change will be lost when you close or refresh this page.";
+    repPage.querySelector("header").append(savingNote); // at the top, where it's seen
     sheetNote.textContent = "Changes won't be kept after this visit. The download is a copy.";
   }
   if (localStorage.getItem(UNLOCKED_KEY) === PASSWORD_HASH) {

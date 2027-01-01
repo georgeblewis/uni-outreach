@@ -1,26 +1,93 @@
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("fonts/FamiljenGrotesk.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("fonts/AtkinsonHyperlegibleNext.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* Change the site's colours and fonts here. */
+:root {
+  --background: #ffffff;
+  --surface: #f4f5f6;
+  --text: #1c1f23;
+  --muted: #5a6068; /* quiet text, and the edges of boxes, menus and buttons */
+  --accent: #e00b41; /* only for the one main button on a screen */
+  --error: #b42318;
+  --border: #d9dce0; /* thin dividing lines */
+  --heading-font: "Familjen Grotesk", sans-serif;
+  --body-font: "Atkinson Hyperlegible Next", sans-serif;
+}
+
 * {
   box-sizing: border-box;
 }
 
+/* Leave room for the filters, so they don't cover what the page scrolls to. */
+html {
+  scroll-padding-top: 88px;
+  scrollbar-gutter: stable; /* keeps every page lined up, with or without a scrollbar */
+  accent-color: var(--text);
+}
+
 body {
-  max-width: 960px;
+  max-width: 1040px;
   margin: 0 auto;
-  padding: 24px 16px;
-  font-family: system-ui, sans-serif;
+  padding: 32px 16px;
+  font-family: var(--body-font);
   line-height: 1.5;
-  color: #222222;
-  background: #ffffff;
+  color: var(--text);
+  background: var(--background);
+}
+
+h1,
+h2 {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  line-height: 1.15;
 }
 
 h1 {
   margin: 0 0 16px;
-  line-height: 1.2;
+  font-size: 2.25rem;
 }
 
 h2 {
-  margin: 32px 0 16px;
+  margin: 0 0 16px;
+  font-size: 1.5rem;
 }
 
+a {
+  color: var(--text);
+  text-underline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+/* The heading is only focused so that screen readers start there. */
+#rep-heading:focus {
+  outline: none;
+}
+
+/* Hidden from view, but still read out by screen readers. */
+.read-out-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Boxes, menus and buttons. */
 label {
   display: block;
   margin-bottom: 4px;
@@ -31,20 +98,183 @@ input,
 textarea,
 select {
   width: 100%;
-  max-width: 320px;
   padding: 10px;
   font: inherit;
   color: inherit;
-  background: white;
-  border: 1px solid #8c8c8c;
-  border-radius: 6px;
+  background: var(--background);
+  border: 1px solid var(--muted);
+  border-radius: 4px;
 }
 
-/* Leave room for the filters, so they don't cover what the page scrolls to. */
-html {
-  scroll-padding-top: 88px;
-  border-top: 6px solid #ff385c;
-  accent-color: #222222;
+input[type="checkbox"] {
+  width: auto;
+}
+
+button {
+  padding: 9px 16px;
+  margin-top: 12px;
+  font: inherit;
+  color: var(--text);
+  background: var(--background);
+  border: 1px solid var(--muted);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--surface);
+}
+
+.primary,
+.primary:hover {
+  font-weight: 600;
+  color: white;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* If both send buttons show, only the first is the main one. */
+#email-area:not([hidden]) ~ #open-instagram {
+  font-weight: 400;
+  color: var(--text);
+  background: var(--background);
+  border-color: var(--muted);
+}
+
+.secondary {
+  padding: 6px 12px;
+  font-size: 0.875rem;
+}
+
+button:disabled,
+button:disabled:hover,
+#email-area:not([hidden]) ~ #open-instagram:disabled {
+  color: var(--muted);
+  background: var(--surface);
+  border-color: var(--border);
+  cursor: not-allowed;
+}
+
+/* Buttons that look like links. */
+.link,
+.link:hover {
+  padding: 4px 0;
+  margin: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  background: none;
+  border: 0;
+}
+
+.error,
+#password-error,
+#name-error,
+#university-error {
+  color: var(--error);
+}
+
+#page-message:empty {
+  margin: 0;
+}
+
+footer {
+  margin-top: 32px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+/* Password and welcome pages: a narrow column. */
+#password-page,
+#welcome {
+  max-width: 400px;
+}
+
+#welcome-form label {
+  margin-top: 16px;
+}
+
+#password-error,
+#name-error,
+#university-error,
+#share-warning {
+  margin: 4px 0 0;
+}
+
+#show-password-label {
+  width: fit-content;
+  margin-top: 12px;
+  font-weight: 400;
+}
+
+#restore-area {
+  font-size: 0.875rem;
+}
+
+/* The top of the main page. */
+#heading-line {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+}
+
+#rep-heading {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 2.75rem;
+  letter-spacing: -0.01em;
+}
+
+#rep-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  align-items: baseline;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+#share-text {
+  margin: 0;
+  color: var(--muted);
+}
+
+#tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  align-items: flex-start;
+  margin-top: 8px;
+  font-size: 0.9375rem;
+}
+
+#tools .link,
+summary {
+  padding: 4px 0;
+  color: var(--muted);
+}
+
+details {
+  flex: 1 1 240px;
+}
+
+summary {
+  width: fit-content;
+  list-style: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+details p {
+  margin: 4px 0 0;
+}
+
+details button {
+  margin: 8px 8px 8px 0;
 }
 
 /* The filters stay at the top of the screen while scrolling. */
@@ -55,7 +285,8 @@ html {
   display: flex;
   gap: 12px;
   padding: 8px 0;
-  background: #ffffff;
+  margin-top: 8px;
+  background: var(--background);
 }
 
 #more-filters {
@@ -77,8 +308,144 @@ html {
 
 .filters input,
 .filters select {
-  max-width: none;
-  padding: 7px 10px;
+  height: 39px;
+  padding: 6px 10px;
+}
+
+#status {
+  margin: 8px 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+/* The list of societies. Each one is a grid: in rows on a phone, and lined up
+   in columns on a laptop. */
+#society-list {
+  border-top: 1px solid var(--border);
+}
+
+#society-list:empty {
+  border: 0;
+}
+
+.society {
+  display: grid;
+  grid-template-areas:
+    "name name"
+    "contacts contacts"
+    "status write"
+    "progress progress";
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 12px;
+  padding: 14px 0;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+}
+
+.society p {
+  margin: 0;
+}
+
+.society .name {
+  grid-area: name;
+}
+
+.society h2 {
+  margin: 0;
+  font-size: 1.1875rem;
+  line-height: 1.25;
+}
+
+.category,
+.small {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.contacts {
+  grid-area: contacts;
+  font-size: 0.9375rem;
+}
+
+.links a {
+  display: inline-block;
+  padding: 2px 0;
+  margin-right: 16px;
+}
+
+.society .status {
+  position: relative;
+  grid-area: status;
+}
+
+.society .status select,
+.society .write {
+  height: 40px;
+  padding: 6px 10px;
+}
+
+.society .write {
+  grid-area: write;
+  padding: 6px 16px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Dates, follow-ups and the copy button, when there are any. */
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  grid-area: progress;
+  gap: 0 16px;
+  align-items: baseline;
+}
+
+.progress > * {
+  padding-top: 6px;
+}
+
+.progress > p:empty {
+  display: none;
+}
+
+.copy-area:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  align-items: baseline;
+}
+
+.copy-area .link {
+  font-size: 0.875rem;
+}
+
+.edited-mark {
+  margin-right: 12px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+#list-notes {
+  margin: 16px 0 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+header #save-note {
+  display: block;
+  color: var(--error);
+}
+
+@media (min-width: 800px) {
+  .society {
+    grid-template-areas:
+      "name contacts status write"
+      "name progress progress progress";
+    grid-template-rows: auto 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 196px auto;
+    column-gap: 24px;
+    align-items: start;
+  }
 }
 
 /* On a phone, only the search box stays at the top. */
@@ -92,173 +459,98 @@ html {
     top: 0;
     z-index: 1;
     padding: 6px 0;
-    background: #ffffff;
+    background: var(--background);
   }
 }
 
-#reps-note,
-#status {
-  margin: 8px 0;
-  font-size: 0.875rem;
+/* Smaller headings and bigger things to tap on phones and small screens. */
+@media (max-width: 799px) {
+  body {
+    padding: 16px;
+  }
+
+  h1,
+  #rep-heading {
+    font-size: 1.875rem;
+  }
+
+  #rep-line {
+    margin-top: 0;
+    font-size: 0.875rem;
+  }
+
+  #tools {
+    gap: 0 20px;
+    margin-top: 0;
+  }
+
+  .link,
+  .link:hover,
+  #tools .link,
+  summary {
+    min-height: 44px;
+    padding: 10px 0;
+  }
+
+  details {
+    flex-basis: auto;
+  }
+
+  body:not(.wide) .filters input,
+  body:not(.wide) .filters select,
+  .society .status select,
+  .society .write,
+  details .secondary,
+  dialog .secondary {
+    min-height: 44px;
+  }
+
+  #show-password-label,
+  #share-area label {
+    padding: 10px 0;
+    margin-top: 0;
+  }
+
+  .links a {
+    padding: 11px 0;
+  }
+
+  .contacts {
+    margin: 2px 0 6px;
+  }
 }
 
-#society-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 12px;
-}
-
-.card {
-  padding: 12px;
-  overflow-wrap: anywhere;
-  background: white;
-  border: 1px solid #dddddd;
-  border-radius: 8px;
-}
-
-.card h2 {
-  margin: 0 0 4px;
-  font-size: 1.0625rem;
-  line-height: 1.3;
-}
-
-.card p {
-  margin: 0;
-}
-
-.card .category {
-  width: fit-content;
-  padding: 0 8px;
-  font-size: 0.75rem;
-  color: #c1123f;
-  background: #fff0f3;
-  border-radius: 10px;
-}
-
-.links {
-  font-size: 0.875rem;
-}
-
-.card .links {
-  margin-top: 4px;
-}
-
-.links a {
-  margin-right: 12px;
-}
-
-.status-line {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  margin-top: 8px;
-}
-
-.status-line select {
-  padding: 5px 8px;
-}
-
-a {
-  color: #222222;
-}
-
-footer {
-  margin-top: 40px;
-  color: #6a6a6a;
-}
-
-button {
-  margin-top: 12px;
-  padding: 10px 16px;
-  font: inherit;
-  color: white;
-  background: #e00b41;
-  border: 0;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-.card button {
-  margin-top: 8px;
-  padding: 7px 14px;
-}
-
-#password-error,
-#name-error,
-#university-error {
-  margin: 4px 0 0;
-  color: #b42318;
-}
-
+/* Pop-up windows. */
 dialog {
   width: min(560px, calc(100% - 32px));
-  padding: 20px;
+  padding: 24px;
   color: inherit;
-  border: 1px solid #dddddd;
-  border-radius: 8px;
+  background: var(--background);
+  border: 1px solid var(--muted);
+  border-radius: 4px;
 }
 
 dialog h2 {
-  margin-top: 0;
+  overflow-wrap: anywhere;
 }
 
 #message-area {
   margin-top: 16px;
 }
 
-#message,
-#edit-subject,
-#edit-body {
-  max-width: none;
-}
-
-.card label {
-  margin: 0;
-  white-space: nowrap;
-  overflow-wrap: normal;
-  font-size: 0.875rem;
-}
-
-.card .small,
-#message-note,
-#template-note {
-  margin: 4px 0 0;
-  font-size: 0.875rem;
-  color: #6a6a6a;
-}
-
-.card .small:empty {
-  margin: 0;
-}
-
-.secondary {
-  padding: 6px 12px;
-  font-size: 0.875rem;
-  color: #222222;
-  background: white;
-  border: 1px solid #222222;
-}
-
-button:disabled {
-  color: #595959;
-  background: #ebebeb;
-  cursor: not-allowed;
-}
-
 #message-area button {
   margin-right: 8px;
 }
 
-/* Buttons that look like links. */
-#undo-contact,
-#edit-templates,
-#change-email,
-#change-details,
-#restore-welcome {
-  padding: 4px 0;
-  color: #222222;
-  text-decoration: underline;
-  background: none;
+#message-note,
+#template-note {
+  margin: 8px 0 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+#template-note.error {
+  color: var(--error);
 }
 
 /* Keep "Change" underneath the email button. */
@@ -271,6 +563,10 @@ button:disabled {
   display: block;
   margin-top: 0;
   font-size: 0.875rem;
+}
+
+#undo-contact {
+  margin-top: 8px;
 }
 
 #email-question {
@@ -286,122 +582,6 @@ button:disabled {
   margin-right: 8px;
 }
 
-#template-note.error,
-.error {
-  color: #b42318;
-}
-
-#page-message:empty {
-  margin: 0;
-}
-
-#heading-line {
-  display: flex;
-  gap: 12px;
-  align-items: baseline;
-}
-
-#rep-heading {
-  margin: 0;
-  overflow-wrap: anywhere;
-  font-size: 1.5rem;
-}
-
-#change-details {
-  margin-top: 0;
-  font-size: 0.875rem;
-}
-
-#totals {
-  margin: 4px 0 0;
-  font-weight: 600;
-}
-
-#share-text:empty {
-  margin: 0;
-}
-
-/* Small, quiet links side by side. */
-#tools {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 20px;
-  margin-top: 4px;
-  font-size: 0.875rem;
-}
-
-#tools details {
-  flex: 1;
-  min-width: 180px;
-  margin-top: 0;
-}
-
-#edit-templates,
-#tools summary {
-  padding: 4px 0;
-  margin-top: 0;
-  font-size: 0.875rem;
-  color: #6a6a6a;
-}
-
-#welcome-form label {
-  margin-top: 16px;
-}
-
-#share-text {
-  margin: 4px 0 0;
-}
-
-#show-password-label {
-  width: fit-content;
-  margin-top: 12px;
-  font-weight: 400;
-}
-
-#show-password,
-#keep-share {
-  width: auto;
-}
-
-#share-warning {
-  margin: 4px 0 0;
-}
-
-header .secondary {
-  margin-right: 8px;
-}
-
-#save-note,
-#restore-area,
-#restore-welcome,
-details {
-  font-size: 0.875rem;
-}
-
-#save-note {
-  margin: 0;
-  padding: 4px 0;
-  color: #6a6a6a;
-}
-
-#restore-welcome {
-  margin-top: 0;
-}
-
-details {
-  margin-top: 12px;
-}
-
-details p {
-  margin: 8px 0 0;
-}
-
-summary {
-  width: fit-content;
-  color: #222222;
-  cursor: pointer;
-}
-
 /* My spreadsheet: a wide table on a laptop. */
 body.wide {
   max-width: 1400px;
@@ -413,8 +593,8 @@ body.wide .cards-only {
   display: none !important;
 }
 
-#switch-view {
-  margin-top: 8px;
+body.wide #rep-heading {
+  font-size: 1.5rem;
 }
 
 body.wide #heading-line {
@@ -445,9 +625,9 @@ body.wide #heading-line {
   padding: 6px 10px;
   margin: 0;
   font-size: 0.875rem;
-  color: white;
-  background: #222222;
-  border-radius: 6px;
+  color: var(--background);
+  background: var(--text);
+  border-radius: 4px;
   pointer-events: none;
 }
 
@@ -471,14 +651,10 @@ body.wide #heading-line {
   font-weight: 400;
 }
 
-#show-all {
-  width: auto;
-}
-
 #sheet-note {
   margin: 8px 0;
   font-size: 0.875rem;
-  color: #6a6a6a;
+  color: var(--muted);
 }
 
 #sheet {
@@ -486,8 +662,8 @@ body.wide #heading-line {
   table-layout: fixed;
   border-spacing: 0;
   font-size: 0.875rem;
-  background: white;
-  border: 1px solid #dddddd;
+  background: var(--background);
+  border: 1px solid var(--border);
 }
 
 #sheet th,
@@ -496,7 +672,7 @@ body.wide #heading-line {
   text-align: left;
   vertical-align: top;
   overflow-wrap: anywhere;
-  border-bottom: 1px solid #dddddd;
+  border-bottom: 1px solid var(--border);
 }
 
 /* The headings stay just below the filters while scrolling. */
@@ -504,7 +680,7 @@ body.wide #heading-line {
   position: sticky;
   top: 78px;
   overflow-wrap: normal;
-  background: #f7f7f7;
+  background: var(--surface);
 }
 
 #sheet thead th:nth-child(1) { width: 11.5%; }
@@ -532,7 +708,7 @@ body.wide #heading-line {
 .edited-line {
   font-size: 0.75rem;
   font-weight: 400;
-  color: #6a6a6a;
+  color: var(--muted);
 }
 
 #sheet thead .reminder {
@@ -566,9 +742,10 @@ body.wide #heading-line {
   padding: 2px 4px;
   margin: 0;
   font-size: 0.8125rem;
-  color: #222222;
+  color: var(--text);
   text-decoration: underline;
   background: none;
+  border: 0;
 }
 
 /* Leave room for the table headings too. */
@@ -610,9 +787,9 @@ body.wide #heading-line {
 
   #sheet tbody tr {
     padding: 12px;
-    background: white;
-    border: 1px solid #dddddd;
-    border-radius: 8px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 4px;
   }
 
   #sheet tbody th,
@@ -666,15 +843,6 @@ body.wide #heading-line {
     padding: 8px;
     font-size: 0.875rem;
   }
-}
-
-.edited-mark {
-  padding: 0 6px;
-  margin-right: 12px;
-  font-size: 0.75rem;
-  color: #595959;
-  background: #ebebeb;
-  border-radius: 10px;
 }
 
 /* My spreadsheet on phones: a list of short rows that open.
@@ -747,8 +915,9 @@ body.wide #heading-line {
   }
 
   .wide #filters-button.on {
-    color: white;
-    background: #e00b41;
+    font-weight: 600;
+    background: var(--surface);
+    border: 2px solid var(--text);
   }
 
   .wide #more-filters {
@@ -825,7 +994,8 @@ body.wide #heading-line {
     color: inherit;
     text-align: left;
     background: none;
-    border-radius: 8px;
+    border: 0;
+    border-radius: 4px;
   }
 
   .row-line {
@@ -836,7 +1006,7 @@ body.wide #heading-line {
 
   .row-line + .row-line {
     flex-wrap: wrap;
-    color: #6a6a6a;
+    color: var(--muted);
   }
 
   .row-name {
@@ -851,7 +1021,7 @@ body.wide #heading-line {
   }
 
   .row-arrow {
-    color: #6a6a6a;
+    color: var(--muted);
   }
 
   .open .row-arrow {
@@ -861,8 +1031,8 @@ body.wide #heading-line {
   .row-mark {
     padding: 0 6px;
     font-size: 0.75rem;
-    color: #484848;
-    background: #ebebeb;
+    color: var(--text);
+    background: var(--surface);
     border-radius: 10px;
   }
 
@@ -871,21 +1041,15 @@ body.wide #heading-line {
   }
 
   .row-mark.ready {
-    color: #c1123f;
-    background: #ffe3e9;
+    font-weight: 600;
+    color: var(--text);
+    border: 1px solid var(--muted);
   }
 
   .row-mark.not-saved {
-    color: #b42318;
-    background: #fbe4e1;
-  }
-
-  .read-out-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
+    font-weight: 600;
+    color: var(--error);
+    border: 1px solid var(--error);
   }
 
   /* The open row: the dates sit side by side, and the rest fill the width. */
@@ -894,7 +1058,7 @@ body.wide #heading-line {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
     padding: 0 10px 10px;
-    border-color: #e00b41;
+    border-color: var(--text);
   }
 
   #sheet .open th {
