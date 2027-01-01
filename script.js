@@ -1,3 +1,7 @@
+// PASSWORD SETTING: the SHA-256 hash of the site's password, never the password
+// itself. Hash the password in small letters. Changing this asks everyone again.
+const PASSWORD_HASH = "0f82c38f8b3010cfe2429e5f02294d7b807f7db5835db2034b7be777d7fe1b05";
+
 // Settings: change the follow-up rules here.
 const FOLLOW_UP_WAIT_DAYS = 7;   // days to wait before a follow-up
 const MAX_FOLLOW_UPS = 1;        // follow-ups allowed per society
@@ -11,6 +15,10 @@ const PROGRESS_FILE_NAME = "my-society-progress.json";
 const PROGRESS_FILE_TYPE = "society-outreach-progress";
 const SHEET_FILE_NAME = "my-society-spreadsheet.csv";
 const MAX_NOTE_LENGTH = 2000;    // letters allowed in one society's notes
+const UNLOCKED_KEY = "unlockedWith"; // where the hash a rep got in with is saved
+
+// Everything below saves here. It's the browser's own storage, unless that's blocked.
+const localStorage = chooseStorage();
 
 // Universities: the short code is used in links, such as ?uni=reading.
 const UNIVERSITIES = {
@@ -40,6 +48,29 @@ const UNIVERSITIES = {
   mmu: "Manchester Metropolitan University",
   cambridge: "University of Cambridge"
 };
+
+// Use the browser's storage if it can save. If not, use a copy of anything
+// already saved, for this visit only. What was saved isn't changed.
+function chooseStorage() {
+  const items = new Map();
+  try {
+    const saved = window.localStorage;
+    for (let index = 0; index < saved.length; index += 1) {
+      items.set(saved.key(index), saved.getItem(saved.key(index)));
+    }
+    saved.setItem("test", "1");
+    saved.removeItem("test");
+    return saved;
+  } catch {
+    return {
+      temporary: true,
+      get length() { return items.size; },
+      getItem: (key) => items.has(key) ? items.get(key) : null,
+      setItem: (key, value) => { items.set(key, String(value)); },
+      removeItem: (key) => { items.delete(key); }
+    };
+  }
+}
 
 // Email apps: "subject" is that app's own name for the subject in its links.
 // "limit" is the longest link, in characters, that we know is safe to use.
@@ -122,6 +153,12 @@ const templateNote = document.getElementById("template-note");
 const downloadTemplatesButton = document.getElementById("download-templates");
 const loadTemplatesButton = document.getElementById("load-templates");
 const templateFileInput = document.getElementById("template-file");
+const savingNote = document.getElementById("save-note");
+const passwordPage = document.getElementById("password-page");
+const passwordForm = document.getElementById("password-form");
+const passwordBox = document.getElementById("password");
+const showPassword = document.getElementById("show-password");
+const passwordError = document.getElementById("password-error");
 const universitySelect = document.getElementById("university");
 const universityError = document.getElementById("university-error");
 const pageMessage = document.getElementById("page-message");
@@ -1659,7 +1696,9 @@ async function restoreProgress() {
   // Older backups have no notes or edited contacts, so any on this device stay.
   const hasNotes = data.notes !== undefined && data.contactEdits !== undefined;
   const staying = hasNotes ? "" : " Your notes and edited contacts will stay, because this older backup doesn't include any.";
-  if (localStorage.length > 0
+  // The remembered password isn't progress, so it doesn't count here.
+  const passwordItems = localStorage.getItem(UNLOCKED_KEY) === null ? 0 : 1;
+  if (localStorage.length > passwordItems
     && !confirm(`Replace everything saved in this browser with the backup from ${data.savedOn}? This can't be undone.${staying}`)) {
     return;
   }
@@ -1997,6 +2036,55 @@ async function loadJson(file) {
   return response.json();
 }
 
+// Turn text into its SHA-256 hash, written the usual way.
+async function hashText(text) {
+  const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(bytes)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
+// Check the password. Phones add capitals and spaces, so those are ignored.
+async function checkPassword() {
+  let hash;
+  try {
+    hash = await hashText(passwordBox.value.trim().toLowerCase());
+  } catch (error) {
+    console.error(error);
+    passwordError.textContent = "This browser can't check the password. Please try a different or newer one.";
+    return;
+  }
+  if (hash !== PASSWORD_HASH) {
+    passwordError.textContent = "That password isn't right. Try again.";
+    passwordBox.focus();
+    return;
+  }
+
+  try {
+    localStorage.setItem(UNLOCKED_KEY, hash);
+  } catch (error) {
+    console.error(error); // it couldn't be saved, but still let them in this time
+  }
+  passwordPage.hidden = true;
+  passwordBox.value = "";
+  showPageMessage("Loading…");
+  await loadPage();
+  repHeading.focus();
+}
+
+// Go straight in with the current password, or ask for it. Nothing else loads first.
+function openSite() {
+  if (localStorage.temporary) {
+    savingNote.textContent = "This browser is blocking saving, so anything you change will be lost when you close or refresh this page.";
+    sheetNote.textContent = "Changes won't be kept after this visit. The download is a copy.";
+  }
+  if (localStorage.getItem(UNLOCKED_KEY) === PASSWORD_HASH) {
+    loadPage();
+    return;
+  }
+  showPageMessage("");
+  passwordPage.hidden = false;
+  passwordBox.focus();
+}
+
 // Read both data files, then set up the page.
 async function loadPage() {
   try {
@@ -2033,6 +2121,19 @@ async function loadPage() {
     showPageMessage("Sorry, the page could not load its data. Please try refreshing.", true);
   }
 }
+
+passwordForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  checkPassword();
+});
+
+passwordBox.addEventListener("input", () => {
+  passwordError.textContent = "";
+});
+
+showPassword.addEventListener("change", () => {
+  passwordBox.type = showPassword.checked ? "text" : "password";
+});
 
 yourName.addEventListener("input", () => {
   nameError.textContent = "";
@@ -2135,4 +2236,4 @@ window.addEventListener("focus", () => {
 // Save a date that's still being edited when the page closes.
 window.addEventListener("pagehide", () => document.activeElement?.blur());
 
-loadPage();
+openSite();

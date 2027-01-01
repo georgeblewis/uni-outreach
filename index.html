@@ -5,11 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Society Outreach</title>
-  <link rel="stylesheet" href="style.css?v=8">
-  <script src="script.js?v=10" defer></script>
+  <link rel="stylesheet" href="style.css?v=9">
+  <script src="script.js?v=11" defer></script>
 </head>
 <body>
   <p id="page-message" role="status">Loading…</p>
+
+  <main id="password-page" hidden>
+    <h1>Society Outreach</h1>
+    <form id="password-form" novalidate>
+      <label for="password">Enter the password to continue</label>
+      <input id="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="password-error">
+      <p id="password-error" role="alert"></p>
+      <label id="show-password-label"><input id="show-password" type="checkbox"> Show password</label>
+      <button>Continue</button>
+    </form>
+  </main>
 
   <main id="welcome" hidden>
     <h1 id="welcome-title">Welcome to Society Outreach</h1>
