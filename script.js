@@ -1322,7 +1322,7 @@ function showWelcome() {
 function showHeading() {
   repName.textContent = savedName().split(/\s+/)[0];
   repHeading.textContent = showingSpreadsheet()
-    ? `My spreadsheet: ${savedUniversity()}`
+    ? "My spreadsheet"
     : savedUniversity();
 }
 
