@@ -18,7 +18,8 @@
   --surface: #f4f5f6;
   --text: #1c1f23;
   --muted: #5a6068; /* quiet text, and the edges of boxes, menus and buttons */
-  --accent: #e00b41; /* only for the one main button on a screen */
+  --accent: #e00b41; /* large headings, lines and the one main button on a screen */
+  --link: #c1083a; /* red text at normal size */
   --error: #b42318;
   --border: #d9dce0; /* thin dividing lines */
   --heading-font: "Familjen Grotesk", sans-serif;
@@ -53,6 +54,11 @@ h2 {
   line-height: 1.15;
 }
 
+h1,
+dialog h2 {
+  color: var(--accent);
+}
+
 h1 {
   margin: 0 0 16px;
   font-size: 2.25rem;
@@ -64,7 +70,7 @@ h2 {
 }
 
 a {
-  color: var(--text);
+  color: var(--link);
   text-underline-offset: 2px;
 }
 
@@ -160,6 +166,7 @@ button:disabled:hover,
 .link:hover {
   padding: 4px 0;
   margin: 0;
+  color: var(--link);
   text-decoration: underline;
   text-underline-offset: 2px;
   background: none;
@@ -171,6 +178,20 @@ button:disabled:hover,
 #name-error,
 #university-error {
   color: var(--error);
+}
+
+/* Errors say so, because links are red too. */
+.error:not(:empty)::before,
+#password-error:not(:empty)::before,
+#name-error:not(:empty)::before,
+#university-error:not(:empty)::before,
+header #save-note::before {
+  font-weight: 600;
+  content: "Error: ";
+}
+
+#share-warning:not(:empty)::before {
+  content: "Warning: ";
 }
 
 #page-message:empty {
@@ -247,10 +268,9 @@ footer {
   font-size: 0.9375rem;
 }
 
-#tools .link,
 summary {
   padding: 4px 0;
-  color: var(--muted);
+  color: var(--link);
 }
 
 details {
@@ -266,6 +286,10 @@ summary {
 }
 
 summary::-webkit-details-marker {
+  display: none;
+}
+
+.short-name {
   display: none;
 }
 
@@ -321,7 +345,7 @@ details button {
 /* The list of societies. Each one is a grid: in rows on a phone, and lined up
    in columns on a laptop. */
 #society-list {
-  border-top: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
 }
 
 #society-list:empty {
@@ -367,9 +391,12 @@ details button {
   font-size: 0.9375rem;
 }
 
-.links a {
+.contacts a {
   display: inline-block;
   padding: 2px 0;
+}
+
+.links a {
   margin-right: 16px;
 }
 
@@ -386,12 +413,18 @@ details button {
 
 .society .write {
   grid-area: write;
-  padding: 6px 16px;
+  padding: 6px 0 6px 12px;
   margin: 0;
+  font-weight: 700;
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  background: none;
+  border: 0;
   white-space: nowrap;
 }
 
-/* Dates, follow-ups and the copy button, when there are any. */
+/* Dates and follow-ups, when there are any. */
 .progress {
   display: flex;
   flex-wrap: wrap;
@@ -406,17 +439,6 @@ details button {
 
 .progress > p:empty {
   display: none;
-}
-
-.copy-area:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 8px;
-  align-items: baseline;
-}
-
-.copy-area .link {
-  font-size: 0.875rem;
 }
 
 .edited-mark {
@@ -480,20 +502,18 @@ header #save-note {
   }
 
   #tools {
-    gap: 0 20px;
     margin-top: 0;
   }
 
   .link,
-  .link:hover,
-  #tools .link,
-  summary {
+  .link:hover {
     min-height: 44px;
     padding: 10px 0;
   }
 
-  details {
-    flex-basis: auto;
+  summary {
+    padding: 0;
+    line-height: 44px;
   }
 
   body:not(.wide) .filters input,
@@ -511,12 +531,52 @@ header #save-note {
     margin-top: 0;
   }
 
-  .links a {
+  .contacts a {
     padding: 11px 0;
   }
 
   .contacts {
     margin: 2px 0 6px;
+  }
+}
+
+/* On phones and small screens, what "Moving to another device?" opens goes
+   underneath the three links, so they don't move. */
+@media (max-width: 799px) {
+  #tools {
+    display: flow-root;
+  }
+
+  #tools > .link {
+    float: left;
+    margin-right: 20px;
+  }
+
+  summary {
+    display: flow-root;
+  }
+
+  details p {
+    clear: both;
+  }
+}
+
+/* On a phone, shorten the last link so all three fit on one line. */
+@media (max-width: 520px) {
+  #tools {
+    font-size: 0.875rem;
+  }
+
+  #tools > .link {
+    margin-right: 12px;
+  }
+
+  .long-name {
+    display: none;
+  }
+
+  .short-name {
+    display: inline;
   }
 }
 
@@ -742,7 +802,7 @@ body.wide #heading-line {
   padding: 2px 4px;
   margin: 0;
   font-size: 0.8125rem;
-  color: var(--text);
+  color: var(--link);
   text-decoration: underline;
   background: none;
   border: 0;

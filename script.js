@@ -411,9 +411,9 @@ function followUpText(society) {
   }
   const lastDate = dates[dates.length - 1];
   if (dates.length > MAX_FOLLOW_UPS) {
-    return `Follow-up used on ${lastDate}.`;
+    return `Follow-up used on ${ukDate(lastDate)}.`;
   }
-  return `Follow-up available from ${addDays(lastDate, FOLLOW_UP_WAIT_DAYS)}.`;
+  return `Follow-up available from ${ukDate(addDays(lastDate, FOLLOW_UP_WAIT_DAYS))}.`;
 }
 
 // Explain why a message isn't allowed. Blank means it is allowed.
@@ -430,7 +430,7 @@ function whyBlocked(society, type) {
   const lastDate = dates[dates.length - 1];
 
   if (type === "first" && dates.length > 0 && dates[0] !== today()) {
-    return `The first message was used on ${dates[0]}.`;
+    return `The first message was used on ${ukDate(dates[0])}.`;
   }
 
   if (type === "follow-up") {
@@ -523,25 +523,6 @@ function undoContact(society) {
   showSocieties();
 }
 
-// Build one spreadsheet row: 13 columns with a tab between each.
-function makeRow(society) {
-  const { status, date, route } = getTracking(society);
-  const notContact = NOT_CONTACT_STATUSES.includes(status);
-  // Leave the date off these, so it isn't mistaken for a contact date.
-  const statusText = notContact ? status : `${status} ${date}`.trim() + (route ? ` via ${route}` : "");
-  return [
-    "",                                            // 1
-    society.name,                                   // 2
-    "",                                             // 3
-    society.email,                                  // 4
-    "", "", "",                                     // 5 to 7
-    status === "Not contacted" || notContact ? "FALSE" : "TRUE",  // 8
-    "FALSE", "FALSE", "FALSE",                      // 9 to 11
-    statusText,                                     // 12
-    ""                                              // 13
-  ].join("\t");
-}
-
 // Copy without navigator.clipboard, which only works on https pages.
 // It selects the text in a hidden box and copies that. Says whether it worked.
 function copyFromBox(text) {
@@ -625,8 +606,14 @@ function makeCard(society) {
   category.className = "category";
 
   const noContact = society.email || society.instagramUrl ? "" : "No public contact details listed";
-  const contact = makeElement("p", society.email || noContact);
-  contact.className = society.email ? "email" : "small";
+  const contact = makeElement("p", society.email ? "" : noContact);
+  if (society.email) {
+    const link = makeElement("a", society.email);
+    link.href = `mailto:${society.email}`;
+    contact.append(link);
+  } else {
+    contact.className = "small";
+  }
   if (isEdited(society, "email")) {
     contact.append(" ", makeEditedMark());
   }
@@ -650,7 +637,6 @@ function makeCard(society) {
     changeStatus(society, statusSelect.value);
     changed.textContent = dateText(society);
     followUp.textContent = followUpText(society);
-    copyArea.hidden = statusSelect.value === "Not contacted";
     if (statusFilter.value !== "") {
       showSocieties();
     }
@@ -663,33 +649,12 @@ function makeCard(society) {
   button.setAttribute("aria-label", `Write message to ${society.name}`);
   button.addEventListener("click", () => openMessage(society));
 
-  const copyButton = makeElement("button", "Copy for spreadsheet");
-  copyButton.type = "button";
-  copyButton.className = "link";
-  copyButton.setAttribute("aria-label", `Copy for spreadsheet: ${society.name}`);
-
-  const copyNote = makeElement("p", "Paste into column A of an empty row");
-  copyNote.className = "small";
-
-  const copyResult = makeElement("p", "");
-  copyResult.className = "small";
-  copyResult.setAttribute("role", "status");
-
-  // The spreadsheet row is only needed once the society has been contacted.
-  const copyArea = makeGroup("copy-area", copyButton, copyNote, copyResult);
-  copyArea.hidden = statusSelect.value === "Not contacted";
-
-  copyButton.addEventListener("click", async () => {
-    const copied = await copyText(makeRow(society));
-    copyResult.textContent = copied ? "Copied." : "Sorry, the row could not be copied.";
-  });
-
   card.append(
     makeGroup("name", makeElement("h2", society.name), category),
     makeGroup("contacts", contact, makeLinks(society)),
     makeGroup("status", statusLabel, statusSelect),
     button,
-    makeGroup("progress", changed, followUp, copyArea)
+    makeGroup("progress", changed, followUp)
   );
 
   return card;
@@ -1702,7 +1667,7 @@ async function restoreProgress() {
   // The remembered password isn't progress, so it doesn't count here.
   const passwordItems = localStorage.getItem(UNLOCKED_KEY) === null ? 0 : 1;
   if (localStorage.length > passwordItems
-    && !confirm(`Replace everything saved in this browser with the backup from ${data.savedOn}? This can't be undone.${staying}`)) {
+    && !confirm(`Replace everything saved in this browser with the backup from ${ukDate(data.savedOn)}? This can't be undone.${staying}`)) {
     return;
   }
 
@@ -1724,7 +1689,7 @@ async function restoreProgress() {
   }
   saveDetails(data.name.trim(), data.university, data.share);
   showRepPage();
-  showPageMessage(`Progress restored from ${data.savedOn}.`);
+  showPageMessage(`Progress restored from ${ukDate(data.savedOn)}.`);
 }
 
 // Load a template file, asking before it replaces any wording.
@@ -1916,8 +1881,8 @@ async function openInstagram() {
   }
   if (!copied) {
     copyHelp = "The message couldn't be copied, so this hasn't been recorded. "
-      + (tab ? "" : "The new tab was blocked too, so use the Instagram link on the card. ")
-      + "Select and copy the message here by hand, then paste it into Instagram. Once you've sent it, set the status on the card to Contacted.";
+      + (tab ? "" : "The new tab was blocked too, so use the Instagram link in the list. ")
+      + "Select and copy the message here by hand, then paste it into Instagram. Once you've sent it, set its status in the list to Contacted.";
     updateMessageButtons(copyHelp);
     return;
   }
@@ -1926,7 +1891,7 @@ async function openInstagram() {
   if (tab) {
     updateMessageButtons("Message copied. Paste it into Instagram and send it yourself.");
   } else {
-    updateMessageButtons("Message copied, but the new tab was blocked. Use the Instagram link on the card.");
+    updateMessageButtons("Message copied, but the new tab was blocked. Use the Instagram link in the list.");
   }
 }
 
